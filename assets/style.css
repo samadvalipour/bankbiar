@@ -137,7 +137,14 @@ h2 { font-size: 1.3rem; font-weight: bold; }
 .option-button.is-selected { border-color: var(--muted); background: #f0f3f4; }
 .option-button.is-correct { border-color: #168052; background: #e8f5ed; color: #115b39; }
 .option-button.is-incorrect { border-color: #c53e47; background: #fff0f0; color: #9b2631; }
+.option-button.is-review { border-color: #b07812; background: #fff4cc; color: #725006; }
 .option-button.is-selected .option-number { color: inherit; }
+.choice-feedback.is-review { margin: 0 18px 20px; padding: 12px 14px; border: 1px solid #e6cc84; border-radius: 9px; background: #fffae9; color: #725006; font-size: .88rem; }
+.choice-feedback-message { margin: 0; }
+.review-notes-button { margin-top: 8px; min-height: 44px; padding: 6px 10px; border: 1px solid #b07812; border-radius: 8px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.correct-answer.review-answer { color: #725006; }
+.option-button.is-review:focus-visible { outline-color: #b07812; }
+.option-button.is-incorrect:focus-visible { outline-color: #c53e47; }
 .answer { border-top: 1px solid var(--line); }
 summary { min-height: 44px; padding: 14px 18px; color: var(--accent); cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: .9rem; }
 summary::-webkit-details-marker { display: none; }

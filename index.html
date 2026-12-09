@@ -52,7 +52,10 @@
   <ol class="options" dir="{{direction}}">
     {{#options}}<li><button type="button" class="option-button" data-option="{{value}}" aria-pressed="false"><span class="option-number" aria-hidden="true">{{number}}</span><span>{{text}}</span></button></li>{{/options}}
   </ol>
-  <p class="choice-feedback visually-hidden" role="status" aria-live="polite"></p>
+  <div class="choice-feedback">
+    <p class="choice-feedback-message visually-hidden" role="status" aria-live="polite"></p>
+    <button type="button" class="review-notes-button" hidden>مشاهده ملاحظات</button>
+  </div>
   {{> answer}}
 </article>
 </script>
@@ -60,7 +63,7 @@
 <details class="answer">
   <summary><span class="closed-label">نمایش پاسخ تشریحی</span><span class="open-label">بستن پاسخ</span><span aria-hidden="true">⌄</span></summary>
   <div class="answer-body">
-    <p class="correct-answer">{{answerLabel}}</p>
+    <p class="correct-answer{{#needsReview}} review-answer{{/needsReview}}">{{answerLabel}}</p>
     <p class="explanation">{{explanation}}</p>
     <ul class="option-explanations">{{#optionExplanations}}<li>گزینه {{number}} — {{text}}</li>{{/optionExplanations}}</ul>
     {{#hasNotes}}{{> notes}}{{/hasNotes}}

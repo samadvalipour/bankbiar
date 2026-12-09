@@ -31,7 +31,8 @@
             "ساختار استمراری معلوم می‌سازد و با معنای جمله سازگار نیست."
           ],
           "notes": [],
-          "answerSources": []
+          "answerSources": [],
+          "answerStatus": "confirmed"
         },
         {
           "id": "en-2",
@@ -61,7 +62,8 @@
               "title": "پاسخ‌دهنده نمونه (نمایشی)",
               "option": 1
             }
-          ]
+          ],
+          "answerStatus": "confirmed"
         }
       ]
     },
@@ -96,7 +98,8 @@
               "title": "کلید غیررسمی نمونه (نمایشی)",
               "option": 3
             }
-          ]
+          ],
+          "answerStatus": "confirmed"
         }
       ]
     }

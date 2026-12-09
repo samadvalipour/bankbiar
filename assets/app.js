@@ -4,6 +4,26 @@ const subjectSelect = document.querySelector('#subject');
 const status = document.querySelector('#status');
 const questions = document.querySelector('#questions');
 const header = document.querySelector('#exam-header');
+const drawer = document.querySelector('#exam-drawer');
+const menuToggle = document.querySelector('#menu-toggle');
+const applySelection = document.querySelector('#drawer-apply');
+
+menuToggle.addEventListener('click', () => {
+  drawer.showModal();
+  menuToggle.setAttribute('aria-expanded', 'true');
+  document.body.classList.add('drawer-open');
+});
+document.querySelector('#drawer-close').addEventListener('click', () => drawer.close());
+drawer.addEventListener('close', () => {
+  menuToggle.setAttribute('aria-expanded', 'false');
+  document.body.classList.remove('drawer-open');
+});
+drawer.addEventListener('click', event => {
+  const bounds = drawer.getBoundingClientRect();
+  const outside = event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom;
+  if (event.target === drawer && outside) drawer.close();
+});
+
 const number = value => new Intl.NumberFormat('fa-IR', {useGrouping: false}).format(value);
 let catalog = [];
 let currentExam = null;
@@ -12,6 +32,7 @@ let requestVersion = 0;
 function fillSelect(select, entries) {
   select.replaceChildren(...entries.map(([value, title]) => new Option(title, value)));
   select.disabled = entries.length === 0;
+  if (select === subjectSelect) applySelection.disabled = select.disabled;
 }
 
 async function readJson(path) {

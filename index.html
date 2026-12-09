@@ -9,20 +9,29 @@
 <script src="assets/app.js" defer></script>
 </head>
 <body>
-<header class="site-header"><div class="container d-flex align-items-center justify-content-between py-4"><a href="./" class="brand">بانک‌بیار<span>آرشیو آموزشی آزمون‌های بانکی</span></a><span class="header-label">مطالعه و مرور</span></div></header>
-<main class="container py-5">
-<div class="intro"><h1>از سؤال تا یادگیری</h1><p>آزمون و درس را انتخاب کنید و پاسخ هر سؤال را هنگام مطالعه باز کنید.</p></div>
-<div class="row g-4 align-items-start">
-<aside class="col-lg-3"><section class="filter-panel" aria-label="انتخاب آزمون">
-<label for="bank" class="form-label">بانک</label><select id="bank" class="form-select mb-4" disabled></select>
-<label for="exam" class="form-label">آزمون</label><select id="exam" class="form-select mb-4" disabled></select>
-<label for="subject" class="form-label">درس</label><select id="subject" class="form-select" disabled></select>
-</section></aside>
-<section class="col-lg-9" aria-label="سؤال‌های درس">
+<header class="site-header">
+  <div class="container header-content">
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-label="انتخاب بانک، آزمون و درس" aria-haspopup="dialog" aria-controls="exam-drawer" aria-expanded="false"><span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span><span>انتخاب آزمون</span></button>
+    <a href="./" class="brand">بانک‌بیار</a>
+  </div>
+</header>
+<dialog id="exam-drawer" class="exam-drawer" aria-labelledby="drawer-title">
+  <div class="drawer-content">
+    <div class="drawer-header"><h2 id="drawer-title">انتخاب آزمون</h2><button id="drawer-close" class="close-drawer" type="button" aria-label="بستن منوی انتخاب آزمون">×</button></div>
+    <div class="filter-panel">
+      <label for="bank" class="form-label">بانک</label><select id="bank" class="form-select mb-4" disabled></select>
+      <label for="exam" class="form-label">آزمون</label><select id="exam" class="form-select mb-4" disabled></select>
+      <label for="subject" class="form-label">درس</label><select id="subject" class="form-select" disabled></select>
+    </div>
+    <form method="dialog" class="drawer-footer"><button id="drawer-apply" class="btn study-button" disabled>مشاهده سؤال‌ها</button></form>
+  </div>
+</dialog>
+<main class="container study-content">
+<section aria-label="سؤال‌های درس">
 <p id="status" role="status" aria-live="polite">در حال دریافت فهرست آزمون‌ها…</p>
 <div id="exam-header" hidden><div class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-4"><div><p id="trail" class="small text-secondary mb-2"></p><h2 id="lesson-title"></h2><p id="question-count" class="text-secondary mb-0"></p></div><a id="pdf-link" class="btn btn-outline-secondary" target="_blank" rel="noopener" hidden>مشاهده PDF آزمون</a></div><p id="demo-notice" class="demo-notice" hidden>این آزمون و سؤال‌ها نمایشی هستند و به آزمون واقعی یک بانک تعلق ندارند.</p></div>
 <div id="questions"></div>
-</section></div></main>
+</section></main>
 <script type="x-tmpl-mustache" id="question-template">
 <article class="question-card">
   <div class="question-meta">سؤال {{number}}{{#page}} · صفحه {{page}} PDF{{/page}}</div>

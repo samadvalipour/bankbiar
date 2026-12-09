@@ -162,7 +162,7 @@ function selectBank() {
 
 function showBookletSection() {
   const type = window.location.hash.slice(1);
-  bookletType = Object.hasOwn(bookletTitles, type) ? type : null;
+  bookletType = type === 'general' ? type : null;
   ++requestVersion;
   currentExam = null;
   questions.replaceChildren();

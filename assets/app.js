@@ -172,6 +172,7 @@ function showBookletSection() {
   document.querySelector('#welcome').hidden = Boolean(bookletType);
   document.querySelector('#archive').hidden = !bookletType;
   menuToggle.hidden = !bookletType;
+  document.querySelector('#booklet-back').hidden = !bookletType;
   if (!bookletType) return;
   const title = document.querySelector('#booklet-title');
   title.textContent = bookletTitles[bookletType];

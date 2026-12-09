@@ -1,0 +1,9 @@
+[
+  {
+    "id": "demo",
+    "bank": "بانک نمونه",
+    "title": "آزمون نمایشی",
+    "year": 1403,
+    "file": "data/exams/demo.json"
+  }
+]

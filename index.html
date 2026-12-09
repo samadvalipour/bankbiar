@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بانک‌بیار | آرشیو آموزشی آزمون‌ها</title>
+<link rel="stylesheet" href="assets/vendor/bootstrap.rtl.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="container d-flex align-items-center justify-content-between py-4"><a href="./" class="brand">بانک‌بیار<span>آرشیو آموزشی آزمون‌های بانکی</span></a><span class="header-label">مطالعه و مرور</span></div></header>
+<main class="container py-5">
+<div class="intro"><h1>از سؤال تا یادگیری</h1><p>آزمون و درس را انتخاب کنید و پاسخ هر سؤال را هنگام مطالعه باز کنید.</p></div>
+<div class="row g-4 align-items-start">
+<aside class="col-lg-3"><section class="filter-panel" aria-label="انتخاب آزمون">
+<label for="bank" class="form-label">بانک</label><select id="bank" class="form-select mb-4" disabled></select>
+<label for="exam" class="form-label">آزمون</label><select id="exam" class="form-select mb-4" disabled></select>
+<label for="subject" class="form-label">درس</label><select id="subject" class="form-select" disabled></select>
+</section></aside>
+<section class="col-lg-9" aria-label="سؤال‌های درس">
+<p id="status" role="status" aria-live="polite">در حال دریافت فهرست آزمون‌ها…</p>
+<div id="exam-header" hidden><div class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-4"><div><p id="trail" class="small text-secondary mb-2"></p><h2 id="lesson-title"></h2><p id="question-count" class="text-secondary mb-0"></p></div><a id="pdf-link" class="btn btn-outline-secondary" target="_blank" rel="noopener" hidden>مشاهده PDF آزمون</a></div><p id="demo-notice" class="demo-notice" hidden>این آزمون و سؤال‌ها نمایشی هستند و به آزمون واقعی یک بانک تعلق ندارند.</p></div>
+<div id="questions"></div>
+</section></div></main>
+<template id="question-template"><article class="question-card"><div class="question-meta"></div><p class="question-text" dir="auto"></p><ol class="options"></ol><details class="answer"><summary><span class="closed-label">نمایش پاسخ تشریحی</span><span class="open-label">بستن پاسخ</span><span aria-hidden="true">⌄</span></summary><div class="answer-body"><p class="correct-answer"></p><p class="explanation"></p><ul class="option-explanations"></ul><aside class="notes" hidden><h3><span class="note-icon" aria-hidden="true">!</span> ملاحظات</h3><ul></ul></aside></div></details></article></template>
+</body></html>

@@ -1,0 +1,104 @@
+{
+  "id": "demo",
+  "bank": "بانک نمونه",
+  "title": "آزمون نمایشی",
+  "year": 1403,
+  "demo": true,
+  "pdf": null,
+  "subjects": [
+    {
+      "id": "english",
+      "title": "زبان انگلیسی",
+      "direction": "ltr",
+      "questions": [
+        {
+          "id": "en-1",
+          "number": 1,
+          "page": null,
+          "text": "Several safety recommendations have … by the committee.",
+          "options": [
+            "been made",
+            "made",
+            "to make",
+            "been making"
+          ],
+          "correctOption": 1,
+          "explanation": "توصیه‌ها «ارائه شده‌اند»، پس جمله مجهول است. ساختار حال کامل مجهول have/has + been + p.p. است.",
+          "optionExplanations": [
+            "ساختار حال کامل مجهول را کامل می‌کند.",
+            "ساختار معلوم می‌سازد و با فاعل جمله سازگار نیست.",
+            "مصدر در این ساختار بعد از have نمی‌آید.",
+            "ساختار استمراری معلوم می‌سازد و با معنای جمله سازگار نیست."
+          ],
+          "notes": [],
+          "answerSources": []
+        },
+        {
+          "id": "en-2",
+          "number": 2,
+          "page": null,
+          "text": "She … to school every day.",
+          "options": [
+            "go",
+            "goes",
+            "going",
+            "gone"
+          ],
+          "correctOption": 2,
+          "explanation": "عبارت every day عادت را نشان می‌دهد. در حال ساده، فعل برای she پسوند s یا es می‌گیرد.",
+          "optionExplanations": [
+            "برای I، you و فاعل جمع به کار می‌رود.",
+            "با فاعل سوم‌شخص مفرد هماهنگ است.",
+            "به‌تنهایی فعل کامل جمله نیست.",
+            "اسم مفعول است و اینجا کاربرد ندارد."
+          ],
+          "notes": [
+            "این منبع صرفاً برای نمایش نحوه ثبت پاسخ اشخاص ساخته شده است."
+          ],
+          "answerSources": [
+            {
+              "type": "individual",
+              "title": "پاسخ‌دهنده نمونه (نمایشی)",
+              "option": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "ریاضی",
+      "direction": "rtl",
+      "questions": [
+        {
+          "id": "math-1",
+          "number": 1,
+          "page": null,
+          "text": "۲۰ درصد عدد ۱۵۰ چقدر است؟",
+          "options": [
+            "۱۵",
+            "۲۰",
+            "۳۰",
+            "۵۰"
+          ],
+          "correctOption": 3,
+          "explanation": "۲۰ درصد یعنی یک‌پنجم. با تقسیم ۱۵۰ بر ۵، عدد ۳۰ به دست می‌آید.",
+          "optionExplanations": [
+            "۱۰ درصد عدد ۱۵۰ است.",
+            "مقدار درصد را با حاصل محاسبه اشتباه گرفته است.",
+            "حاصل درست محاسبه است.",
+            "یک‌سوم عدد ۱۵۰ است."
+          ],
+          "notes": [],
+          "answerSources": [
+            {
+              "type": "unofficial-key",
+              "title": "کلید غیررسمی نمونه (نمایشی)",
+              "option": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -152,8 +152,9 @@ summary::-webkit-details-marker { display: none; }
 #catalog-status { margin-top: 20px; }
 .archive-navigation { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px; }
 .archive-navigation h1 { font-size: 1.15rem; margin: 0; }
-.booklet-back { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--accent); text-decoration: none; font-size: .85rem; white-space: nowrap; }
-.booklet-back span[aria-hidden] { font-size: 1.4rem; }
+.booklet-back { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; color: var(--accent); text-decoration: none; font-size: .85rem; white-space: nowrap; }
+.back-icon { flex-shrink: 0; }
+.booklet-back:hover { background: #edf5f1; color: var(--accent); }
 @media (min-width: 768px) {
   .welcome-screen { padding-block: 80px; }
   .booklet-choices { grid-template-columns: repeat(2, minmax(0, 1fr)); }

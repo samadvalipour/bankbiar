@@ -38,5 +38,13 @@
     "year": 1403,
     "bookletType": "general",
     "file": "data/exams/saderat-1403-general.json"
+  },
+  {
+    "id": "sina-1403-general",
+    "bank": "بانک سینا",
+    "title": "آزمون استخدامی بانک سینا ـ بانکدار شعب",
+    "year": 1403,
+    "bookletType": "general",
+    "file": "data/exams/sina-1403-general.json"
   }
 ]

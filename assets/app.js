@@ -71,8 +71,8 @@ function renderSubject() {
     answer: document.querySelector('#answer-template').innerHTML,
     notes: document.querySelector('#notes-template').innerHTML,
   };
-  questions.innerHTML = subject.questions.map(question =>
-    Mustache.render(template, questionView(question, subject.direction), partials)
+  questions.innerHTML = subject.questions.map((question, index) =>
+    Mustache.render(template, questionView(question, subject.direction, index), partials)
   ).join('');
 }
 
@@ -95,20 +95,21 @@ function sourceView(source, answerIndex) {
   return {description, url};
 }
 
-function questionView(question, direction) {
+function questionView(question, direction, questionIndex) {
   const answerIndex = question.correctOption;
   const hasAnswer = Number.isInteger(answerIndex) && answerIndex >= 1 && answerIndex <= question.options.length;
   const notes = [...(question.notes || [])];
   if (!hasAnswer) notes.unshift('گزینه صحیح هنوز قابل تعیین نیست و این سؤال نیازمند بررسی است.');
   const sources = (question.answerSources || []).map(source => sourceView(source, answerIndex));
   return {
+    questionIndex,
     number: number(question.number),
     page: question.page ? number(question.page) : null,
     text: question.text,
     direction: ['rtl', 'ltr'].includes(direction) ? direction : 'auto',
     image: safeLocalPath(question.image),
     imageAlt: question.imageAlt || 'تصویر سؤال',
-    options: question.options,
+    options: question.options.map((text, index) => ({text, value: index + 1, number: number(index + 1)})),
     answerLabel: hasAnswer
       ? `گزینه صحیح ${number(answerIndex)} — ${question.options[answerIndex - 1]}`
       : 'پاسخ نیازمند بررسی است',
@@ -180,6 +181,33 @@ function showBookletSection() {
   fillSelect(bankSelect, [...new Set(availableExams().map(item => item.bank))].map(bank => [bank, bank]));
   selectBank();
 }
+
+questions.addEventListener('click', event => {
+  const button = event.target.closest('.option-button');
+  if (!button) return;
+  const card = button.closest('.question-card');
+  const subject = currentExam.subjects.find(item => item.id === subjectSelect.value);
+  const question = subject.questions[Number(card.dataset.questionIndex)];
+  const selectedOption = Number(button.dataset.option);
+  const hasAnswer = Number.isInteger(question.correctOption)
+    && question.correctOption >= 1
+    && question.correctOption <= question.options.length;
+
+  for (const option of card.querySelectorAll('.option-button')) {
+    option.classList.remove('is-selected', 'is-correct', 'is-incorrect');
+    option.setAttribute('aria-pressed', 'false');
+  }
+  button.classList.add('is-selected');
+  button.setAttribute('aria-pressed', 'true');
+  const feedback = card.querySelector('.choice-feedback');
+  if (!hasAnswer) {
+    feedback.textContent = 'پاسخ این سؤال نیازمند بررسی است.';
+    return;
+  }
+  const isCorrect = selectedOption === question.correctOption;
+  button.classList.add(isCorrect ? 'is-correct' : 'is-incorrect');
+  feedback.textContent = isCorrect ? 'گزینه انتخاب‌شده درست است.' : 'گزینه انتخاب‌شده نادرست است.';
+});
 
 bankSelect.addEventListener('change', selectBank);
 yearSelect.addEventListener('change', selectYear);

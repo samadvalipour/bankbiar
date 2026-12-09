@@ -45,11 +45,14 @@
 <div id="questions"></div>
 </section></div></main>
 <script type="x-tmpl-mustache" id="question-template">
-<article class="question-card">
+<article class="question-card" data-question-index="{{questionIndex}}">
   <div class="question-meta">سؤال {{number}}{{#page}} · صفحه {{page}} PDF{{/page}}</div>
   <p class="question-text" dir="{{direction}}">{{text}}</p>
   {{#image}}<img class="question-image" src="{{image}}" alt="{{imageAlt}}">{{/image}}
-  <ol class="options" dir="{{direction}}">{{#options}}<li>{{.}}</li>{{/options}}</ol>
+  <ol class="options" dir="{{direction}}">
+    {{#options}}<li><button type="button" class="option-button" data-option="{{value}}" aria-pressed="false"><span class="option-number" aria-hidden="true">{{number}}</span><span>{{text}}</span></button></li>{{/options}}
+  </ol>
+  <p class="choice-feedback visually-hidden" role="status" aria-live="polite"></p>
   {{> answer}}
 </article>
 </script>

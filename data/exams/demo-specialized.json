@@ -1,0 +1,46 @@
+{
+  "id": "demo-specialized",
+  "bank": "بانک نمونه",
+  "title": "آزمون تخصصی نمایشی",
+  "year": 1403,
+  "demo": true,
+  "pdf": null,
+  "subjects": [
+    {
+      "id": "math",
+      "title": "ریاضی",
+      "direction": "rtl",
+      "questions": [
+        {
+          "id": "math-1",
+          "number": 1,
+          "page": null,
+          "text": "۲۰ درصد عدد ۱۵۰ چقدر است؟",
+          "options": [
+            "۱۵",
+            "۲۰",
+            "۳۰",
+            "۵۰"
+          ],
+          "correctOption": 3,
+          "explanation": "۲۰ درصد یعنی یک‌پنجم. با تقسیم ۱۵۰ بر ۵، عدد ۳۰ به دست می‌آید.",
+          "optionExplanations": [
+            "۱۰ درصد عدد ۱۵۰ است.",
+            "مقدار درصد را با حاصل محاسبه اشتباه گرفته است.",
+            "حاصل درست محاسبه است.",
+            "یک‌سوم عدد ۱۵۰ است."
+          ],
+          "notes": [],
+          "answerSources": [
+            {
+              "type": "unofficial-key",
+              "title": "کلید غیررسمی نمونه (نمایشی)",
+              "option": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bookletType": "specialized"
+}

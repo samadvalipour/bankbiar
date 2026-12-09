@@ -4,6 +4,15 @@
     "bank": "بانک نمونه",
     "title": "آزمون نمایشی",
     "year": 1403,
-    "file": "data/exams/demo.json"
+    "file": "data/exams/demo.json",
+    "bookletType": "general"
+  },
+  {
+    "id": "demo-specialized",
+    "bank": "بانک نمونه",
+    "title": "آزمون تخصصی نمایشی",
+    "year": 1403,
+    "bookletType": "specialized",
+    "file": "data/exams/demo-specialized.json"
   }
 ]

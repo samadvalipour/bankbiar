@@ -1,4 +1,5 @@
 const bankSelect = document.querySelector('#bank');
+const yearSelect = document.querySelector('#year');
 const examSelect = document.querySelector('#exam');
 const subjectSelect = document.querySelector('#subject');
 const status = document.querySelector('#status');
@@ -27,6 +28,8 @@ drawer.addEventListener('click', event => {
 const number = value => new Intl.NumberFormat('fa-IR', {useGrouping: false}).format(value);
 let catalog = [];
 let currentExam = null;
+let bookletType = null;
+const bookletTitles = {general: 'دفترچه‌های عمومی', specialized: 'دفترچه‌های تخصصی'};
 let requestVersion = 0;
 
 function fillSelect(select, entries) {
@@ -53,7 +56,7 @@ function renderSubject() {
   const subject = currentExam.subjects.find(item => item.id === subjectSelect.value);
   if (!subject) return;
   header.hidden = false;
-  document.querySelector('#trail').textContent = `${currentExam.bank} / ${currentExam.title} / ${number(currentExam.year)}`;
+  document.querySelector('#trail').textContent = `${bookletTitles[bookletType]} / ${currentExam.bank} / ${currentExam.title} / ${number(currentExam.year)}`;
   document.querySelector('#lesson-title').textContent = subject.title;
   document.querySelector('#question-count').textContent = `${number(subject.questions.length)} سؤال`;
   document.querySelector('#demo-notice').hidden = !currentExam.demo;
@@ -123,7 +126,7 @@ async function loadExam() {
   questions.replaceChildren();
   header.hidden = true;
   fillSelect(subjectSelect, []);
-  const entry = catalog.find(item => item.id === examSelect.value);
+  const entry = availableExams().find(item => item.id === examSelect.value);
   if (!entry) { status.textContent = 'آزمونی ثبت نشده است.'; return; }
   status.textContent = 'در حال دریافت سؤال‌ها…';
   try {
@@ -141,21 +144,55 @@ async function loadExam() {
   }
 }
 
-function selectBank() {
-  fillSelect(examSelect, catalog.filter(item => item.bank === bankSelect.value).map(item => [item.id, `${item.title} — ${number(item.year)}`]));
+function availableExams() {
+  return catalog.filter(item => (item.bookletType || 'general') === bookletType);
+}
+
+function selectYear() {
+  const entries = availableExams().filter(item => item.bank === bankSelect.value && String(item.year) === yearSelect.value);
+  fillSelect(examSelect, entries.map(item => [item.id, item.title]));
   loadExam();
 }
 
+function selectBank() {
+  const years = [...new Set(availableExams().filter(item => item.bank === bankSelect.value).map(item => item.year))].sort((a, b) => b - a);
+  fillSelect(yearSelect, years.map(year => [String(year), number(year)]));
+  selectYear();
+}
+
+function showBookletSection() {
+  const type = window.location.hash.slice(1);
+  bookletType = Object.hasOwn(bookletTitles, type) ? type : null;
+  ++requestVersion;
+  currentExam = null;
+  questions.replaceChildren();
+  header.hidden = true;
+  status.textContent = '';
+  if (drawer.open) drawer.close();
+  document.querySelector('#welcome').hidden = Boolean(bookletType);
+  document.querySelector('#archive').hidden = !bookletType;
+  menuToggle.hidden = !bookletType;
+  if (!bookletType) return;
+  const title = document.querySelector('#booklet-title');
+  title.textContent = bookletTitles[bookletType];
+  title.focus();
+  fillSelect(bankSelect, [...new Set(availableExams().map(item => item.bank))].map(bank => [bank, bank]));
+  selectBank();
+}
+
 bankSelect.addEventListener('change', selectBank);
+yearSelect.addEventListener('change', selectYear);
 examSelect.addEventListener('change', loadExam);
 subjectSelect.addEventListener('change', renderSubject);
+window.addEventListener('hashchange', showBookletSection);
 (async () => {
+  const catalogStatus = document.querySelector('#catalog-status');
   try {
     catalog = await readJson('data/catalog.json');
-    fillSelect(bankSelect, [...new Set(catalog.map(item => item.bank))].map(bank => [bank, bank]));
-    if (!catalog.length) { status.textContent = 'هنوز آزمونی به آرشیو اضافه نشده است.'; return; }
-    selectBank();
+    catalogStatus.textContent = '';
+    showBookletSection();
   } catch {
-    status.textContent = 'دریافت فهرست انجام نشد. صفحه را دوباره بارگذاری کنید.';
+    catalogStatus.textContent = 'دریافت فهرست انجام نشد. صفحه را دوباره بارگذاری کنید.';
+    status.textContent = catalogStatus.textContent;
   }
 })();

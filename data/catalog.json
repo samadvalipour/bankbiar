@@ -14,5 +14,13 @@
     "year": 1403,
     "bookletType": "specialized",
     "file": "data/exams/demo-specialized.json"
+  },
+  {
+    "id": "mellat-1401-general",
+    "bank": "بانک ملت",
+    "title": "آزمون استخدامی بانک ملت",
+    "year": 1401,
+    "bookletType": "general",
+    "file": "data/exams/mellat-1401-general.json"
   }
 ]

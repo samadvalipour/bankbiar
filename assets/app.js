@@ -42,67 +42,58 @@ function renderSubject() {
   pdf.removeAttribute('href');
   if (pdfPath) pdf.href = pdfPath;
   status.textContent = subject.questions.length ? '' : 'هنوز سؤالی برای این درس ثبت نشده است.';
-  for (const question of subject.questions) {
-    const card = document.querySelector('#question-template').content.cloneNode(true);
-    card.querySelector('.question-meta').textContent = `سؤال ${number(question.number)}${question.page ? ` · صفحه ${number(question.page)} PDF` : ''}`;
-    const questionText = card.querySelector('.question-text');
-    questionText.textContent = question.text;
-    questionText.dir = subject.direction || 'auto';
-    const options = card.querySelector('.options');
-    options.dir = subject.direction || 'auto';
-    for (const text of question.options) {
-      const li = document.createElement('li');
-      li.textContent = text;
-      options.append(li);
-    }
-    const imagePath = safeLocalPath(question.image);
-    if (imagePath) {
-      const image = document.createElement('img');
-      image.src = imagePath;
-      image.alt = question.imageAlt || 'تصویر سؤال';
-      image.className = 'question-image';
-      options.before(image);
-    }
-    const answerIndex = question.correctOption;
-    card.querySelector('.correct-answer').textContent = Number.isInteger(answerIndex) && answerIndex >= 1 && answerIndex <= question.options.length
+  const template = document.querySelector('#question-template').innerHTML;
+  const partials = {
+    answer: document.querySelector('#answer-template').innerHTML,
+    notes: document.querySelector('#notes-template').innerHTML,
+  };
+  questions.innerHTML = subject.questions.map(question =>
+    Mustache.render(template, questionView(question, subject.direction), partials)
+  ).join('');
+}
+
+function sourceView(source, answerIndex) {
+  const types = {
+    'official-key': 'کلید رسمی',
+    'unofficial-key': 'کلید غیررسمی',
+    individual: 'پاسخ یک فرد',
+    publisher: 'پاسخ ناشر',
+  };
+  const page = source.page ? `، صفحه ${number(source.page)}` : '';
+  const option = source.option == null ? 'فاقد گزینه مشخص' : `گزینه ${number(source.option)}`;
+  const disagreement = source.option != null && answerIndex != null && source.option !== answerIndex;
+  const description = `${types[source.type] || 'منبع پاسخ'} «${source.title}»${page}، ${option}.${disagreement ? ' با پاسخ آموزشی اختلاف دارد.' : ''}`;
+  let url = null;
+  try {
+    const parsed = new URL(source.url);
+    if (['https:', 'http:'].includes(parsed.protocol)) url = parsed.href;
+  } catch { /* Optional source links must be valid HTTP URLs. */ }
+  return {description, url};
+}
+
+function questionView(question, direction) {
+  const answerIndex = question.correctOption;
+  const hasAnswer = Number.isInteger(answerIndex) && answerIndex >= 1 && answerIndex <= question.options.length;
+  const notes = [...(question.notes || [])];
+  if (!hasAnswer) notes.unshift('گزینه صحیح هنوز قابل تعیین نیست و این سؤال نیازمند بررسی است.');
+  const sources = (question.answerSources || []).map(source => sourceView(source, answerIndex));
+  return {
+    number: number(question.number),
+    page: question.page ? number(question.page) : null,
+    text: question.text,
+    direction: ['rtl', 'ltr'].includes(direction) ? direction : 'auto',
+    image: safeLocalPath(question.image),
+    imageAlt: question.imageAlt || 'تصویر سؤال',
+    options: question.options,
+    answerLabel: hasAnswer
       ? `گزینه صحیح ${number(answerIndex)} — ${question.options[answerIndex - 1]}`
-      : 'پاسخ نیازمند بررسی است';
-    card.querySelector('.explanation').textContent = question.explanation;
-    const explanations = card.querySelector('.option-explanations');
-    (question.optionExplanations || []).forEach((text, index) => {
-      const li = document.createElement('li');
-      li.textContent = `گزینه ${number(index + 1)} — ${text}`;
-      explanations.append(li);
-    });
-    const notes = [...(question.notes || [])];
-    for (const source of question.answerSources || []) {
-      const types = {'official-key': 'کلید رسمی', 'unofficial-key': 'کلید غیررسمی', individual: 'پاسخ یک فرد'};
-      notes.push(`${types[source.type] || 'منبع پاسخ'} «${source.title}»${source.page ? `، صفحه ${number(source.page)}` : ''}، ${source.option == null ? 'فاقد گزینه مشخص' : `گزینه ${number(source.option)}`}${source.option != null && answerIndex != null && source.option !== answerIndex ? '؛ با پاسخ آموزشی اختلاف دارد.' : '.'}`);
-    }
-    const notesBox = card.querySelector('.notes');
-    notesBox.hidden = notes.length === 0;
-    for (const note of notes) {
-      const li = document.createElement('li');
-      li.textContent = note;
-      notesBox.querySelector('ul').append(li);
-    }
-    for (const source of question.answerSources || []) {
-      if (!source.url) continue;
-      try {
-        const url = new URL(source.url);
-        if (!['https:', 'http:'].includes(url.protocol)) continue;
-        const li = document.createElement('li');
-        const link = document.createElement('a');
-        link.href = url.href;
-        link.textContent = `مشاهده منبع «${source.title}»`;
-        link.target = '_blank';
-        link.rel = 'noopener noreferrer';
-        li.append(link);
-        notesBox.querySelector('ul').append(li);
-      } catch { /* Invalid optional source URLs are omitted. */ }
-    }
-    questions.append(card);
-  }
+      : 'پاسخ نیازمند بررسی است',
+    explanation: question.explanation,
+    optionExplanations: (question.optionExplanations || []).map((text, index) => ({number: number(index + 1), text})),
+    notes,
+    sources,
+    hasNotes: notes.length > 0 || sources.length > 0,
+  };
 }
 
 async function loadExam() {

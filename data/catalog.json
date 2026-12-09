@@ -30,5 +30,13 @@
     "year": 1394,
     "bookletType": "general",
     "file": "data/exams/saderat-1394-general.json"
+  },
+  {
+    "id": "saderat-1403-general",
+    "bank": "بانک صادرات",
+    "title": "آزمون استخدامی بانک صادرات",
+    "year": 1403,
+    "bookletType": "general",
+    "file": "data/exams/saderat-1403-general.json"
   }
 ]

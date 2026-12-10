@@ -62,5 +62,13 @@
     "year": 1405,
     "bookletType": "general",
     "file": "data/exams/sina-1405-general.json"
+  },
+  {
+    "id": "refah-1401-general",
+    "bank": "بانک رفاه کارگران",
+    "title": "بخشی از سؤال‌های بازنشرشده آزمون بانک رفاه",
+    "year": 1401,
+    "bookletType": "general",
+    "file": "data/exams/refah-1401-general.json"
   }
 ]

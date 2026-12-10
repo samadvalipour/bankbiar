@@ -13,7 +13,8 @@
     "title": "آزمون استخدامی بانک ملت",
     "year": 1401,
     "bookletType": "general",
-    "file": "data/exams/mellat-1401-general.json"
+    "file": "data/exams/mellat-1401-general.json",
+    "organizer": "ایران آزمون"
   },
   {
     "id": "mellat-1400-general",
@@ -21,7 +22,8 @@
     "title": "آزمون استخدامی بانک ملت",
     "year": 1400,
     "bookletType": "general",
-    "file": "data/exams/mellat-1400-general.json"
+    "file": "data/exams/mellat-1400-general.json",
+    "organizer": "ایران آزمون"
   },
   {
     "id": "saderat-1394-general",
@@ -29,7 +31,8 @@
     "title": "آزمون استخدامی بانک صادرات",
     "year": 1394,
     "bookletType": "general",
-    "file": "data/exams/saderat-1394-general.json"
+    "file": "data/exams/saderat-1394-general.json",
+    "organizer": "ایران آزمون"
   },
   {
     "id": "saderat-1403-general",
@@ -37,7 +40,8 @@
     "title": "آزمون استخدامی بانک صادرات",
     "year": 1403,
     "bookletType": "general",
-    "file": "data/exams/saderat-1403-general.json"
+    "file": "data/exams/saderat-1403-general.json",
+    "organizer": "ایران آزمون"
   },
   {
     "id": "sina-1403-general",
@@ -45,7 +49,8 @@
     "title": "آزمون استخدامی بانک سینا ـ بانکدار شعب",
     "year": 1403,
     "bookletType": "general",
-    "file": "data/exams/sina-1403-general.json"
+    "file": "data/exams/sina-1403-general.json",
+    "organizer": "ایران آزمون"
   },
   {
     "id": "sina-1404-general",
@@ -53,7 +58,8 @@
     "title": "آزمون استخدامی بانک سینا ـ بانکدار شعب",
     "year": 1404,
     "bookletType": "general",
-    "file": "data/exams/sina-1404-general.json"
+    "file": "data/exams/sina-1404-general.json",
+    "organizer": "ایران آزمون"
   },
   {
     "id": "sina-1405-general",
@@ -61,7 +67,8 @@
     "title": "آزمون استخدامی بانک سینا ـ بانکدار شعب",
     "year": 1405,
     "bookletType": "general",
-    "file": "data/exams/sina-1405-general.json"
+    "file": "data/exams/sina-1405-general.json",
+    "organizer": "ایران آزمون"
   },
   {
     "id": "refah-1401-general",
@@ -69,7 +76,8 @@
     "title": "بخشی از سؤال‌های بازنشرشده آزمون بانک رفاه",
     "year": 1401,
     "bookletType": "general",
-    "file": "data/exams/refah-1401-general.json"
+    "file": "data/exams/refah-1401-general.json",
+    "organizer": "ایران آزمون"
   },
   {
     "id": "refah-1402-general",
@@ -77,7 +85,8 @@
     "title": "آزمون رده شغلی بانکدار ـ بانک رفاه",
     "year": 1402,
     "bookletType": "general",
-    "file": "data/exams/refah-1402-general.json"
+    "file": "data/exams/refah-1402-general.json",
+    "organizer": "ایران آزمون"
   },
   {
     "id": "refah-1404-general",
@@ -85,6 +94,7 @@
     "title": "آزمون استخدامی بانک رفاه ـ بانکدار شعب",
     "year": 1404,
     "bookletType": "general",
-    "file": "data/exams/refah-1404-general.json"
+    "file": "data/exams/refah-1404-general.json",
+    "organizer": "ایران آزمون"
   }
 ]

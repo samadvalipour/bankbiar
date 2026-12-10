@@ -1,4 +1,5 @@
 const bankSelect = document.querySelector('#bank');
+const organizerSelect = document.querySelector('#organizer');
 const yearSelect = document.querySelector('#year');
 const examSelect = document.querySelector('#exam');
 const subjectSelect = document.querySelector('#subject');
@@ -56,7 +57,7 @@ function renderSubject() {
   const subject = currentExam.subjects.find(item => item.id === subjectSelect.value);
   if (!subject) return;
   header.hidden = false;
-  document.querySelector('#trail').textContent = `${bookletTitles[bookletType]} / ${currentExam.bank} / ${currentExam.title} / ${number(currentExam.year)}`;
+  document.querySelector('#trail').textContent = `${bookletTitles[bookletType]} / ${currentExam.bank} / ${examOrganizer(currentExam)} / ${currentExam.title} / ${number(currentExam.year)}`;
   document.querySelector('#lesson-title').textContent = subject.title;
   document.querySelector('#question-count').textContent = `${number(subject.questions.length)} سؤال`;
   document.querySelector('#demo-notice').hidden = !currentExam.demo;
@@ -159,16 +160,31 @@ function availableExams() {
   return catalog.filter(item => (item.bookletType || 'general') === bookletType);
 }
 
+function examOrganizer(exam) {
+  return typeof exam.organizer === 'string' && exam.organizer.trim() ? exam.organizer.trim() : 'نامشخص';
+}
+
+function filteredBankExams() {
+  return availableExams().filter(item => item.bank === bankSelect.value &&
+    (!organizerSelect.value || examOrganizer(item) === organizerSelect.value));
+}
+
 function selectYear() {
-  const entries = availableExams().filter(item => item.bank === bankSelect.value && String(item.year) === yearSelect.value);
+  const entries = filteredBankExams().filter(item => String(item.year) === yearSelect.value);
   fillSelect(examSelect, entries.map(item => [item.id, item.title]));
   loadExam();
 }
 
-function selectBank() {
-  const years = [...new Set(availableExams().filter(item => item.bank === bankSelect.value).map(item => item.year))].sort((a, b) => b - a);
+function selectOrganizer() {
+  const years = [...new Set(filteredBankExams().map(item => item.year))].sort((a, b) => b - a);
   fillSelect(yearSelect, years.map(year => [String(year), number(year)]));
   selectYear();
+}
+
+function selectBank() {
+  const organizers = [...new Set(availableExams().filter(item => item.bank === bankSelect.value).map(examOrganizer))];
+  fillSelect(organizerSelect, organizers.length ? [['', 'همه برگزارکنندگان'], ...organizers.map(title => [title, title])] : []);
+  selectOrganizer();
 }
 
 function showBookletSection() {
@@ -234,6 +250,7 @@ questions.addEventListener('click', event => {
 });
 
 bankSelect.addEventListener('change', selectBank);
+organizerSelect.addEventListener('change', selectOrganizer);
 yearSelect.addEventListener('change', selectYear);
 examSelect.addEventListener('change', loadExam);
 subjectSelect.addEventListener('change', renderSubject);

@@ -70,5 +70,13 @@
     "year": 1401,
     "bookletType": "general",
     "file": "data/exams/refah-1401-general.json"
+  },
+  {
+    "id": "refah-1402-general",
+    "bank": "بانک رفاه کارگران",
+    "title": "آزمون رده شغلی بانکدار ـ بانک رفاه",
+    "year": 1402,
+    "bookletType": "general",
+    "file": "data/exams/refah-1402-general.json"
   }
 ]

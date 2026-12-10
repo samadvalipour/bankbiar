@@ -116,6 +116,7 @@ function questionView(question, direction, questionIndex) {
     text: question.text,
     direction: ['rtl', 'ltr'].includes(direction) ? direction : 'auto',
     image: safeLocalPath(question.image),
+    sourceImage: safeLocalPath(question.sourceImage),
     imageAlt: question.imageAlt || 'تصویر سؤال',
     options: question.options.map((text, index) => ({text, value: index + 1, number: number(index + 1)})),
     needsReview,
@@ -126,7 +127,7 @@ function questionView(question, direction, questionIndex) {
     optionExplanations: (question.optionExplanations || []).map((text, index) => ({number: number(index + 1), text})),
     notes,
     sources,
-    hasNotes: notes.length > 0 || sources.length > 0,
+    hasNotes: notes.length > 0 || sources.length > 0 || Boolean(safeLocalPath(question.sourceImage)),
   };
 }
 

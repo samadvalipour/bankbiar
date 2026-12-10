@@ -8,7 +8,7 @@
       "year": 1401,
       "file": "data/english/mellat-1401-general.json",
       "questions": 7,
-      "words": 163
+      "words": 265
     },
     {
       "examId": "mellat-1400-general",
@@ -17,7 +17,7 @@
       "year": 1400,
       "file": "data/english/mellat-1400-general.json",
       "questions": 15,
-      "words": 579
+      "words": 790
     },
     {
       "examId": "saderat-1394-general",
@@ -26,7 +26,7 @@
       "year": 1394,
       "file": "data/english/saderat-1394-general.json",
       "questions": 17,
-      "words": 839
+      "words": 1043
     },
     {
       "examId": "saderat-1403-general",
@@ -35,7 +35,7 @@
       "year": 1403,
       "file": "data/english/saderat-1403-general.json",
       "questions": 10,
-      "words": 248
+      "words": 369
     },
     {
       "examId": "sina-1403-general",
@@ -44,7 +44,7 @@
       "year": 1403,
       "file": "data/english/sina-1403-general.json",
       "questions": 20,
-      "words": 799
+      "words": 1081
     },
     {
       "examId": "sina-1404-general",
@@ -53,7 +53,7 @@
       "year": 1404,
       "file": "data/english/sina-1404-general.json",
       "questions": 20,
-      "words": 1482
+      "words": 1725
     },
     {
       "examId": "sina-1405-general",
@@ -62,7 +62,7 @@
       "year": 1405,
       "file": "data/english/sina-1405-general.json",
       "questions": 20,
-      "words": 2110
+      "words": 2353
     },
     {
       "examId": "refah-1402-general",
@@ -71,7 +71,7 @@
       "year": 1402,
       "file": "data/english/refah-1402-general.json",
       "questions": 15,
-      "words": 347
+      "words": 559
     },
     {
       "examId": "refah-1404-general",
@@ -80,7 +80,7 @@
       "year": 1404,
       "file": "data/english/refah-1404-general.json",
       "questions": 20,
-      "words": 1088
+      "words": 1398
     }
   ]
 }

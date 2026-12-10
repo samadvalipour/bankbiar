@@ -1815,14 +1815,20 @@
           "answerStatus": "confirmed",
           "explanation": "Comprehend یعنی فهمیدن و درک‌کردن؛ همان understand است.",
           "optionExplanations": [
-            "فراموش‌کردن است.",
-            "انتقادکردن است.",
-            "جلوگیری‌کردن است.",
-            "فهمیدن است."
+            "فراموش کردن؛ فراموش‌کردن است.",
+            "انتقاد کردن؛ انتقادکردن است.",
+            "جلوگیری کردن؛ جلوگیری‌کردن است.",
+            "فهمیدن؛ فهمیدن است."
           ],
           "notes": [],
           "answerSources": [],
-          "sourceImage": "images/refah-1402/page-5.png"
+          "sourceImage": "images/refah-1402/page-5.png",
+          "answerGuide": {
+            "translation": "زندانی نتوانست بفهمد قاضی به وکیلش چه گفت. پرسش: comprehend چه معنی می‌دهد؟",
+            "sentenceGrammar": "The prisoner فاعل است و پس از could not، فعل comprehend ساده می‌آید. بخش what the judge said مفعولِ آن است؛ در این پرسش غیرمستقیم، the judge قبل از فعل said قرار دارد.",
+            "focusTitle": "نکتهٔ اصلی سؤال — معنی comprehend",
+            "testStrategy": "به ناتوانی در فهم گفتهٔ قاضی توجه کن؛ understand نزدیک‌ترین معنی است."
+          }
         },
         {
           "id": "refah-1402-062",
@@ -1839,10 +1845,10 @@
           "answerStatus": "confirmed",
           "explanation": "بعد از a به اسم مفرد نیاز داریم: a wonder یعنی یک شگفتی. wonderful صفت است و بدون اسم بعد از a نمی‌آید.",
           "optionExplanations": [
-            "اسم مفرد و مناسب است.",
-            "جمع است و با a نمی‌آید.",
-            "صفت است؛ در این ساخت اسم ندارد.",
-            "قید است و جای اسم نمی‌نشیند."
+            "شگفتی؛ اسم مفرد؛ اسم مفرد و مناسب است.",
+            "شگفتی‌ها؛ جمع؛ جمع است و با a نمی‌آید.",
+            "شگفت‌انگیز؛ صفت؛ صفت است؛ در این ساخت اسم ندارد.",
+            "به شکل عالی؛ قید؛ قید است و جای اسم نمی‌نشیند."
           ],
           "notes": [
             "در تصویر گزینه 3 علامت خورده است. هویت و صلاحیت پاسخ‌دهنده مشخص نیست. این انتخاب با پاسخ مستقل تفاوت دارد؛ دلیل در توضیح آمده است."
@@ -1855,7 +1861,13 @@
               "page": 5
             }
           ],
-          "sourceImage": "images/refah-1402/page-5.png"
+          "sourceImage": "images/refah-1402/page-5.png",
+          "answerGuide": {
+            "translation": "اینکه در آزمون قبول شدی مایهٔ شگفتی است.",
+            "sentenceGrammar": "It is a ... بخش اصلی است و بعد از a به اسم مفرد نیاز دارد. بندِ that you passed the exam محتوای آن شگفتی را بیان می‌کند و passed فعل گذشته است.",
+            "focusTitle": "گرامر اصلی سؤال — اسم پس از حرف تعریف a",
+            "testStrategy": "بعد از a اسمِ مفرد لازم است؛ wonder را از صفت و قید و اسم جمع جدا کن."
+          }
         },
         {
           "id": "refah-1402-063",
@@ -1872,14 +1884,20 @@
           "answerStatus": "confirmed",
           "explanation": "Official در ترکیب official letter یعنی رسمی؛ formal نزدیک‌ترین معنی میان گزینه‌هاست.",
           "optionExplanations": [
-            "فوری است؛ با immediately تناسب دارد اما معنی official نیست.",
-            "رسمی است.",
-            "طبیعی است.",
-            "غیرعادی است."
+            "فوری؛ فوری است؛ با immediately تناسب دارد اما معنی official نیست.",
+            "رسمی؛ رسمی است.",
+            "طبیعی؛ طبیعی است.",
+            "غیرعادی؛ غیرعادی است."
           ],
           "notes": [],
           "answerSources": [],
-          "sourceImage": "images/refah-1402/page-5.png"
+          "sourceImage": "images/refah-1402/page-5.png",
+          "answerGuide": {
+            "translation": "مرد نامه‌ای رسمی از بانک دریافت کرد که باید بدهی‌هایش را فوراً بپردازد. پرسش: official چه معنی می‌دهد؟",
+            "sentenceGrammar": "The man فاعل و received فعل گذشته است. official صفتِ letter است؛ from the bank فرستنده و مصدر to pay موضوع پرداخت را بیان می‌کند، و immediately قیدِ زمان انجام آن است.",
+            "focusTitle": "نکتهٔ اصلی سؤال — رسمی بودن نامه",
+            "testStrategy": "نامه از بانک آمده و صفتش official است؛ formal معنی رسمی دارد، نه صرفاً فوری."
+          }
         },
         {
           "id": "refah-1402-064",
@@ -1896,14 +1914,20 @@
           "answerStatus": "confirmed",
           "explanation": "بین the و of به اسم نیاز داریم. Elimination یعنی حذف؛ eliminate فعلِ حذف‌کردن است.",
           "optionExplanations": [
-            "فعل ساده است.",
-            "فعل حال سوم‌شخص است.",
-            "شکل گذشته یا قسمت سوم فعل است.",
-            "اسمِ حذف است."
+            "حذف کردن؛ فعل ساده؛ فعل ساده است.",
+            "حذف می‌کند؛ فعل حال سوم‌شخص است.",
+            "حذف‌شده؛ گذشته یا شکل سوم؛ شکل گذشته یا قسمت سوم فعل است.",
+            "حذف؛ اسم؛ اسمِ حذف است."
           ],
           "notes": [],
           "answerSources": [],
-          "sourceImage": "images/refah-1402/page-5.png"
+          "sourceImage": "images/refah-1402/page-5.png",
+          "answerGuide": {
+            "translation": "استادم با من دربارهٔ حذف اشتباه‌ها از نوشته‌ام صحبت کرد. او گفت تمام اشتباه‌ها را حذف کنم.",
+            "sentenceGrammar": "My professor فاعلِ talked در گذشته است. بعد از حرف اضافهٔ about، گروه اسمیِ the ... of the mistakes آمده؛ در told me to remove، ضمیر me مفعول و to remove مصدرِ کار درخواستی است.",
+            "focusTitle": "گرامر اصلی سؤال — اسم‌سازی و elimination",
+            "testStrategy": "the قبل و of بعد از جای خالی، جایگاه اسم را نشان می‌دهند؛ elimination اسمِ حذف است."
+          }
         },
         {
           "id": "refah-1402-065",
@@ -1920,14 +1944,20 @@
           "answerStatus": "confirmed",
           "explanation": "برای توصیف دفعات انجامِ visit به قید نیاز داریم؛ frequently یعنی مکرراً و اغلب.",
           "optionExplanations": [
-            "صفت است.",
-            "قیدِ مناسب برای فعل است.",
-            "اسمِ بسامد است.",
-            "فعل سوم‌شخص است."
+            "مکرر؛ صفت؛ صفت است.",
+            "مرتب؛ به دفعات؛ قید؛ قیدِ مناسب برای فعل است.",
+            "بسامد؛ اسم؛ اسمِ بسامد است.",
+            "مرتب به جایی می‌رود؛ فعل؛ فعل سوم‌شخص است."
           ],
           "notes": [],
           "answerSources": [],
-          "sourceImage": "images/refah-1402/page-5.png"
+          "sourceImage": "images/refah-1402/page-5.png",
+          "answerGuide": {
+            "translation": "مری قبلاً مرتب به دیدن والدینش می‌رفت.",
+            "sentenceGrammar": "Mary فاعل است و used to visit عادتِ گذشته را بیان می‌کند. her parents مفعولِ visit است؛ جای خالی نحوه یا تکرارِ رفتن را توصیف می‌کند.",
+            "focusTitle": "گرامر اصلی سؤال — قیدِ توصیف‌کنندهٔ فعل",
+            "testStrategy": "برای توصیف visit به قید نیاز داریم؛ frequently را انتخاب کن، نه صفت یا اسم."
+          }
         },
         {
           "id": "refah-1402-066",
@@ -1944,14 +1974,20 @@
           "answerStatus": "confirmed",
           "explanation": "Broad knowledge یعنی دانش گسترده؛ extensive همان گسترده است.",
           "optionExplanations": [
-            "کوتاه است.",
-            "محدود است.",
-            "باریک یا محدود است.",
-            "گسترده است."
+            "کوتاه؛ کوتاه است.",
+            "محدود؛ محدود است.",
+            "باریک؛ محدود؛ باریک یا محدود است.",
+            "گسترده؛ گسترده است."
           ],
           "notes": [],
           "answerSources": [],
-          "sourceImage": "images/refah-1402/page-5.png"
+          "sourceImage": "images/refah-1402/page-5.png",
+          "answerGuide": {
+            "translation": "یک پزشک امروزی باید دانش گسترده‌ای از پزشکی داشته باشد. پرسش: broad چه معنی می‌دهد؟",
+            "sentenceGrammar": "A modern doctor فاعل مفرد است و modern صفتِ doctor است. در has to have، has to ضرورت را می‌رساند و have فعل اصلی است؛ broad صفتِ knowledge و of medicine حوزهٔ دانش است.",
+            "focusTitle": "نکتهٔ اصلی سؤال — گسترده بودن دانش",
+            "testStrategy": "broad اینجا اندازهٔ فیزیکی را نمی‌گوید؛ برای دانش، extensive معنی گسترده می‌دهد."
+          }
         },
         {
           "id": "refah-1402-067",
@@ -1968,10 +2004,10 @@
           "answerStatus": "confirmed",
           "explanation": "Associate A with B یعنی A را با B مرتبط‌دانستن؛ connect همین مفهوم ارتباط را دارد.",
           "optionExplanations": [
-            "ردکردن یا جاانداختن است.",
-            "پنهان‌کردن است.",
-            "هدر‌دادن است.",
-            "مرتبط‌کردن است."
+            "رد کردن؛ جا انداختن؛ ردکردن یا جاانداختن است.",
+            "پنهان کردن؛ پنهان‌کردن است.",
+            "هدر دادن؛ هدر‌دادن است.",
+            "مرتبط کردن؛ مرتبط‌کردن است."
           ],
           "notes": [
             "در تصویر گزینه 3 علامت خورده است. هویت و صلاحیت پاسخ‌دهنده مشخص نیست. این انتخاب با پاسخ مستقل تفاوت دارد؛ دلیل در توضیح آمده است."
@@ -1984,7 +2020,13 @@
               "page": 5
             }
           ],
-          "sourceImage": "images/refah-1402/page-5.png"
+          "sourceImage": "images/refah-1402/page-5.png",
+          "answerGuide": {
+            "translation": "بسیاری از مردم جنگ را با مرگ مرتبط می‌دانند. پرسش: associate چه معنی می‌دهد؟",
+            "sentenceGrammar": "Many people فاعل جمع و associate فعل حال ساده است. war مفعول آن است و with death چیزی را معرفی می‌کند که مردم جنگ را به آن پیوند می‌دهند.",
+            "focusTitle": "نکتهٔ اصلی سؤال — مرتبط دانستن",
+            "testStrategy": "از دو اسم war و death و حرف اضافهٔ with کمک بگیر؛ connect معنی پیوند دادن دارد."
+          }
         },
         {
           "id": "refah-1402-068",
@@ -2001,14 +2043,20 @@
           "answerStatus": "confirmed",
           "explanation": "For instance یعنی برای مثال؛ for example جایگزین مستقیم آن است.",
           "optionExplanations": [
-            "به طور کلی است.",
-            "برای مثال است.",
-            "به صورت گسترده است.",
-            "تأکیدکردن است."
+            "به طور کلی؛ به طور کلی است.",
+            "برای مثال؛ برای مثال است.",
+            "به طور گسترده؛ به صورت گسترده است.",
+            "تأکید کردن؛ تأکیدکردن است."
           ],
           "notes": [],
           "answerSources": [],
-          "sourceImage": "images/refah-1402/page-5.png"
+          "sourceImage": "images/refah-1402/page-5.png",
+          "answerGuide": {
+            "translation": "برای نمونه، زیر مدخل اصلیِ amicable، دو اسم و یک قید هم فهرست شده‌اند. پرسش: For instance چه معنی می‌دهد؟",
+            "sentenceGrammar": "For instance قیدِ آغاز جمله است. two nouns and an adverb فاعل مرکبِ are listed در مجهولِ حال ساده است و under the main entry محل درج را مشخص می‌کند.",
+            "focusTitle": "نکتهٔ اصلی سؤال — رابطِ مثال",
+            "testStrategy": "عبارت برای آوردن نمونه به کار رفته است؛ for example هم‌معنی آن است."
+          }
         },
         {
           "id": "refah-1402-069",
@@ -2025,16 +2073,22 @@
           "answerStatus": "confirmed",
           "explanation": "ترکیب acquaint yourself with یعنی خود را با چیزی آشنا کن؛ حرف اضافه with لازم است.",
           "optionExplanations": [
-            "حرف اضافه این ترکیب نیست.",
-            "حرف اضافه این ترکیب نیست.",
-            "حرف اضافه این ترکیب نیست.",
-            "ترکیب درست acquaint ... with است."
+            "ـِ؛ از؛ حرف اضافه این ترکیب نیست.",
+            "روی؛ حرف اضافه این ترکیب نیست.",
+            "توسط؛ حرف اضافه این ترکیب نیست.",
+            "با؛ ترکیب درست acquaint ... with است."
           ],
           "notes": [
             "در منبع as the very first stage آمده که احتمالاً at منظور بوده؛ این خطا پاسخِ جای خالی را عوض نمی‌کند."
           ],
           "answerSources": [],
-          "sourceImage": "images/refah-1402/page-5.png"
+          "sourceImage": "images/refah-1402/page-5.png",
+          "answerGuide": {
+            "translation": "مهم است که در همان نخستین مرحلهٔ مسیر تحصیلی‌تان با کتابخانه آشنا شوید.",
+            "sentenceGrammar": "در It is important to ...، مصدرِ acquaint yourself کارِ مهم را بیان می‌کند. yourself ضمیر انعکاسی است و your library پس از حرف اضافه می‌آید؛ as the very first stage نقشِ این کار را توضیح می‌دهد.",
+            "focusTitle": "گرامر اصلی سؤال — ترکیب acquaint oneself with",
+            "testStrategy": "فعل acquaint و ضمیر yourself را ببین؛ حرف اضافهٔ این ترکیب with است."
+          }
         },
         {
           "id": "refah-1402-070",
@@ -2051,14 +2105,20 @@
           "answerStatus": "confirmed",
           "explanation": "کتاب‌ها دسته‌بندی می‌شوند؛ ساخت مجهول are + قسمت سوم فعل لازم است: are classified.",
           "optionExplanations": [
-            "فعل ساده با are مجهول نمی‌سازد.",
-            "فعل سوم‌شخص است.",
-            "قسمت سوم classify و مناسب مجهول است.",
-            "اسمِ دسته‌بندی است."
+            "طبقه‌بندی کند؛ فعل ساده؛ فعل ساده با are مجهول نمی‌سازد.",
+            "طبقه‌بندی می‌کند؛ مفرد؛ فعل سوم‌شخص است.",
+            "طبقه‌بندی‌شده؛ شکل سوم؛ قسمت سوم classify و مناسب مجهول است.",
+            "طبقه‌بندی؛ اسم؛ اسمِ دسته‌بندی است."
           ],
           "notes": [],
           "answerSources": [],
-          "sourceImage": "images/refah-1402/page-5.png"
+          "sourceImage": "images/refah-1402/page-5.png",
+          "answerGuide": {
+            "translation": "کتاب‌های کتابخانه بر اساس موضوع‌ها طبقه‌بندی شده‌اند.",
+            "sentenceGrammar": "The books فاعل جمع است و in the library آن را مشخص می‌کند. پس از are به شکل سوم فعل برای مجهول نیاز داریم و according to subjects مبنای چیدمان را می‌گوید.",
+            "focusTitle": "گرامر اصلی سؤال — مجهول حال ساده",
+            "testStrategy": "کتاب‌ها طبقه‌بندی می‌شوند؛ are همراه classified ساخت مجهول را کامل می‌کند."
+          }
         },
         {
           "id": "refah-1402-071",
@@ -2075,14 +2135,20 @@
           "answerStatus": "confirmed",
           "explanation": "این رشته‌ها همگی علوم‌اند؛ sciences اسم جمع و در برابر an art مناسب است.",
           "optionExplanations": [
-            "دانشمند است.",
-            "علوم است.",
-            "صفتِ علمی است.",
-            "قیدِ به شکل علمی است."
+            "دانشمند؛ دانشمند است.",
+            "علوم؛ رشته‌های علمی؛ علوم است.",
+            "علمی؛ صفت؛ صفتِ علمی است.",
+            "به شکل علمی؛ قید؛ قیدِ به شکل علمی است."
           ],
           "notes": [],
           "answerSources": [],
-          "sourceImage": "images/refah-1402/page-5.png"
+          "sourceImage": "images/refah-1402/page-5.png",
+          "answerGuide": {
+            "translation": "ریاضی، فیزیک، شیمی و زیست‌شناسی همگی علم هستند، درحالی‌که نقاشی هنر است.",
+            "sentenceGrammar": "چهار نام درس فاعل مرکبِ are هستند. بعد از آن به اسم جمع نیاز داریم؛ while تقابل را معرفی می‌کند و در بخش دوم، painting فاعلِ مفردِ is است.",
+            "focusTitle": "گرامر اصلی سؤال — اسم جمع در جایگاه مکمل",
+            "testStrategy": "چهار رشتهٔ علمی معرفی شده‌اند؛ sciences اسم جمعِ لازم است، نه صفت یا شخص دانشمند."
+          }
         },
         {
           "id": "refah-1402-072",
@@ -2099,14 +2165,20 @@
           "answerStatus": "confirmed",
           "explanation": "Select یعنی انتخاب‌کردن؛ choose هم‌معنی آن است.",
           "optionExplanations": [
-            "گریختن یا طفره‌رفتن است.",
-            "انتخاب‌کردن است.",
-            "جداکردن است.",
-            "حذف‌کردن است."
+            "طفره رفتن؛ گریختن یا طفره‌رفتن است.",
+            "انتخاب کردن؛ انتخاب‌کردن است.",
+            "جدا کردن؛ جداکردن است.",
+            "حذف کردن؛ حذف‌کردن است."
           ],
           "notes": [],
           "answerSources": [],
-          "sourceImage": "images/refah-1402/page-5.png"
+          "sourceImage": "images/refah-1402/page-5.png",
+          "answerGuide": {
+            "translation": "آن‌ها باید افراد را برای واگذاری وظایف و سمت‌ها در جامعه انتخاب و سازمان‌دهی کنند. پرسش: select چه معنی می‌دهد؟",
+            "sentenceGrammar": "پس از should، دو فعل سادهٔ select و arrange با and آمده‌اند و people مفعول مشترک آن‌هاست. بعد از for، فعل assigning به صورت ingدار آمده و duties و positions مفعول‌های آن‌اند.",
+            "focusTitle": "نکتهٔ اصلی سؤال — انتخاب کردن",
+            "testStrategy": "select را در کنار افراد و سمت‌ها معنی کن؛ choose همان انتخاب کردن است."
+          }
         },
         {
           "id": "refah-1402-073",
@@ -2123,14 +2195,20 @@
           "answerStatus": "confirmed",
           "explanation": "That ضمیر موصولی است و به اسم پیش از خود، any material، برمی‌گردد: هر مطلبی که مدرس به آن پرداخته است.",
           "optionExplanations": [
-            "فاعل جمله اصلی است.",
-            "فعل است و مرجع ضمیر موصولی نیست.",
-            "مدرس در ادامه بند آمده است.",
-            "اسمِ پیش از that و مرجع آن است."
+            "ما؛ فاعل جمله اصلی است.",
+            "فهمیدن؛ فعل است و مرجع ضمیر موصولی نیست.",
+            "مدرس؛ مدرس در ادامه بند آمده است.",
+            "هر مطلبی؛ مطالب درسی؛ اسمِ پیش از that و مرجع آن است."
           ],
           "notes": [],
           "answerSources": [],
-          "sourceImage": "images/refah-1402/page-5.png"
+          "sourceImage": "images/refah-1402/page-5.png",
+          "answerGuide": {
+            "translation": "باید هر مطلبی را که مدرس به آن پرداخته است، بخوانیم و بفهمیم. پرسش: واژهٔ that به کدام مورد برمی‌گردد؟",
+            "sentenceGrammar": "We فاعل است و have to ضرورت را می‌رساند؛ دو فعل سادهٔ read و understand به هم وصل‌اند. اسم material مفعول است و بندِ that ... آن را توصیف می‌کند؛ has been touched حال کاملِ مجهول و by the tutor انجام‌دهنده را معرفی می‌کند.",
+            "focusTitle": "گرامر اصلی سؤال — ضمیر موصولی و مرجع that",
+            "testStrategy": "اسم قبل از that را پیدا کن و معنای بند را بسنج؛ مدرس به مطالب پرداخته است، پس مرجع any material است."
+          }
         },
         {
           "id": "refah-1402-074",
@@ -2147,14 +2225,20 @@
           "answerStatus": "confirmed",
           "explanation": "مجهول بعد از should به شکل should be + قسمت سوم فعل است؛ should be forgotten.",
           "optionExplanations": [
-            "بعد از should شکل ساده لازم است.",
-            "شکل ساده be و پاسخ درست است.",
-            "بعد از should به تنهایی نمی‌آید.",
-            "should به to نیاز ندارد."
+            "هستند؛ بعد از should شکل ساده لازم است.",
+            "be؛ شکل سادهٔ لازم؛ شکل ساده be و پاسخ درست است.",
+            "been؛ شکل سوم be؛ بعد از should به تنهایی نمی‌آید.",
+            "مصدرِ to be؛ should به to نیاز ندارد."
           ],
           "notes": [],
           "answerSources": [],
-          "sourceImage": "images/refah-1402/page-5.png"
+          "sourceImage": "images/refah-1402/page-5.png",
+          "answerGuide": {
+            "translation": "همیشه باید این اشتباه‌های کوچک را فراموش کنید. این اشتباه‌های کوچک باید همیشه توسط شما فراموش شوند.",
+            "sentenceGrammar": "جملهٔ اول معلوم است: You فاعل و these small mistakes مفعولِ forget است. در جملهٔ دوم، همان مفعول فاعل شده و by you انجام‌دهنده را معرفی می‌کند؛ should و always نیز حفظ شده‌اند.",
+            "focusTitle": "گرامر اصلی سؤال — مجهول با فعل کمکی وجهی",
+            "testStrategy": "پس از should برای مجهول به be و سپس شکل سوم forgotten نیاز داریم."
+          }
         },
         {
           "id": "refah-1402-075",
@@ -2171,14 +2255,20 @@
           "answerStatus": "confirmed",
           "explanation": "Connotative به معنی ضمنی و تداعی‌شده اشاره دارد، در برابر معنی مستقیم و صریح؛ implied مناسب است.",
           "optionExplanations": [
-            "دقیق است و به بخش اول مربوط می‌شود.",
-            "یکسان است.",
-            "درست است.",
-            "ضمنی و غیرصریح است."
+            "دقیق؛ دقیق است و به بخش اول مربوط می‌شود.",
+            "یکسان؛ یکسان است.",
+            "درست؛ درست است.",
+            "ضمنی؛ القاشده؛ ضمنی و غیرصریح است."
           ],
           "notes": [],
           "answerSources": [],
-          "sourceImage": "images/refah-1402/page-5.png"
+          "sourceImage": "images/refah-1402/page-5.png",
+          "answerGuide": {
+            "translation": "تعریف‌های فرهنگ لغت معمولاً فقط معنی‌های دقیق یا صریحِ واژه‌ها را بیان می‌کنند؛ اما واژه‌ها معنی‌های ضمنی یا تداعی‌شده هم دارند.",
+            "sentenceGrammar": "Dictionary definitions فاعل جمع و state فعلِ حال ساده است؛ usually قید تکرار است. در بخش دوم words فاعلِ have است و صفتِ جای خالی، meanings را توصیف می‌کند؛ but دو نوع معنی را مقابل هم قرار می‌دهد.",
+            "focusTitle": "نکتهٔ اصلی سؤال — معنای ضمنی",
+            "testStrategy": "connotative بعد از or همان معنیِ جای خالی را توضیح می‌دهد؛ implied یعنی ضمنی."
+          }
         }
       ]
     },

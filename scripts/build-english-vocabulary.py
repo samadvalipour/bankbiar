@@ -257,6 +257,7 @@ def build():
    if subject.get('direction')!='ltr' and 'انگلیسی' not in subject['title']:continue
    for question in subject['questions']:
     qcount+=1;fields={'text':question['text'],'explanation':question['explanation']}
+    fields.update({f'answerGuide.{field}':question['answerGuide'][field] for field in ['translation','sentenceGrammar','focusTitle','testStrategy'] if question.get('answerGuide')})
     fields.update({f'notes.{i}':t for i,t in enumerate(question.get('notes',[]))})
     fields.update({f'options.{i}':t for i,t in enumerate(question['options'])});fields.update({f'optionExplanations.{i}':t for i,t in enumerate(question['optionExplanations'])})
     qdata={}

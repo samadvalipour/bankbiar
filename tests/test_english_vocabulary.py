@@ -32,7 +32,7 @@ class VocabularyTests(unittest.TestCase):
             self.assertEqual(count, entry['words'])
             words += count
         self.assertEqual(questions, 144)
-        self.assertEqual(words, 7655)
+        self.assertEqual(words, 9583)
 
     def test_senses_are_attached_to_the_actual_occurrence(self):
         data = json.loads((ROOT / 'data/english/sina-1404-general.json').read_text())

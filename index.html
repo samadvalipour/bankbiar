@@ -101,8 +101,11 @@
 <details class="answer">
   <summary><span class="closed-label">نمایش پاسخ تشریحی</span><span class="open-label">بستن پاسخ</span><span aria-hidden="true">⌄</span></summary>
   <div class="answer-body">
+    {{#answerGuide}}<h3 class="answer-section-title">ترجمهٔ کامل سؤال</h3><p class="answer-translation">{{translation}}</p>{{/answerGuide}}
     <p class="correct-answer{{#needsReview}} review-answer{{/needsReview}}">{{answerLabel}}</p>
+    {{#answerGuide}}<h3 class="answer-section-title">گرامر جمله</h3><p class="answer-sentence-grammar">{{sentenceGrammar}}</p><h3 class="answer-section-title answer-focus-title">{{focusTitle}}</h3>{{/answerGuide}}
     <p class="explanation">{{explanation}}</p>
+    {{#answerGuide}}<h3 class="answer-section-title">روش تستی</h3><p class="answer-test-strategy">{{testStrategy}}</p><h3 class="answer-section-title">بررسی گزینه‌ها</h3>{{/answerGuide}}
     <ul class="option-explanations">{{#optionExplanations}}<li>گزینه {{number}} — {{text}}</li>{{/optionExplanations}}</ul>
     {{#hasNotes}}{{> notes}}{{/hasNotes}}
   </div>

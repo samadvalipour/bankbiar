@@ -128,6 +128,7 @@ function questionView(question, direction, questionIndex) {
       ? `${needsReview ? 'گزینه پیشنهادی' : 'گزینه صحیح'} ${number(answerIndex)} — ${question.options[answerIndex - 1]}`
       : 'پاسخ نیازمند بررسی است',
     explanation: question.explanation,
+    answerGuide: question.answerGuide || null,
     optionExplanations: (question.optionExplanations || []).map((text, index) => ({number: number(index + 1), text})),
     notes,
     sources,

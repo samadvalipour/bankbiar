@@ -57,10 +57,19 @@
     if (matches.length !== field.words.length || matches.some((m, i) => m[0] !== field.words[i].word)) return;
     const fragment = document.createDocumentFragment();
     let position = 0;
-    matches.forEach((match, i) => {
-      fragment.append(document.createTextNode(text.slice(position, match.index)), trigger(field.words[i], source));
+    for (let i = 0; i < matches.length; i++) {
+      const match = matches[i];
+      fragment.append(document.createTextNode(text.slice(position, match.index)));
+      const run = document.createElement('bdi');
+      run.dir = 'ltr';
+      run.append(trigger(field.words[i], source));
       position = match.index + match[0].length;
-    });
+      while (i + 1 < matches.length && /^[\s\d.,!?:;…'’"“”‘’()\[\]{}+*/^=<>%\-—–]*$/.test(text.slice(position, matches[i + 1].index))) {
+        run.append(document.createTextNode(text.slice(position, matches[i + 1].index)), trigger(field.words[++i], source));
+        position = matches[i].index + matches[i][0].length;
+      }
+      fragment.append(run);
+    }
     fragment.append(document.createTextNode(text.slice(position)));
     element.replaceChildren(fragment);
   }
@@ -96,6 +105,10 @@
         }
         if (question.correctOption) fill(card.querySelector('.correct-answer'), `options.${question.correctOption - 1}`);
         fill(card.querySelector('.explanation'), 'explanation');
+        fill(card.querySelector('.answer-translation'), 'answerGuide.translation');
+        fill(card.querySelector('.answer-sentence-grammar'), 'answerGuide.sentenceGrammar');
+        fill(card.querySelector('.answer-test-strategy'), 'answerGuide.testStrategy');
+        fill(card.querySelector('.answer-focus-title'), 'answerGuide.focusTitle');
         [...card.querySelectorAll('.option-explanations > li')].forEach((item, j) => fill(item, `optionExplanations.${j}`));
         [...card.querySelectorAll('.notes > ul > li')].slice(0, question.notes?.length || 0).forEach((item, j) => fill(item, `notes.${j}`));
       }

@@ -269,3 +269,7 @@ body:has(#word-dialog[open]) { overflow: hidden; }
   #word-bank .bank-filters { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   #word-bank .bank-search { grid-column: 1 / -1; }
 }
+
+.answer-section-title { margin: 20px 0 8px; color: var(--ink); font-size: .96rem; font-weight: bold; line-height: 1.8; }
+.answer-translation, .answer-sentence-grammar, .answer-test-strategy { white-space: pre-line; font-size: .94rem; }
+.answer-translation { margin-bottom: 18px; }

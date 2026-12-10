@@ -28,7 +28,7 @@ class WordBankTests(unittest.TestCase):
                 self.assertEqual(word['meaning'], entry['senses'][usage['sense']])
                 actual[(usage['examId'], usage['questionId'], usage['field'], usage['index'])] += 1
         self.assertEqual(actual, expected)
-        self.assertEqual(sum(actual.values()), 7655)
+        self.assertEqual(sum(actual.values()), 9583)
         self.assertEqual(len(self.words), 1385)
 
     def test_sharing_is_global_and_inflections_stay_separate(self):
@@ -40,7 +40,7 @@ class WordBankTests(unittest.TestCase):
             self.assertEqual(exams, set(entry['exams']))
             self.assertEqual(entry['sharing'], 'exclusive' if len(exams) == 1 else 'universal' if len(exams) == len(self.exams) else 'shared')
             counts[entry['sharing']] += 1
-        self.assertEqual(counts, {'exclusive': 1032, 'shared': 342, 'universal': 11})
+        self.assertEqual(counts, {'exclusive': 1031, 'shared': 342, 'universal': 12})
 
     def test_topics_are_valid_and_cold_senses_are_distinct(self):
         topics = {t['id'] for t in self.bank['topics']}

@@ -238,3 +238,34 @@ body:has(#word-dialog[open]) { overflow: hidden; }
   #word-dialog { inset: 0; margin: auto; width: calc(100% - 40px); max-width: 490px; height: fit-content; max-height: 85vh; border-radius: 18px; }
   .word-sheet { padding: 22px 26px 26px; }
 }
+
+#word-bank .bank-filters { display: grid; gap: 12px; margin-block: 20px 12px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+#word-bank-title { scroll-margin-top: 100px; }
+#word-bank .bank-filters .form-label { margin-bottom: 4px; }
+#word-bank .bank-filters input { min-height: 48px; border-color: var(--line); }
+#word-bank .bank-filters button { min-height: 44px; }
+#word-bank .bank-word-entry { background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+#word-bank .bank-word-entry > summary { display: grid; gap: 8px; padding: 14px 16px; color: var(--ink); font-size: .9rem; }
+#word-bank .bank-word-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; width: 100%; }
+#word-bank .bank-word-name { font-size: 1.05rem; text-align: start; }
+#word-bank .bank-word-common { font-size: .88rem; font-weight: normal; }
+#word-bank .bank-word-tags, #word-bank .bank-exam-tags { display: flex; flex-wrap: wrap; gap: 5px; }
+#word-bank .bank-topic-tag, #word-bank .bank-exam-tag, #word-bank .bank-sharing-tag { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; font-size: .72rem; color: var(--muted); font-weight: normal; }
+#word-bank .bank-sharing-tag { background: #eff7f3; color: var(--accent); }
+#word-bank .bank-word-body { padding: 0 16px 16px; border-top: 1px solid var(--line); }
+#word-bank .bank-word-body > .bank-usage-label { margin-top: 14px; }
+#word-bank .bank-matched-usages { margin: 14px 0; color: var(--muted); font-size: .8rem; }
+#word-bank .bank-usage-list { padding: 0; list-style: none; display: grid; gap: 12px; }
+#word-bank .bank-usage { padding: 12px; border: 1px solid var(--line); border-radius: 9px; background: #f8faf9; }
+#word-bank .bank-usage h3 { font-size: .85rem; margin: 0 0 4px; line-height: 1.9; }
+#word-bank .bank-usage-label { color: var(--muted); font-size: .75rem; margin: 0 0 4px; }
+#word-bank .bank-usage-context { font-size: .9rem; overflow-wrap: anywhere; white-space: pre-line; margin: 8px 0; }
+#word-bank .bank-usage-meaning { font-size: .9rem; font-weight: bold; color: var(--accent); }
+#word-bank .bank-usage-example { font-size: .94rem; margin: 10px 0 4px; }
+#word-bank .bank-usage-translation { font-size: .87rem; margin-bottom: 0; }
+#word-bank .bank-usage-note, #word-bank .bank-usage-status { color: var(--muted); font-size: .8rem; }
+#word-bank .bank-more-usages { min-height: 44px; border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; background: #fff; color: var(--accent); font: inherit; font-size: .85rem; }
+@media (min-width: 640px) {
+  #word-bank .bank-filters { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #word-bank .bank-search { grid-column: 1 / -1; }
+}

@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="assets/style.css">
 <script src="assets/vendor/mustache.min.js" defer></script>
 <script src="assets/vocabulary.js" defer></script>
+<script src="assets/word-bank.js" defer></script>
 <script src="assets/app.js" defer></script>
 </head>
 <body>
@@ -42,7 +43,16 @@
 </section>
 <section id="word-bank" class="container study-content" aria-labelledby="word-bank-title" hidden>
   <h1 id="word-bank-title" tabindex="-1">بانک کلمات زبان</h1>
-  <p class="word-bank-hint">روی واژه بزنید تا معنی، عبارت و مثال آن را ببینید.</p>
+  <p class="word-bank-hint">هر واژه یک‌بار؛ معنی‌ها و کاربردهای آن با بازکردن واژه نمایش داده می‌شوند.</p>
+  <form id="word-bank-filters" class="bank-filters" role="search">
+    <div class="bank-search"><label for="bank-word-search" class="form-label">جست‌وجوی واژه یا معنی</label><input id="bank-word-search" type="search" class="form-control" placeholder="مثلاً interest یا سود" autocomplete="off"></div>
+    <div><label for="bank-word-topic" class="form-label">موضوع</label><select id="bank-word-topic" class="form-select" disabled><option value="">همهٔ موضوع‌ها</option></select></div>
+    <div><label for="bank-word-exam" class="form-label">آزمون</label><select id="bank-word-exam" class="form-select" disabled><option value="">همهٔ آزمون‌ها</option></select></div>
+    <div><label for="bank-word-sharing" class="form-label">اشتراک</label><select id="bank-word-sharing" class="form-select"><option value="">همهٔ واژه‌ها</option><option value="exclusive">مختص یک آزمون</option><option value="shared">مشترک بین چند آزمون</option><option value="universal">مشترک بین همهٔ آزمون‌ها</option></select></div>
+    <button id="bank-word-reset" type="reset" class="btn btn-outline-secondary">پاک کردن فیلترها</button>
+  </form>
+  <p id="bank-word-sharing-hint" class="word-bank-hint"></p>
+  <p id="word-bank-count" role="status" aria-live="polite"></p>
   <ul id="word-bank-list"></ul>
   <p id="word-bank-status" role="status" aria-live="polite"></p>
   <button id="word-bank-more" type="button" class="btn btn-outline-secondary">نمایش واژه‌های بیشتر</button>

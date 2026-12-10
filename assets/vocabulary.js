@@ -2,17 +2,8 @@
   const tokenPattern = /[A-Za-z]+(?:[’'][A-Za-z]+)?/g;
   const cache = new Map();
   const dialog = document.querySelector('#word-dialog');
-  const bank = document.querySelector('#word-bank');
-  const list = document.querySelector('#word-bank-list');
-  const more = document.querySelector('#word-bank-more');
-  const bankStatus = document.querySelector('#word-bank-status');
   let renderVersion = 0;
-  let bankVersion = 0;
   let opener = null;
-  let manifest = null;
-  let examCursor = 0;
-  let pending = [];
-  let loading = false;
 
   async function read(path) {
     const response = await fetch(path);
@@ -118,65 +109,14 @@
       notice.append(retry);
     }
   }
-  function flatten(data) {
-    const rows = [];
-    for (const question of Object.values(data.questions)) {
-      for (const [field, content] of Object.entries(question.fields)) {
-        for (const word of content.words) rows.push({word, source: {bank: data.bank, year: data.year, number: question.number, field}});
-      }
-    }
-    return rows;
-  }
-  async function appendBank() {
-    if (loading) return;
-    loading = true;
-    more.disabled = true;
-    const version = bankVersion;
-    bankStatus.textContent = 'در حال دریافت واژه‌ها…';
-    try {
-      if (!manifest) manifest = await read('data/english/manifest.json');
-      if (version !== bankVersion) return;
-      let added = 0;
-      while (added < 50) {
-        if (!pending.length) {
-          if (examCursor >= manifest.exams.length) break;
-          const data = await examWords(manifest.exams[examCursor].examId);
-          if (version !== bankVersion) return;
-          pending = flatten(data);
-          examCursor++;
-        }
-        const rows = pending.splice(0, 50 - added);
-        for (const {word, source} of rows) {
-          const item = document.createElement('li');
-          const button = trigger(word, source);
-          button.className = 'word-bank-button';
-          const name = document.createElement('span'); name.dir = 'ltr'; name.className = 'word-bank-name'; name.textContent = word.word;
-          const meaning = document.createElement('span'); meaning.className = 'word-bank-meaning'; meaning.textContent = word.meaning;
-          const origin = document.createElement('span'); origin.className = 'word-bank-origin'; origin.textContent = `${source.bank} · ${faNumber(source.year)} · سؤال ${faNumber(source.number)}`;
-          button.replaceChildren(name, meaning, origin);
-          item.append(button); list.append(item);
-        }
-        added += rows.length;
-      }
-      bankStatus.textContent = list.children.length ? '' : 'هنوز واژه‌ای ثبت نشده است.';
-      more.hidden = !pending.length && examCursor >= manifest.exams.length;
-    } catch {
-      if (version === bankVersion) { bankStatus.textContent = 'دریافت واژه‌ها انجام نشد. دوباره تلاش کنید.'; more.hidden = false; }
-    } finally {
-      if (version === bankVersion) { loading = false; more.disabled = false; }
-    }
-  }
   function showBank() {
-    bank.hidden = false;
-    if (!list.children.length) appendBank();
-    document.querySelector('#word-bank-title').focus();
+    wordBank.show();
   }
   function hideBank() {
-    ++bankVersion; ++renderVersion; loading = false; bank.hidden = true;
-    more.disabled = false;
+    ++renderVersion;
+    wordBank.hide();
     if (dialog.open) dialog.close();
   }
-  more.addEventListener('click', appendBank);
   dialog.querySelector('.word-close').addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => {
     const box = dialog.getBoundingClientRect();

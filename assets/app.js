@@ -28,6 +28,7 @@ drawer.addEventListener('click', event => {
 
 const number = value => new Intl.NumberFormat('fa-IR', {useGrouping: false}).format(value);
 let catalog = [];
+const duplicateLookup = new Map();
 let currentExam = null;
 let bookletType = null;
 const bookletTitles = {general: 'دفترچه‌های عمومی', specialized: 'دفترچه‌های تخصصی'};
@@ -111,6 +112,7 @@ function questionView(question, direction, questionIndex) {
   if (needsReview && notes.length === 0) notes.push('پاسخ این سؤال قطعی نیست و نیازمند بررسی است.');
   const sources = (question.answerSources || []).map(source => sourceView(source, answerIndex));
   return {
+    duplicates: duplicateOccurrences(question),
     questionIndex,
     number: number(question.number),
     page: question.page ? number(question.page) : null,
@@ -130,6 +132,17 @@ function questionView(question, direction, questionIndex) {
     sources,
     hasNotes: notes.length > 0 || sources.length > 0 || Boolean(safeLocalPath(question.sourceImage)),
   };
+}
+
+function duplicateOccurrences(question) {
+  if (examOrganizer(currentExam) !== 'ایران آزمون') return [];
+  const occurrences = duplicateLookup.get(JSON.stringify([currentExam.id, question.id]));
+  // A modified question must not inherit an out-of-date duplicate badge.
+  if (!occurrences?.some(item => item.examId === currentExam.id && item.questionId === question.id && item.text === question.text)) return [];
+  return occurrences.filter(item => item.examId !== currentExam.id).map(item => ({
+    bank: item.bank, title: item.title, year: number(item.year),
+    subjectTitle: item.subjectTitle, questionNumber: number(item.number),
+  }));
 }
 
 async function loadExam() {
@@ -258,7 +271,18 @@ window.addEventListener('hashchange', showBookletSection);
 (async () => {
   const catalogStatus = document.querySelector('#catalog-status');
   try {
-    catalog = await readJson('data/catalog.json');
+    const [entries, duplicates] = await Promise.all([
+      readJson('data/catalog.json'),
+      readJson('data/duplicates.json').catch(() => ({groups: []})),
+    ]);
+    catalog = entries;
+    if (duplicates.organizer === 'ایران آزمون' && Array.isArray(duplicates.groups)) {
+      for (const group of duplicates.groups) {
+        for (const item of group.occurrences) {
+          duplicateLookup.set(JSON.stringify([item.examId, item.questionId]), group.occurrences);
+        }
+      }
+    }
     catalogStatus.textContent = '';
     showBookletSection();
   } catch {

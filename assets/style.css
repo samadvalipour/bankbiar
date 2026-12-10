@@ -112,6 +112,13 @@ h2 { font-size: 1.3rem; font-weight: bold; }
 #pdf-link { min-height: 44px; font-size: .88rem; }
 .question-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; margin-bottom: 16px; overflow: hidden; }
 .question-meta { padding: 18px 18px 8px; color: var(--muted); font-size: .82rem; }
+.question-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.duplicate-details > summary { display: inline-flex; min-height: 44px; padding: 0; font-size: .75rem; }
+.duplicate-badge { padding: 1px 9px; border: 1px solid #cbd8e7; border-radius: 999px; background: #f0f5fb; color: #345574; }
+.duplicate-details[open] { flex-basis: 100%; }
+.duplicate-content { border: 1px solid #dce5ee; border-radius: 9px; padding: 10px 14px; background: #f7faff; color: var(--ink); }
+.duplicate-content p { margin: 0 0 6px; }
+.duplicate-content ul { margin: 0; padding-inline-start: 20px; }
 .question-text { font-size: 1.05rem; padding: 0 18px; margin: 6px 0 20px; white-space: pre-line; }
 .options { list-style: none; padding: 0 18px; display: grid; gap: 10px; margin-bottom: 20px; }
 .options li { min-width: 0; }

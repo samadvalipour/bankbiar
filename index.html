@@ -47,7 +47,14 @@
 </section></div></main>
 <script type="x-tmpl-mustache" id="question-template">
 <article class="question-card" data-question-index="{{questionIndex}}">
-  <div class="question-meta">سؤال {{number}}{{#page}} · صفحه {{page}} PDF{{/page}}</div>
+  <div class="question-meta"><span>سؤال {{number}}{{#page}} · صفحه {{page}} PDF{{/page}}</span>
+    {{#duplicates.length}}<details class="duplicate-details">
+      <summary aria-label="نمایش آزمون‌های دارای متن تکراری این سؤال"><span class="duplicate-badge">تکراری</span></summary>
+      <div class="duplicate-content"><p>این متن در آزمون‌های زیر هم آمده است؛ گزینه‌ها ممکن است متفاوت باشند.</p><ul>
+        {{#duplicates}}<li>{{bank}} · {{year}} — {{title}} · {{subjectTitle}}، سؤال {{questionNumber}}</li>{{/duplicates}}
+      </ul></div>
+    </details>{{/duplicates.length}}
+  </div>
   <p class="question-text" dir="{{direction}}">{{text}}</p>
   {{#image}}<img class="question-image" src="{{image}}" alt="{{imageAlt}}">{{/image}}
   <ol class="options" dir="{{direction}}">

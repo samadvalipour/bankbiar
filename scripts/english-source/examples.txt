@@ -1,0 +1,561 @@
+Listen! A nostalgic tune is playing on the radio.|گوش کن! یک آهنگ خاطره‌انگیز از رادیو پخش می‌شود.
+Have you read that book about the life of Van Gogh?|آیا آن کتاب دربارهٔ زندگی ون‌گوگ را خوانده‌ای؟
+Do you know what time it is?|می‌دانی ساعت چند است؟
+I have tried those tablets, but they have not done me any good.|آن قرص‌ها را امتحان کرده‌ام، اما هیچ فایده‌ای برایم نداشته‌اند.
+She watched birds fly into the air.|او پرندگان را تماشا کرد که به هوا پرواز کردند.
+The cost of travel is too high.|هزینهٔ سفر بیش از حد زیاد است.
+I had to have the hard drive restored.|مجبور شدم هارددیسک را برای بازیابی بسپارم.
+A porter carried my baggage from the airport to my car.|یک باربر بار سفرم را از فرودگاه به خودرویم برد.
+I caught a bad cold yesterday.|دیروز سرماخوردگی بدی گرفتم.
+I wish I had not gone out in the rain.|کاش زیر باران بیرون نرفته بودم.
+When I woke up this morning, the light was on.|وقتی امروز صبح بیدار شدم، چراغ روشن بود.
+Someone must have forgotten to turn it off.|حتماً کسی فراموش کرده است آن را خاموش کند.
+Hamid wanted a new car, and so did his brother.|حمید یک خودروی جدید می‌خواست و برادرش هم همین‌طور.
+The results of the examination will be announced in two weeks.|نتایج آزمون دو هفتهٔ دیگر اعلام خواهند شد.
+Organize your thoughts before you begin writing.|پیش از شروع نوشتن، افکارت را مرتب کن.
+The bank refused to give him a day off.|بانک نپذیرفت به او یک روز مرخصی بدهد.
+He had to pretend that he was ill.|او مجبور شد وانمود کند بیمار است.
+English is spoken in most countries of the world.|در بیشتر کشورهای جهان به انگلیسی صحبت می‌شود.
+English is considered an international language.|انگلیسی یک زبان بین‌المللی به شمار می‌آید.
+Our class is composed of twelve boys and eight girls.|کلاس ما از دوازده پسر و هشت دختر تشکیل شده است.
+I cannot forget the kind expression on his face.|نمی‌توانم حالت مهربان چهره‌اش را فراموش کنم.
+The atmosphere keeps part of the sun's light from reaching the earth.|جو مانع رسیدن بخشی از نور خورشید به زمین می‌شود.
+Plants and animals cannot live without light and heat.|گیاهان و جانوران بدون نور و گرما نمی‌توانند زندگی کنند.
+The earth's covering of air prevents sudden changes in temperature.|پوشش هوای زمین از تغییرهای ناگهانی دما جلوگیری می‌کند.
+Such changes would be dangerous for living things.|چنین تغییرهایی برای موجودات زنده خطرناک خواهند بود.
+It was such an easy test that everybody could pass it.|آزمون آن‌قدر آسان بود که همه می‌توانستند در آن قبول شوند.
+In some countries, the favorite hot drink is coffee rather than tea.|در بعضی کشورها نوشیدنی گرم محبوب قهوه است، نه چای.
+He should have asked me before he took my car.|او باید پیش از بردن خودروی من، از من می‌پرسید.
+I am annoyed because he took my car without asking.|ناراحتم چون بدون پرسیدن خودروی مرا برد.
+I am going to Tom's office tomorrow.|فردا به دفتر تام می‌روم.
+I want to know where he works.|می‌خواهم بدانم او کجا کار می‌کند.
+He enjoys climbing mountains because it gives him a sense of achievement.|او از کوه‌نوردی لذت می‌برد، چون به او احساس موفقیت می‌دهد.
+People do not earn enough to support themselves, let alone their families.|مردم برای تأمین معاش خودشان هم درآمد کافی ندارند، چه برسد به خانواده‌هایشان.
+Mr. Ahmadi's future involvement in the project is uncertain.|مشارکت آیندهٔ آقای احمدی در پروژه مشخص نیست.
+Unfortunately, there is little real communication between Ted and his daughter.|متأسفانه ارتباط واقعی اندکی میان تد و دخترش وجود دارد.
+Scientists are researching the causes of sudden baby death.|دانشمندان در حال تحقیق دربارهٔ علت‌های مرگ ناگهانی نوزادان هستند.
+Mary, I have a concern to discuss with you.|مری، مسئله‌ای دارم که می‌خواهم با تو درباره‌اش صحبت کنم.
+Every time a bus went past, the windows rattled.|هر بار اتوبوسی رد می‌شد، پنجره‌ها می‌لرزیدند و تق‌تق می‌کردند.
+They cut through five hundred feet of rock to build the tunnel.|آن‌ها برای ساخت تونل، پانصد فوت سنگ را حفاری کردند.
+In many cultures, people think that love and marriage go together.|در بسیاری از فرهنگ‌ها مردم فکر می‌کنند عشق و ازدواج با هم همراه‌اند.
+Bread and butter are on the table.|نان و کره روی میز هستند.
+They think love is a necessary basis for marriage.|آن‌ها فکر می‌کنند عشق پایه‌ای ضروری برای ازدواج است.
+A man and a woman may not know each other until their wedding day.|ممکن است زن و مرد تا روز عروسی یکدیگر را نشناسند.
+Romantic love is not essential to marriage in these cultures.|عشق رمانتیک در این فرهنگ‌ها برای ازدواج ضروری نیست.
+People expect love to develop after the wedding.|مردم انتظار دارند عشق پس از عروسی شکل بگیرد.
+Your views on love come from your culture.|دیدگاه‌های شما دربارهٔ عشق از فرهنگتان می‌آیند.
+What are your ideas about marriage?|نظرهای شما دربارهٔ ازدواج چیست؟
+I got something for my cough from the chemist.|برای سرفه‌ام چیزی از داروخانه‌دار گرفتم.
+I do not have to go to the doctor.|لازم نیست به پزشک بروم.
+The property belonged to us.|آن ملک متعلق به ما بود.
+The first meeting will be in the city hall.|جلسهٔ اول در تالار شهر برگزار می‌شود.
+All subsequent meetings will be held in the school.|تمام جلسه‌های بعدی در مدرسه برگزار می‌شوند.
+The technique known as gene-splicing was invented in the early 1970s.|روشی که به پیوند ژن معروف است در اوایل دههٔ ۱۹۷۰ اختراع شد.
+Scientists might inadvertently create a new microbe.|ممکن است دانشمندان ناخواسته میکروب جدیدی ایجاد کنند.
+This strain has never been seen on earth before.|این سویه قبلاً هرگز روی زمین دیده نشده است.
+The weather was so good that we went to the beach.|هوا آن‌قدر خوب بود که به ساحل رفتیم.
+We went to the beach most weekends last summer.|تابستان گذشته بیشتر آخرهفته‌ها به ساحل می‌رفتیم.
+Currently, many drugs are rejected in early clinical trials.|در حال حاضر داروهای زیادی در آزمایش‌های بالینی اولیه رد می‌شوند.
+Some drugs are not effective or are even toxic.|بعضی داروها مؤثر نیستند یا حتی سمی‌اند.
+Some whales are endangered animals.|بعضی نهنگ‌ها جانورانی در معرض خطر انقراض هستند.
+My friend is standing among the students in the class.|دوستم در میان دانش‌آموزان کلاس ایستاده است.
+Our math teacher is going to teach a new lesson next Monday.|معلم ریاضی ما قرار است دوشنبهٔ آینده درس جدیدی بدهد.
+Did you hear the news? They will build a bridge for the village.|خبر را شنیدی؟ آن‌ها برای روستا پل خواهند ساخت.
+A few days after the exam, I received a letter offering me a job.|چند روز پس از آزمون، نامه‌ای دریافت کردم که به من شغلی پیشنهاد می‌کرد.
+A friend of mine phoned to invite me to a party.|یکی از دوستانم تلفن کرد تا مرا به مهمانی دعوت کند.
+Many working women rely on relatives to help take care of their children.|بسیاری از زنان شاغل برای مراقبت از کودکانشان به کمک بستگان تکیه می‌کنند.
+If pollution continues to increase, more heat will be trapped in the atmosphere.|اگر آلودگی همچنان بیشتر شود، گرمای بیشتری در جو محبوس خواهد شد.
+Heat and electricity can travel through metals like iron and gold.|گرما و برق می‌توانند از فلزهایی مانند آهن و طلا عبور کنند.
+When the earthquake happened, I saw the whole building shaking.|وقتی زمین‌لرزه رخ داد، دیدم تمام ساختمان می‌لرزد.
+He disciplined himself to exercise at least three times a week.|او خود را مقید کرد که دست‌کم سه بار در هفته ورزش کند.
+Our teacher makes all the students give a lecture in class.|معلم ما همهٔ دانش‌آموزان را وادار می‌کند در کلاس ارائه بدهند.
+The students taking this class are enjoying it.|دانشجویانی که این کلاس را می‌گذرانند از آن لذت می‌برند.
+It is such a cold day that we cannot go on a picnic.|روز آن‌قدر سردی است که نمی‌توانیم به گردش تفریحی برویم.
+They were proud of their son when he was awarded the gold medal.|وقتی مدال طلا به پسرشان داده شد، به او افتخار می‌کردند.
+He won a gold medal for swimming.|او در شنا یک مدال طلا گرفت.
+Mrs. Ebadi runs her business very efficiently.|خانم عبادی کسب‌وکارش را بسیار کارآمد اداره می‌کند.
+Sina is anxious about the result of his blood test.|سینا نگران نتیجهٔ آزمایش خونش است.
+Two people died in the automobile accident and three others were seriously injured.|در تصادف خودرو دو نفر جان باختند و سه نفر دیگر به‌شدت مجروح شدند.
+People living in big cities breathe heavily polluted air.|مردمی که در شهرهای بزرگ زندگی می‌کنند هوای به‌شدت آلوده را تنفس می‌کنند.
+Most slang words are used in speaking rather than in writing.|بیشتر واژه‌های عامیانه در گفتار به کار می‌روند، نه در نوشتار.
+Few slang words can be found in dictionaries.|واژه‌های عامیانهٔ اندکی در فرهنگ‌های لغت پیدا می‌شوند.
+For this reason, these words are used less often in formal writing.|به همین دلیل این واژه‌ها در نوشته‌های رسمی کمتر به کار می‌روند.
+Workers, students and musicians make up new slang words.|کارگران، دانشجویان و موسیقی‌دانان واژه‌های عامیانهٔ جدید می‌سازند.
+They describe a new object, idea or experience.|آن‌ها یک شیء، ایده یا تجربهٔ جدید را توصیف می‌کنند.
+Only the members of special groups understand these words at first.|در ابتدا فقط اعضای گروه‌های خاص این واژه‌ها را می‌فهمند.
+Later, some words are used by other people.|بعداً بعضی واژه‌ها توسط افراد دیگر به کار می‌روند.
+Wear warm clothes; I think it is going to snow.|لباس گرم بپوش؛ فکر می‌کنم قرار است برف ببارد.
+The repair shop was closed, so I fixed the car myself.|تعمیرگاه بسته بود، بنابراین خودم خودرو را تعمیر کردم.
+Sammy was waiting for us when we got off the plane.|وقتی از هواپیما پیاده شدیم، سمی منتظرمان بود.
+The man is wearing a big black leather jacket.|مرد یک کت چرمی سیاه و بزرگ پوشیده است.
+There is nothing worse than going out with wet hair in the cold.|هیچ چیز بدتر از بیرون رفتن با موی خیس در سرما نیست.
+The government cannot control the sharp increase in the divorce rate.|دولت نمی‌تواند افزایش شدید نرخ طلاق را کنترل کند.
+The president insists on defending his programs against the crisis.|رئیس‌جمهور بر دفاع از برنامه‌هایش در برابر بحران اصرار دارد.
+Because of adverse conditions, the hikers decided to give up trying to climb the mountain.|به دلیل شرایط نامساعد، کوه‌پیمایان تصمیم گرفتند از تلاش برای صعود به کوه دست بکشند.
+Gemsbok National Park is full of wildlife and popular with visitors.|پارک ملی جمسبوک پر از حیات وحش است و میان بازدیدکنندگان محبوب است.
+There is no doubt that James Dott is the front runner in this presidential race.|تردیدی نیست که جیمز دات پیشتاز این رقابت ریاست‌جمهوری است.
+Wallis Graham is a potential dark horse in the race.|والیس گراهام فردی است که شاید برخلاف انتظار در رقابت موفق شود.
+The regulatory authority approved the proposed banking laws.|نهاد ناظر قوانین بانکی پیشنهادی را تصویب کرد.
+Financial institutions welcomed the decision because it provided clearer guidelines for compliance.|مؤسسات مالی از تصمیم استقبال کردند، چون رهنمودهای روشن‌تری برای رعایت مقررات ارائه می‌داد.
+It is a good idea to do some research before you buy a house.|خوب است پیش از خرید خانه کمی تحقیق کنید.
+My throat hurts and I have a fever.|گلویم درد می‌کند و تب دارم.
+Can I have some cold medicine?|می‌توانم کمی داروی سرماخوردگی داشته باشم؟
+Edison did many experiments and invented the light bulb.|ادیسون آزمایش‌های زیادی انجام داد و لامپ را اختراع کرد.
+Donating organs can save many lives.|اهدای اعضای بدن می‌تواند جان افراد زیادی را نجات دهد.
+Tourism is traveling for entertainment or learning about the culture of a nation.|گردشگری سفر برای تفریح یا آشنایی با فرهنگ یک ملت است.
+Digital technology has transformed the way people manage their finances.|فناوری دیجیتال شیوهٔ مدیریت امور مالی مردم را دگرگون کرده است.
+Instead of visiting a bank branch, customers perform operations through online and mobile banking.|مشتریان به جای مراجعه به شعبهٔ بانک، عملیات را از طریق بانکداری اینترنتی و همراه انجام می‌دهند.
+These platforms allow users to transfer money, pay bills and check account balances.|این سامانه‌ها به کاربران امکان انتقال پول، پرداخت قبض و بررسی موجودی حساب را می‌دهند.
+They can apply for loans from the comfort of their homes.|آن‌ها می‌توانند از خانه و در آسایش برای دریافت وام درخواست بدهند.
+This convenience saves time and reduces paperwork.|این سهولت باعث صرفه‌جویی در وقت و کاهش کارهای اداری کاغذی می‌شود.
+Financial services are becoming faster and more accessible.|خدمات مالی سریع‌تر و در دسترس‌تر می‌شوند.
+This change has brought new challenges, including cybersecurity concerns.|این تغییر چالش‌های جدیدی، از جمله نگرانی‌های امنیت سایبری، ایجاد کرده است.
+Hackers try to steal customers' information through fake websites or messages.|هکرها تلاش می‌کنند از طریق وب‌سایت‌ها یا پیام‌های جعلی اطلاعات مشتریان را سرقت کنند.
+Banks have introduced two-factor authentication, strong passwords and regular security updates.|بانک‌ها احراز هویت دومرحله‌ای، گذرواژه‌های قوی و به‌روزرسانی‌های امنیتی منظم را به کار گرفته‌اند.
+Customers must learn to recognize scams and avoid sharing private details online.|مشتریان باید تشخیص کلاهبرداری و پرهیز از انتشار اطلاعات خصوصی در اینترنت را یاد بگیرند.
+Despite the risks, people prefer digital banking because it is efficient and easy to use.|با وجود خطرها، مردم بانکداری دیجیتال را ترجیح می‌دهند، چون کارآمد و آسان است.
+Banks combine technology with personal service.|بانک‌ها فناوری را با خدمت‌رسانی شخصی ترکیب می‌کنند.
+Chatbots and artificial intelligence answer simple questions instantly.|ربات‌های گفتگو و هوش مصنوعی فوراً به پرسش‌های ساده پاسخ می‌دهند.
+Human advisors handle more complex financial issues.|مشاوران انسانی به مسائل مالی پیچیده‌تر رسیدگی می‌کنند.
+Digital banking will likely expand, offering smarter tools to manage money safely.|بانکداری دیجیتال احتمالاً گسترش خواهد یافت و ابزارهای هوشمندتری برای مدیریت امن پول ارائه خواهد کرد.
+The new method was used to measure noise levels near major roads.|روش جدید برای اندازه‌گیری سطح صدا نزدیک جاده‌های اصلی استفاده شد.
+Students avoid seeking academic support until their grades begin to fall.|دانشجویان تا زمانی که نمره‌هایشان افت نکند از درخواست حمایت تحصیلی خودداری می‌کنند.
+The ground is still wet and the sky is cloudy.|زمین هنوز خیس و آسمان ابری است.
+It must have rained during the night.|حتماً در طول شب باران باریده است.
+Employees who receive regular training adapt more quickly than those who do not.|کارمندانی که آموزش منظم می‌بینند از کسانی که آموزش نمی‌بینند سریع‌تر سازگار می‌شوند.
+I did not get the internship I applied for.|برای کارآموزی‌ای که درخواست داده بودم پذیرفته نشدم.
+Do not be discouraged; you can apply for other positions.|دلسرد نشو؛ می‌توانی برای موقعیت‌های دیگر درخواست بدهی.
+It is now or never.|یا همین حالا یا هرگز.
+I missed the boat yesterday.|دیروز فرصت را از دست دادم.
+I heard it through the grapevine.|این موضوع را از خبرهای غیررسمی شنیدم.
+Buying durable products instead of disposable ones is a way to consume more consciously.|خرید محصولات بادوام به جای یک‌بارمصرف، راهی برای مصرف آگاهانه‌تر است.
+Ancient objects can be very old and valuable.|اشیای باستانی می‌توانند بسیار قدیمی و ارزشمند باشند.
+People should show respect for other cultures and traditions.|مردم باید به فرهنگ‌ها و سنت‌های دیگر احترام بگذارند.
+Doctors advise patients to change their lifestyle to stay healthy.|پزشکان به بیماران توصیه می‌کنند برای سالم ماندن سبک زندگی خود را تغییر دهند.
+A person who speaks two languages is called bilingual.|به کسی که دو زبان صحبت می‌کند دوزبانه می‌گویند.
+This book is useful for students who want to learn English.|این کتاب برای دانشجویانی که می‌خواهند انگلیسی یاد بگیرند مفید است.
+Daily exercise helps people prevent diseases and live longer.|ورزش روزانه به مردم کمک می‌کند از بیماری‌ها پیشگیری کنند و بیشتر عمر کنند.
+China makes up a large part of the world's population.|چین بخش بزرگی از جمعیت جهان را تشکیل می‌دهد.
+The ability to talk makes humans different from animals.|توانایی صحبت کردن انسان‌ها را از جانوران متفاوت می‌کند.
+Mobile banking has made routine tasks possible in minutes.|بانکداری همراه انجام کارهای روزمره را در چند دقیقه ممکن کرده است.
+Ease of access can create a false sense of control.|سهولت دسترسی می‌تواند احساس کنترل کاذب ایجاد کند.
+The displayed balance may not account for pending card authorizations.|ممکن است موجودی نمایش‌داده‌شده، تأییدهای برداشت کارتی در انتظار پردازش را لحاظ نکند.
+Payments may be scheduled but not processed.|ممکن است پرداخت‌ها زمان‌بندی شده باشند، اما هنوز پردازش نشده باشند.
+Subscriptions may be due later in the month.|ممکن است اشتراک‌ها در اواخر ماه سررسید شوند.
+Someone may treat the displayed figure as money available to spend.|ممکن است کسی رقم نمایش‌داده‌شده را پول قابل خرج کردن تلقی کند.
+They may commit to a purchase their account cannot comfortably cover.|ممکن است آن‌ها به خریدی متعهد شوند که حسابشان به‌راحتی هزینه‌اش را پوشش نمی‌دهد.
+Transaction alerts, account histories and budgeting features help customers make better decisions.|هشدارهای تراکنش، سوابق حساب و امکانات بودجه‌بندی به مشتریان کمک می‌کنند تصمیم‌های بهتری بگیرند.
+These tools do not automatically improve financial judgment.|این ابزارها قضاوت مالی را به طور خودکار بهبود نمی‌دهند.
+Their value depends on how users interpret the information.|ارزش آن‌ها به چگونگی تفسیر اطلاعات توسط کاربران بستگی دارد.
+Reviewing transactions may reveal recurring charges and spending patterns.|مرور تراکنش‌ها می‌تواند هزینه‌های تکرارشونده و الگوهای خرج کردن را آشکار کند.
+Small expenses become significant when combined.|هزینه‌های کوچک وقتی جمع شوند قابل توجه می‌شوند.
+The cumulative total may be larger than any single charge.|مجموع تجمعی ممکن است از هر هزینهٔ منفردی بیشتر باشد.
+People may overlook the total if they check each payment service separately.|اگر مردم هر سرویس پرداخت را جداگانه بررسی کنند، ممکن است مجموع را از نظر دور بدارند.
+Fraudsters sometimes impersonate banks through messages that create urgency.|کلاهبرداران گاهی با پیام‌هایی که حس فوریت ایجاد می‌کنند خود را به جای بانک جا می‌زنند.
+They claim an account will be blocked unless the recipient clicks a link.|آن‌ها ادعا می‌کنند اگر گیرنده روی پیوند کلیک نکند، حساب مسدود خواهد شد.
+Never share a one-time verification code.|هرگز کد تأیید یک‌بارمصرف را در اختیار دیگران قرار ندهید.
+A legitimate bank may send alerts.|یک بانک معتبر ممکن است هشدار بفرستد.
+Use the official app or a phone number obtained independently.|از برنامهٔ رسمی یا شماره‌تلفنی که مستقلاً به دست آورده‌اید استفاده کنید.
+Avoid relying on links in unexpected messages.|از تکیه کردن بر پیوندهای پیام‌های غیرمنتظره پرهیز کنید.
+Enabling multi-factor authentication can reduce risk.|فعال کردن احراز هویت چندمرحله‌ای می‌تواند خطر را کاهش دهد.
+Report suspicious transactions promptly.|تراکنش‌های مشکوک را بی‌درنگ گزارش کنید.
+These precautions cannot guarantee complete protection.|این اقدامات احتیاطی نمی‌توانند محافظت کامل را تضمین کنند.
+Financial literacy involves more than knowing which buttons to press.|سواد مالی فراتر از دانستن این است که کدام دکمه‌ها را بفشاریم.
+Seek clarification when a charge is unfamiliar.|وقتی هزینه‌ای ناآشناست، توضیح بخواهید.
+Technology cannot replace attention and informed judgment.|فناوری نمی‌تواند جای توجه و قضاوت آگاهانه را بگیرد.
+They prefer depositing money in a single account to putting it in several different ones.|آن‌ها سپرده‌گذاری در یک حساب را به گذاشتن پول در چند حساب متفاوت ترجیح می‌دهند.
+The prisoner could not comprehend what the judge said to his lawyer.|زندانی نتوانست بفهمد قاضی به وکیلش چه گفت.
+It is a wonder that you passed the exam.|اینکه در آزمون قبول شدی مایهٔ شگفتی است.
+He received an official letter from the bank to pay his debts immediately.|او از بانک نامه‌ای رسمی برای پرداخت فوری بدهی‌هایش دریافت کرد.
+My professor discussed the elimination of mistakes from my paper.|استادم دربارهٔ حذف اشتباه‌ها از نوشته‌ام صحبت کرد.
+Mary used to visit her parents frequently.|مری قبلاً مرتب به دیدن والدینش می‌رفت.
+A modern doctor needs a broad knowledge of medicine.|یک پزشک امروزی به دانش گسترده‌ای از پزشکی نیاز دارد.
+People associate war with death.|مردم جنگ را با مرگ مرتبط می‌دانند.
+Under the main entry, two nouns and an adverb are listed.|زیر مدخل اصلی، دو اسم و یک قید فهرست شده‌اند.
+For instance, this dictionary explains the word amicable.|برای نمونه این فرهنگ لغت واژهٔ دوستانه را توضیح می‌دهد.
+Acquaint yourself with your library at the first stage of your academic career.|در نخستین مرحلهٔ مسیر تحصیلی‌تان با کتابخانه آشنا شوید.
+The books are classified according to subjects.|کتاب‌ها طبق موضوع‌ها طبقه‌بندی شده‌اند.
+Mathematics, physics, chemistry and biology are sciences, while painting is an art.|ریاضی، فیزیک، شیمی و زیست‌شناسی علم هستند، در حالی که نقاشی هنر است.
+They select and arrange people for assigning duties in society.|آن‌ها افراد را برای واگذاری وظایف در جامعه انتخاب و سازمان‌دهی می‌کنند.
+We have to read and understand material that has been touched on by the tutor.|باید مطالبی را که مدرس به آن‌ها پرداخته است بخوانیم و بفهمیم.
+That refers to the noun before it.|آن به اسمِ قبل از خود اشاره می‌کند.
+These small mistakes should be forgotten.|این اشتباه‌های کوچک باید فراموش شوند.
+Dictionary definitions state the precise or denotative meanings of words.|تعریف‌های فرهنگ لغت معنای دقیق یا صریح واژه‌ها را بیان می‌کنند.
+Words also have implied or connotative meanings.|واژه‌ها معنای ضمنی یا تداعی‌شده هم دارند.
+Will you give that to John when you see him, please?|لطفاً وقتی جان را دیدی، آن را به او می‌دهی؟
+That comedy was funnier than all the other movies I have watched.|آن کمدی از تمام فیلم‌های دیگری که دیده‌ام خنده‌دارتر بود.
+She stopped the children from jumping into the river.|او مانع پریدن بچه‌ها به داخل رودخانه شد.
+The food was wonderful, but the service was terrible.|غذا عالی بود، اما خدمات بسیار بد بود.
+Nader pays no attention to what his classmates say about him.|نادر به آنچه هم‌کلاسی‌هایش درباره‌اش می‌گویند توجهی نمی‌کند.
+The university hopes to be the top choice for international students.|دانشگاه امیدوار است انتخاب اول دانشجویان بین‌المللی باشد.
+They have enough power to defend themselves.|آن‌ها قدرت کافی برای دفاع از خود دارند.
+She looked at a small wooden box at the back of the shop.|او به یک جعبهٔ چوبی کوچک در انتهای مغازه نگاه کرد.
+My brother is studying photography at Tehran University.|برادرم در دانشگاه تهران عکاسی می‌خواند.
+He carries a camera with him wherever he goes.|هر جا می‌رود دوربینی همراه خود می‌برد.
+I did not get what you said because she was making noise.|نفهمیدم چه گفتی، چون او سروصدا می‌کرد.
+The tests came back from the medical laboratory an hour ago.|نتیجهٔ آزمایش‌ها یک ساعت پیش از آزمایشگاه پزشکی برگشت.
+The results were negative.|نتایج منفی بودند.
+Check our guide booklet for information about tourist cities.|برای اطلاعات دربارهٔ شهرهای گردشگری، دفترچهٔ راهنمای ما را بررسی کنید.
+Pilgrims visit the holy shrine every weekend from Easter to September.|زائران از عید پاک تا سپتامبر هر آخرهفته به زیارتگاه مقدس می‌روند.
+Hamedan attracts domestic tourists from other cities of Iran.|همدان از دیگر شهرهای ایران گردشگران داخلی جذب می‌کند.
+Do not forget to turn off the light when you leave.|وقتی می‌روی فراموش نکن چراغ را خاموش کنی.
+Banks provide financial services to individuals and businesses.|بانک‌ها به افراد و کسب‌وکارها خدمات مالی ارائه می‌کنند.
+Banks accept deposits and grant loans to borrowers.|بانک‌ها سپرده می‌پذیرند و به وام‌گیرندگان وام اعطا می‌کنند.
+Customers earn interest on deposits, which encourages saving.|مشتریان از سپرده‌ها سود می‌گیرند و این پس‌انداز را تشویق می‌کند.
+Central banks regulate the money supply and control inflation.|بانک‌های مرکزی عرضهٔ پول را تنظیم و تورم را کنترل می‌کنند.
+They implement monetary policies to maintain economic stability.|آن‌ها برای حفظ ثبات اقتصادی سیاست‌های پولی اجرا می‌کنند.
+Electronic services increase the efficiency of financial operations.|خدمات الکترونیکی کارایی عملیات مالی را افزایش می‌دهند.
+Risk management requires evaluating borrowers' creditworthiness to minimize loan defaults.|مدیریت ریسک برای کاهش نکول وام، نیازمند ارزیابی توان بازپرداخت وام‌گیرندگان است.
+Her abnormal results require another examination.|نتایج غیرعادی او به معاینهٔ دیگری نیاز دارد.
+He is active and flexible, although he is old.|با اینکه مسن است، فعال و انعطاف‌پذیر است.
+The added fees increased the total amount.|کارمزدهای اضافه مقدار کل را افزایش دادند.
+In addition, customers can pay in advance.|علاوه بر این، مشتریان می‌توانند پیشاپیش پرداخت کنند.
+The main advantage is convenient access at any age.|مزیت اصلی، دسترسی راحت در هر سنی است.
+The Andromeda strain was feared to be harmful.|بیم آن می‌رفت که سویهٔ آندرومدا مضر باشد.
+The newly appointed manager is responsible for this department.|مدیر تازه‌منصوب‌شده مسئول این بخش است.
+She arrived early for her interview.|او برای مصاحبه‌اش زود رسید.
+The lake was created artificially.|دریاچه به صورت مصنوعی ساخته شد.
+He made an attempt to attend the lecture.|او تلاش کرد در سخنرانی شرکت کند.
+The museum is an attractive local attraction.|موزه یکی از جاذبه‌های محلیِ جذاب است.
+The authority's decision reduced automatic withdrawals.|تصمیم نهاد ناظر برداشت‌های خودکار را کاهش داد.
+On average, people read more online today.|به طور میانگین، مردم امروزه بیشتر به صورت آنلاین مطالعه می‌کنند.
+Keep your private records away from strangers.|سوابق خصوصی‌تان را دور از غریبه‌ها نگه دارید.
+The project was backed by a commercial bank.|یک بانک تجاری از پروژه حمایت کرد.
+What is the benefit of this technological change?|فایدهٔ این تغییر فناورانه چیست؟
+She is the best player in the biggest team.|او بهترین بازیکن بزرگ‌ترین تیم است.
+Choose the correct word for the blank in this cloze test.|واژهٔ درست را برای جای خالی این کلوزتست انتخاب کنید.
+The brain controls the body.|مغز بدن را کنترل می‌کند.
+Please explain the sentence briefly and clearly.|لطفاً جمله را کوتاه و روشن توضیح دهید.
+Cats, goats and ducks are different animals.|گربه‌ها، بزها و اردک‌ها جانوران متفاوتی هستند.
+They celebrate their success after the match.|آن‌ها پس از مسابقه موفقیتشان را جشن می‌گیرند.
+Use official channels for reporting crimes.|از مسیرهای رسمی برای گزارش جرم‌ها استفاده کنید.
+The message was claiming that the account was blocked.|پیام ادعا می‌کرد حساب مسدود شده است.
+Classification helps us organize information.|طبقه‌بندی به ما کمک می‌کند اطلاعات را سازمان بدهیم.
+The instructions are clear and easy to understand.|دستورالعمل‌ها روشن و قابل فهم‌اند.
+He is a clever student in Dr. Mahdari's class this semester.|او دانشجوی باهوشی در کلاس دکتر مهدری در این نیمسال است.
+Choose the closest meaning in the passage.|نزدیک‌ترین معنی را در متن انتخاب کنید.
+We collect data for a comparison of the two systems.|ما داده‌هایی برای مقایسهٔ دو سامانه جمع‌آوری می‌کنیم.
+My computer is connected to the internet.|رایانهٔ من به اینترنت متصل است.
+Please connect the computer before you start.|لطفاً پیش از شروع، رایانه را متصل کنید.
+Contact the bank before you sign the contract.|پیش از امضای قرارداد با بانک تماس بگیرید.
+Put the tools in a wooden crate.|ابزارها را در یک جعبهٔ چوبی حمل‌ونقل بگذارید.
+Please criticize the idea, not the person.|لطفاً از ایده انتقاد کنید، نه از شخص.
+Security is crucial to the economy.|امنیت برای اقتصاد حیاتی است.
+The currency decreases in value when prices rise.|وقتی قیمت‌ها بالا می‌روند، ارزش پول کاهش می‌یابد.
+They decided to defer the departure.|آن‌ها تصمیم گرفتند عزیمت را به تعویق بیندازند.
+The storm can destroy houses and have destructive effects.|طوفان می‌تواند خانه‌ها را ویران کند و آثار مخرب داشته باشد.
+I devote an hour to study every day.|من هر روز یک ساعت را به مطالعه اختصاص می‌دهم.
+The guard directed us to the embassy.|نگهبان ما را به سمت سفارت راهنمایی کرد.
+The old building may disappear from the landscape.|ممکن است ساختمان قدیمی از چشم‌انداز ناپدید شود.
+Please donate to the hospital.|لطفاً به بیمارستان کمک اهدا کنید.
+The doctor checked the dose of medicine.|پزشک مقدار مصرف دارو را بررسی کرد.
+Look down before you jump.|پیش از پریدن به پایین نگاه کن.
+The child has an earache.|کودک گوش‌درد دارد.
+We can easily examine the effect of this change.|می‌توانیم به‌آسانی اثر این تغییر را بررسی کنیم.
+They tried to eliminate the source of embarrassment.|آن‌ها تلاش کردند عامل شرمندگی را حذف کنند.
+People express their emotions in various ways.|مردم احساساتشان را به شیوه‌های گوناگون بیان می‌کنند.
+Put emphasis on the important points.|روی نکات مهم تأکید کنید.
+The estimated cost is much higher than expected.|هزینهٔ برآوردشده بسیار بیشتر از انتظار است.
+The driver tried to evade the police.|راننده تلاش کرد از پلیس فرار کند.
+We evaluate the information before making a decision.|ما پیش از تصمیم‌گیری اطلاعات را ارزیابی می‌کنیم.
+Have you ever seen this exact picture?|آیا تاکنون دقیقاً همین تصویر را دیده‌ای؟
+For example, excitement can affect judgment.|برای مثال، هیجان می‌تواند بر قضاوت اثر بگذارد.
+This house is too expensive for us.|این خانه برای ما بیش از حد گران است.
+She has extensive knowledge and has traveled extensively.|او دانش گسترده‌ای دارد و بسیار سفر کرده است.
+Extreme heat can cause problems.|گرمای شدید می‌تواند مشکلاتی ایجاد کند.
+In fact, the problem is familiar to many people.|در واقع، بسیاری از مردم با این مشکل آشنا هستند.
+The bank charges fees and penalties, not taxes or fines.|بانک کارمزد و وجه التزام می‌گیرد، نه مالیات یا جریمهٔ قانونی.
+Finally, we find the right answer.|در پایان پاسخ درست را پیدا می‌کنیم.
+Focus on the main point and follow the instructions.|روی نکتهٔ اصلی تمرکز کنید و دستورها را دنبال کنید.
+This form is for foreign students.|این فرم برای دانشجویان خارجی است.
+The former manager has already left.|مدیر قبلی قبلاً رفته است.
+The frequency of these events has increased.|بسامد این رویدادها افزایش یافته است.
+These are frequent mistakes.|این‌ها اشتباه‌های مکرر هستند.
+The lake is frozen in winter.|دریاچه در زمستان یخ‌زده است.
+One of the bank's functions is to accept deposits.|یکی از کارکردهای بانک پذیرش سپرده است.
+That was the funniest film I had seen.|آن خنده‌دارترین فیلمی بود که دیده بودم.
+The story is funny.|داستان خنده‌دار است.
+Students gain knowledge through experience.|دانشجویان از طریق تجربه دانش کسب می‌کنند.
+Generally, banks provide financial services.|به طور کلی، بانک‌ها خدمات مالی ارائه می‌کنند.
+She is graduating from university this year.|او امسال از دانشگاه فارغ‌التحصیل می‌شود.
+This change has a great effect on our lives.|این تغییر اثر بزرگی بر زندگی ما دارد.
+It is a good habit to check your account.|بررسی کردن حساب عادت خوبی است.
+She fixed the car herself.|او خودش خودرو را تعمیر کرد.
+Do not hide important information.|اطلاعات مهم را پنهان نکنید.
+I hope you are willing to help.|امیدوارم مایل به کمک باشید.
+However, the facts are different.|بااین‌حال واقعیت‌ها متفاوت‌اند.
+Identifying the problem is the first step.|شناسایی مسئله نخستین گام است.
+He has a strong sense of identity.|او احساس هویت نیرومندی دارد.
+Do not ignore the risk.|خطر را نادیده نگیرید.
+The painting made a strong impression on me.|آن نقاشی تأثیر عمیقی بر من گذاشت.
+The project is at an incipient stage.|پروژه در مرحلهٔ آغازین است.
+The fee includes all services.|کارمزد شامل تمام خدمات می‌شود.
+We need independent advice.|ما به مشاورهٔ مستقل نیاز داریم.
+Each payment seems small individually.|هر پرداخت به‌تنهایی کوچک به نظر می‌رسد.
+The industrial region produces many goods.|منطقهٔ صنعتی کالاهای زیادی تولید می‌کند.
+What can be inferred from this paragraph?|چه چیزی را می‌توان از این پاراگراف استنباط کرد؟
+An infinitive often starts with to.|مصدر اغلب با to شروع می‌شود.
+The suffix ing appears in working.|پسوند ing در واژهٔ working دیده می‌شود.
+The initial results were positive.|نتایج اولیه مثبت بودند.
+He is installing a new program.|او در حال نصب یک برنامهٔ جدید است.
+The teacher will instruct the students.|معلم به دانش‌آموزان آموزش خواهد داد.
+This instrument measures intense heat.|این ابزار گرمای شدید را اندازه می‌گیرد.
+I intend to study abroad.|قصد دارم در خارج تحصیل کنم.
+I just heard the news.|همین الان خبر را شنیدم.
+Extreme cold can kill plants.|سرمای شدید می‌تواند گیاهان را از بین ببرد.
+This is the latest version.|این جدیدترین نسخه است.
+A layer of rock covers the mantle.|لایه‌ای از سنگ گوشتهٔ زمین را می‌پوشاند.
+We have limited time.|وقت محدودی داریم.
+They got married last year.|آن‌ها سال گذشته ازدواج کردند.
+The monument honors the martyrs.|یادبود به شهیدان ادای احترام می‌کند.
+We discussed several matters at the meeting.|در جلسه دربارهٔ چند موضوع گفتگو کردیم.
+The meal contains meat and vegetables.|غذا شامل گوشت و سبزیجات است.
+The figures can be misleading.|ارقام می‌توانند گمراه‌کننده باشند.
+Our mission is to help people.|مأموریت ما کمک به مردم است.
+This is a mixture of two materials.|این مخلوطی از دو ماده است.
+The banks are moving online.|بانک‌ها به سمت خدمات آنلاین حرکت می‌کنند.
+The path is narrow.|مسیر باریک است.
+She is a native speaker.|او گویشور بومی است.
+This is a natural process.|این یک فرایند طبیعی است.
+The event may occur soon.|ممکن است رویداد به‌زودی رخ دهد.
+The result was officially announced.|نتیجه به طور رسمی اعلام شد.
+He won an Olympic medal.|او یک مدال المپیک گرفت.
+Review your spending once a week.|هفته‌ای یک بار مخارجتان را مرور کنید.
+One should take care of oneself.|آدم باید از خودش مراقبت کند.
+Please open the box.|لطفاً جعبه را باز کنید.
+The machine is easy to operate.|کار با دستگاه آسان است.
+Choose the second option.|گزینهٔ دوم را انتخاب کنید.
+Put the words in the correct order.|واژه‌ها را به ترتیب درست قرار دهید.
+The house is ours.|خانه مال ماست.
+We must protect ourselves.|ما باید از خودمان محافظت کنیم.
+The bridge goes over the river.|پل از بالای رودخانه می‌گذرد.
+Do not overspend when shopping.|هنگام خرید بیش از توان مالی خود خرج نکنید.
+The bill was paid in advance.|قبض از پیش پرداخت شد.
+We visited the old palace.|از کاخ قدیمی بازدید کردیم.
+The past participle of write is written.|شکل سوم فعل write، written است.
+I have no particular plan.|برنامهٔ خاصی ندارم.
+The pictures show a polar region.|تصویرها یک منطقهٔ قطبی را نشان می‌دهند.
+There is a possibility of rain.|احتمال باران وجود دارد.
+Questions precede the answer section.|پرسش‌ها پیش از بخش پاسخ می‌آیند.
+The present rate is higher than the previous one.|نرخ کنونی از نرخ قبلی بیشتر است.
+I had previously seen that film.|قبلاً آن فیلم را دیده بودم.
+Please print the document.|لطفاً سند را چاپ کنید.
+Prior knowledge is useful.|دانش قبلی مفید است.
+These programs promote public health.|این برنامه‌ها سلامت عمومی را ترویج می‌کنند.
+We should protect private information.|باید از اطلاعات خصوصی محافظت کنیم.
+What is the purpose of this rule?|هدف این قاعده چیست؟
+Heat is radiated from the sun.|گرما از خورشید تابیده می‌شود.
+The shop offers a wide range of products.|فروشگاه طیف گسترده‌ای از محصولات ارائه می‌کند.
+I really enjoy reading.|واقعاً از خواندن لذت می‌برم.
+Recent studies support this idea.|پژوهش‌های اخیر این ایده را تأیید می‌کنند.
+You need to recharge the battery.|باید باتری را دوباره شارژ کنید.
+She can recite the poem.|او می‌تواند شعر را از بر بخواند.
+He received recognition for his work.|او به خاطر کارش مورد تقدیر قرار گرفت.
+Use recycled paper.|از کاغذ بازیافتی استفاده کنید.
+The car is red, not white.|خودرو قرمز است، نه سفید.
+List your references.|منابعتان را فهرست کنید.
+The mirror reflects light.|آینه نور را بازتاب می‌دهد.
+The central bank is regulating the money supply.|بانک مرکزی در حال تنظیم عرضهٔ پول است.
+The prisoner was released.|زندانی آزاد شد.
+This is a reliable source.|این یک منبع قابل اعتماد است.
+Remove all the mistakes.|تمام اشتباه‌ها را حذف کنید.
+The bank reviews customer requests.|بانک درخواست‌های مشتریان را بررسی می‌کند.
+He retakes the test next week.|او هفتهٔ آینده دوباره آزمون می‌دهد.
+The project was revived.|پروژه دوباره احیا شد.
+They may revoke the contract.|ممکن است قرارداد را لغو کنند.
+What is the role of the teacher?|نقش معلم چیست؟
+This method is safer.|این روش امن‌تر است.
+They have the same meaning.|آن‌ها معنی یکسانی دارند.
+The theory was tested scientifically.|نظریه به صورت علمی آزمایش شد.
+Scientific research takes time.|تحقیق علمی زمان می‌برد.
+These cases seem similar.|این موارد مشابه به نظر می‌رسند.
+The sentence contains a short phrase.|جمله شامل یک عبارت کوتاه است.
+The proposal was shot down.|پیشنهاد رد شد.
+Visit our site for more information.|برای اطلاعات بیشتر به وب‌سایت ما مراجعه کنید.
+She is sitting near the window.|او کنار پنجره نشسته است.
+This job requires skill.|این شغل به مهارت نیاز دارد.
+Do not skip this paragraph.|این پاراگراف را رد نکنید.
+Smart decisions reduce risk.|تصمیم‌های هوشمندانه خطر را کاهش می‌دهند.
+Social contact is important.|ارتباط اجتماعی مهم است.
+She solved the problem.|او مسئله را حل کرد.
+Do not use someone's account.|از حساب شخص دیگری استفاده نکنید.
+Sport is good for health.|ورزش برای سلامتی مفید است.
+Check your bank statements.|صورت‌حساب‌های بانکی‌تان را بررسی کنید.
+Stop and think before you answer.|پیش از پاسخ دادن بایست و فکر کن.
+Store the information safely.|اطلاعات را به شکل امن ذخیره کنید.
+The road goes straight ahead.|جاده مستقیم به جلو می‌رود.
+Stretch your arms slowly.|بازوهایتان را آهسته بکشید.
+Choose a correctly structured sentence.|یک جمله با ساختار درست انتخاب کنید.
+He succeeded after several attempts.|او پس از چند تلاش موفق شد.
+She suddenly stopped speaking.|او ناگهان صحبت کردن را متوقف کرد.
+They are suffering from illness.|آن‌ها از بیماری رنج می‌برند.
+We have sufficient evidence.|شواهد کافی داریم.
+This sentence summarizes the passage.|این جمله متن را خلاصه می‌کند.
+No one is superior to others.|هیچ‌کس برتر از دیگران نیست.
+Plants need water to survive.|گیاهان برای زنده ماندن به آب نیاز دارند.
+Tell me the truth.|حقیقت را به من بگو.
+People tend to choose familiar products.|مردم تمایل دارند محصولات آشنا انتخاب کنند.
+The service was terribly slow.|خدمات به‌شدت کند بود.
+Give them the books, then leave.|کتاب‌ها را به آن‌ها بده و بعد برو.
+Therefore, we need another plan.|بنابراین به برنامهٔ دیگری نیاز داریم.
+Though it was cold, we went out.|اگرچه هوا سرد بود، بیرون رفتیم.
+Have you thought about this?|آیا دربارهٔ این فکر کرده‌ای؟
+The child is throwing a ball.|کودک در حال پرتاب کردن توپ است.
+Tiredness can affect attention.|خستگی می‌تواند بر توجه اثر بگذارد.
+Traditional banking still has a role.|بانکداری سنتی هنوز نقشی دارد.
+Translate the sentence into Persian.|جمله را به فارسی ترجمه کنید.
+Do not underestimate small expenses.|هزینه‌های کوچک را کمتر از واقع برآورد نکنید.
+False information can undermine trust.|اطلاعات نادرست می‌تواند اعتماد را تضعیف کند.
+The animal looked ungainly.|جانور بدقواره به نظر می‌رسید.
+Unlike commercial banks, central banks regulate money.|بانک‌های مرکزی برخلاف بانک‌های تجاری پول را تنظیم می‌کنند.
+This result is unlikely.|این نتیجه بعید است.
+The message seems urgent.|پیام فوری به نظر می‌رسد.
+I usually study in the morning.|من معمولاً صبح مطالعه می‌کنم.
+We are going on vacation.|ما به تعطیلات می‌رویم.
+The answer is vague.|پاسخ مبهم است.
+Send the message via the official app.|پیام را از طریق برنامهٔ رسمی بفرستید.
+Vigorous exercise can be tiring.|ورزش شدید می‌تواند خسته‌کننده باشد.
+Whether you agree or not, we must act.|چه موافق باشی چه نباشی، باید اقدام کنیم.
+Coffee is popular here, whereas tea is popular there.|اینجا قهوه محبوب است، درحالی‌که آنجا چای محبوب است.
+Why did you leave?|چرا رفتی؟
+She sings wonderfully.|او به شکلی عالی آواز می‌خواند.
+The world is full of wonders.|جهان پر از شگفتی است.
+Many years have passed.|سال‌های زیادی گذشته‌اند.
+Yet the problem remains.|بااین‌حال مسئله باقی است.
+Sshh! The baby is asleep.|هیس! نوزاد خواب است.
+She is graduating soon.|او به‌زودی فارغ‌التحصیل می‌شود.
+The Olympic match was exciting.|مسابقهٔ المپیک هیجان‌انگیز بود.
+His reward was a meed of praise.|پاداش او ستایش بود.
+B is the second speaker in this dialogue.|ب گویندهٔ دوم این گفتگو است.
+Maryam and Farhad are discussing organ donation.|مریم و فرهاد دربارهٔ اهدای عضو گفتگو می‌کنند.
+The teacher knows the answer.|معلم پاسخ را می‌داند.
+I don't know.|نمی‌دانم.
+I didn't go.|نرفتم.
+I hadn't seen it before.|قبلاً آن را ندیده بودم.
+I haven't finished yet.|هنوز تمام نکرده‌ام.
+I've read this book.|این کتاب را خوانده‌ام.
+It's raining.|باران می‌بارد.
+You shouldn't ignore it.|نباید آن را نادیده بگیری.
+There's a bank here.|اینجا یک بانک وجود دارد.
+They'll come tomorrow.|آن‌ها فردا خواهند آمد.
+He wasn't here.|او اینجا نبود.
+They weren't ready.|آن‌ها آماده نبودند.
+It won't snow tomorrow.|فردا برف نخواهد بارید.
+Always check the details carefully.|همیشه جزئیات را با دقت بررسی کنید.
+Be careful with your money.|دربارهٔ پولتان محتاط باشید.
+She wears fashionable clothes.|او لباس‌های مد روز می‌پوشد.
+He follows the rules.|او از قواعد پیروی می‌کند.
+She gave me a book.|او به من کتابی داد.
+We learned a lot.|ما خیلی چیزها یاد گرفتیم.
+The book is mainly about science.|کتاب عمدتاً دربارهٔ علم است.
+Please move the box.|لطفاً جعبه را جابه‌جا کنید.
+Ten percent of the class was absent.|ده درصد کلاس غایب بود.
+Physical activity is important.|فعالیت جسمی مهم است.
+The company produced a new product.|شرکت محصول جدیدی تولید کرد.
+Please reflect on this question.|لطفاً دربارهٔ این پرسش تأمل کنید.
+He treats every customer well.|او با هر مشتری خوب رفتار می‌کند.
+We went on a short trip.|ما به یک سفر کوتاه رفتیم.
+Do not waste your time.|وقتتان را هدر ندهید.
+The road runs straightly north.|جاده مستقیماً به سمت شمال امتداد دارد.
+This nostalgic song reminds me of home.|این آهنگ خاطره‌انگیز مرا به یاد خانه می‌اندازد.
+She played a familiar tune.|او یک آهنگ آشنا نواخت.
+The porter helped the visitors.|باربر به بازدیدکنندگان کمک کرد.
+He experienced tiredness after work.|او پس از کار احساس خستگی کرد.
+Their involvement helped the project.|مشارکت آن‌ها به پروژه کمک کرد.
+We need more communication.|به ارتباط بیشتری نیاز داریم.
+This region is known for its rocks.|این منطقه به خاطر سنگ‌هایش شناخته شده است.
+A thick layer covered the ground.|لایهٔ ضخیمی زمین را پوشانده بود.
+The Earth's mantle is hot.|گوشتهٔ زمین داغ است.
+Trust is the basis of friendship.|اعتماد پایهٔ دوستی است.
+Her views are different.|دیدگاه‌های او متفاوت‌اند.
+We discussed several details.|دربارهٔ چندین جزئیات گفتگو کردیم.
+Cold weather affects travel.|هوای سرد بر سفر اثر می‌گذارد.
+She felt a sense of achievement.|او احساس موفقیت کرد.
+The scientist studied a new microbe.|دانشمند میکروب جدیدی را بررسی کرد.
+He inadvertently deleted the file.|او سهواً فایل را حذف کرد.
+The technique saved time.|این روش باعث صرفه‌جویی در وقت شد.
+This substance is toxic.|این ماده سمی است.
+Clinical research takes time.|پژوهش بالینی زمان می‌برد.
+We support endangered species.|ما از گونه‌های در معرض خطر حمایت می‌کنیم.
+The children stood among the trees.|کودکان میان درخت‌ها ایستادند.
+Her relatives live nearby.|بستگانش در نزدیکی زندگی می‌کنند.
+You can rely on me.|می‌توانی به من تکیه کنی.
+He separated the two groups.|او دو گروه را از هم جدا کرد.
+The child was shaking with fear.|کودک از ترس می‌لرزید.
+She stretched her arms.|او بازوهایش را کشید.
+The students estimated the total.|دانش‌آموزان مجموع را برآورد کردند.
+He is proud of his work.|او به کارش افتخار می‌کند.
+Her decision was unexpected.|تصمیم او غیرمنتظره بود.
+The injured man needed help.|مرد مجروح به کمک نیاز داشت.
+This particular example is useful.|این مثال خاص مفید است.
+A public library is open to everyone.|کتابخانهٔ عمومی به روی همه باز است.
+The mission was completed.|مأموریت انجام شد.
+His experience helped the team.|تجربهٔ او به گروه کمک کرد.
+The weather changed suddenly.|هوا ناگهان تغییر کرد.
+She bought a leather bag.|او یک کیف چرمی خرید.
+Divorce can affect families.|طلاق می‌تواند بر خانواده‌ها اثر بگذارد.
+The team faced a crisis.|گروه با یک بحران روبه‌رو شد.
+The president spoke today.|رئیس‌جمهور امروز سخن گفت.
+Wildlife needs protection.|حیات وحش به محافظت نیاز دارد.
+She is a fast runner.|او دوندهٔ سریعی است.
+They approved the plan.|آن‌ها برنامه را تصویب کردند.
+We need clearer guidelines.|ما به رهنمودهای روشن‌تری نیاز داریم.
+Compliance with the rules is essential.|رعایت قواعد ضروری است.
+He bought a new light bulb.|او یک لامپ جدید خرید.
+Tourism supports the local economy.|گردشگری از اقتصاد محلی حمایت می‌کند.
+The tourists enjoyed the entertainment.|گردشگران از سرگرمی لذت بردند.
+The nation has a long history.|آن ملت تاریخی طولانی دارد.
+He is seeking a new job.|او در جستجوی شغل جدیدی است.
+Her grades improved.|نمره‌های او بهتر شد.
+He received an internship offer.|او یک پیشنهاد کارآموزی دریافت کرد.
+These products are durable.|این محصولات بادوام‌اند.
+Avoid disposable cups.|از لیوان‌های یک‌بارمصرف پرهیز کنید.
+We consume less energy now.|اکنون انرژی کمتری مصرف می‌کنیم.
+She works consciously and carefully.|او آگاهانه و با دقت کار می‌کند.
+The museum has ancient books.|موزه کتاب‌های باستانی دارد.
+This picture is valuable.|این تصویر ارزشمند است.
+She showed respect to her teacher.|او به معلمش احترام گذاشت.
+Traditions change over time.|سنت‌ها با گذشت زمان تغییر می‌کنند.
+Your lifestyle affects your health.|سبک زندگی بر سلامت شما اثر می‌گذارد.
+Identity is important.|هویت مهم است.
+This town has many bilingual speakers.|این شهر گویشوران دوزبانهٔ زیادی دارد.
+Prevent diseases through exercise.|با ورزش از بیماری‌ها پیشگیری کنید.
+Water reflects light.|آب نور را بازتاب می‌دهد.
+The prisoner asked for help.|زندانی درخواست کمک کرد.
+The judge spoke slowly.|قاضی آرام صحبت کرد.
+She contacted her lawyer.|او با وکیلش تماس گرفت.
+I cannot comprehend this passage.|نمی‌توانم این متن را بفهمم.
+The letter is official.|نامه رسمی است.
+He paid his debts.|او بدهی‌هایش را پرداخت کرد.
+Remove this mistake.|این اشتباه را حذف کنید.
+This road is broad.|این جاده پهن است.
+His knowledge is extensive.|دانش او گسترده است.
+I associate this song with my childhood.|این آهنگ را با کودکی‌ام مرتبط می‌دانم.
+The library has many dictionaries.|کتابخانه فرهنگ‌های لغت زیادی دارد.
+We arranged the books by subject.|ما کتاب‌ها را بر اساس موضوع مرتب کردیم.
+This material is for beginners.|این مطلب آموزشی برای مبتدیان است.
+The tutor explained the problem.|مدرس مسئله را توضیح داد.
+The speaker touched on the issue briefly.|سخنران کوتاه به موضوع پرداخت.
+The definition is precise.|تعریف دقیق است.
+This word has an implied meaning.|این واژه معنایی ضمنی دارد.
+The comedy made us laugh.|کمدی ما را خنداند.
+The service was wonderful.|خدمات عالی بود.
+The food tasted terrible.|غذا بسیار بد بود.
+She is hoping for good news.|او به خبر خوب امید دارد.
+The box is wooden.|جعبه چوبی است.
+He enjoys photography.|او از عکاسی لذت می‌برد.
+We need a camera.|ما به یک دوربین نیاز داریم.
+The laboratory is closed.|آزمایشگاه بسته است.
+The guide booklet is useful.|دفترچهٔ راهنما مفید است.
+The pilgrims arrived early.|زائران زود رسیدند.
+The shrine is very old.|زیارتگاه بسیار قدیمی است.
+Domestic travel is popular.|سفر داخلی محبوب است.
+The bank pays interest.|بانک سود می‌پردازد.
+Money supply affects inflation.|عرضهٔ پول بر تورم اثر می‌گذارد.
+The policy supports economic stability.|این سیاست از ثبات اقتصادی حمایت می‌کند.
+We want to minimize the risk.|می‌خواهیم خطر را به حداقل برسانیم.
+Borrowers must repay their loans.|وام‌گیرندگان باید وام‌هایشان را بازپرداخت کنند.
+The program improved efficiency.|برنامه کارایی را بهبود داد.
+This antique vase is valuable.|این گلدان عتیقه ارزشمند است.
+She saved the document as a PDF.|او سند را به صورت پی‌دی‌اف ذخیره کرد.
+What are you saying?|چه می‌گویی؟

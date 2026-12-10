@@ -6,6 +6,7 @@
 <link rel="stylesheet" href="assets/vendor/bootstrap.rtl.min.css">
 <link rel="stylesheet" href="assets/style.css">
 <script src="assets/vendor/mustache.min.js" defer></script>
+<script src="assets/vocabulary.js" defer></script>
 <script src="assets/app.js" defer></script>
 </head>
 <body>
@@ -35,8 +36,16 @@
   <div class="booklet-choices">
     <a href="#general" class="booklet-choice">دفترچه‌های عمومی<span>ورود به آزمون‌ها و درس‌های عمومی</span></a>
     <button type="button" class="booklet-choice" disabled>دفترچه‌های تخصصی<span>فعلاً غیرفعال</span></button>
+    <a href="#words" class="booklet-choice">بانک کلمات زبان<span>مرور معنی واژه‌ها و مثال‌ها</span></a>
   </div>
   <p id="catalog-status" role="status" aria-live="polite">در حال دریافت فهرست آزمون‌ها…</p>
+</section>
+<section id="word-bank" class="container study-content" aria-labelledby="word-bank-title" hidden>
+  <h1 id="word-bank-title" tabindex="-1">بانک کلمات زبان</h1>
+  <p class="word-bank-hint">روی واژه بزنید تا معنی، عبارت و مثال آن را ببینید.</p>
+  <ul id="word-bank-list"></ul>
+  <p id="word-bank-status" role="status" aria-live="polite"></p>
+  <button id="word-bank-more" type="button" class="btn btn-outline-secondary">نمایش واژه‌های بیشتر</button>
 </section>
 <div id="archive" class="container study-content" hidden>
   <div class="archive-navigation"><h1 id="booklet-title" tabindex="-1"></h1></div>
@@ -45,6 +54,17 @@
 <div id="exam-header" hidden><div class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-4"><div><p id="trail" class="small text-secondary mb-2"></p><h2 id="lesson-title"></h2><p id="question-count" class="text-secondary mb-0"></p></div><a id="pdf-link" class="btn btn-outline-secondary" target="_blank" rel="noopener" hidden>مشاهده PDF آزمون</a></div><p id="demo-notice" class="demo-notice" hidden>این آزمون و سؤال‌ها نمایشی هستند و به آزمون واقعی یک بانک تعلق ندارند.</p></div>
 <div id="questions"></div>
 </section></div></main>
+<dialog id="word-dialog" aria-labelledby="word-title">
+  <div class="word-sheet">
+    <div class="word-sheet-head"><h2 id="word-title" dir="ltr" tabindex="-1"></h2><button class="word-close" type="button" aria-label="بستن معنی واژه">×</button></div>
+    <p id="word-source" class="word-origin"></p>
+    <p class="word-label">معنی‌های رایج</p><p id="word-common"></p>
+    <div class="word-current"><p id="word-meaning-label" class="word-label">در این جمله</p><p id="word-meaning"></p></div>
+    <p class="word-label">مثال</p><p id="word-example" dir="ltr" lang="en"></p><p id="word-translation"></p>
+    <p id="word-note" hidden></p>
+    <details id="word-context-details"><summary>عبارت مربوط</summary><p id="word-context" dir="auto"></p></details>
+  </div>
+</dialog>
 <script type="x-tmpl-mustache" id="question-template">
 <article class="question-card" data-question-index="{{questionIndex}}">
   <div class="question-meta"><span>سؤال {{number}}{{#page}} · صفحه {{page}} PDF{{/page}}</span>

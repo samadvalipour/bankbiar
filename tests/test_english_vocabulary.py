@@ -1,0 +1,52 @@
+import importlib.util
+import json
+from pathlib import Path
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location('vocabulary', ROOT / 'scripts/build-english-vocabulary.py')
+vocabulary = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(vocabulary)
+
+
+class VocabularyTests(unittest.TestCase):
+    def test_complete_occurrence_coverage_and_no_merging(self):
+        manifest = json.loads((ROOT / 'data/english/manifest.json').read_text())
+        self.assertEqual(len(manifest['exams']), 9)
+        questions = words = 0
+        for entry in manifest['exams']:
+            data = json.loads((ROOT / entry['file']).read_text())
+            count = 0
+            for question in data['questions'].values():
+                questions += 1
+                for field in question['fields'].values():
+                    matches = vocabulary.matches(field['text'])
+                    self.assertEqual(len(matches), len(field['words']))
+                    for match, word in zip(matches, field['words']):
+                        self.assertEqual(match[0], word['word'])
+                        self.assertEqual(field['text'][word['start']:word['end']], word['word'])
+                        for key in ['common', 'meaning', 'example', 'translation', 'context']:
+                            self.assertTrue(word[key], (entry['examId'], key, word['word']))
+                        self.assertNotIn('...', word['example'])
+                    count += len(matches)
+            self.assertEqual(count, entry['words'])
+            words += count
+        self.assertEqual(questions, 144)
+        self.assertEqual(words, 7655)
+
+    def test_senses_are_attached_to_the_actual_occurrence(self):
+        data = json.loads((ROOT / 'data/english/sina-1404-general.json').read_text())
+        cold = [(q['number'], word) for q in data['questions'].values() for word in q['fields']['text']['words'] if word['word'].lower() == 'cold']
+        self.assertTrue(any(number == 92 and 'سرماخوردگی' in word['meaning'] for number, word in cold))
+        self.assertTrue(any(number == 85 and word['meaning'] == 'سرد' for number, word in cold))
+        data = json.loads((ROOT / 'data/english/refah-1404-general.json').read_text())
+        interest = [w for q in data['questions'].values() for f in q['fields'].values() for w in f['words'] if w['word'].lower() == 'interest']
+        self.assertTrue(interest)
+        self.assertTrue(all('سود' in word['meaning'] for word in interest))
+
+    def test_resource_urls_are_not_dictionary_words(self):
+        self.assertEqual([m[0] for m in vocabulary.matches('Use this link: https://example.com/a.pdf')], ['Use', 'this', 'link'])
+
+
+if __name__ == '__main__':
+    unittest.main()

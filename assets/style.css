@@ -196,3 +196,45 @@ summary::-webkit-details-marker { display: none; }
   .welcome-screen { padding-block: 80px; }
   .booklet-choices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* English words keep their own meaning in each occurrence. */
+.word-trigger { display: inline; border: 0; border-bottom: 1px dotted #8aa99c; border-radius: 2px; padding: 0; background: transparent; color: inherit; font: inherit; line-height: inherit; cursor: pointer; }
+.word-trigger:hover { background: #e8f4ee; color: #10533f; }
+.word-option { position: relative; }
+.word-option > .option-button { position: absolute; inset: 0; padding: 0; }
+.word-option-content { position: relative; z-index: 1; display: flex; align-items: baseline; gap: 12px; padding: 10px 14px; min-height: 48px; pointer-events: none; white-space: pre-line; overflow-wrap: anywhere; }
+.word-option-content .word-trigger { pointer-events: auto; }
+.word-option:has(.is-correct) { color: #115b39; }
+.word-option:has(.is-incorrect) { color: #9b2631; }
+.word-option:has(.is-review) { color: #725006; }
+.vocabulary-status, .word-bank-hint { color: var(--muted); font-size: .85rem; }
+.word-retry { min-height: 44px; border: 0; background: transparent; color: var(--accent); text-decoration: underline; }
+body:has(#word-dialog[open]) { overflow: hidden; }
+#word-dialog { position: fixed; inset: auto 0 0; margin: 0; width: 100%; max-width: none; max-height: 85dvh; padding: 0; border: 0; border-radius: 20px 20px 0 0; background: #fff; color: var(--ink); overflow: auto; box-shadow: 0 -8px 40px #172c3526; }
+#word-dialog::backdrop { background: #172c3566; }
+.word-sheet { padding: 20px 22px max(24px, env(safe-area-inset-bottom)); }
+.word-sheet-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+#word-title { margin: 0; font-size: 1.5rem; }
+.word-close { min-width: 44px; min-height: 44px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); font-size: 1.5rem; }
+.word-origin, .word-label { color: var(--muted); font-size: .77rem; margin: 16px 0 2px; }
+#word-common { font-size: .93rem; margin: 0; }
+.word-current { margin-top: 16px; padding: 12px 15px; border-inline-start: 3px solid var(--accent); background: #eff7f3; border-radius: 8px; }
+.word-current .word-label { margin: 0; font-weight: bold; color: var(--accent); }
+#word-meaning { margin: 4px 0 0; font-weight: bold; }
+#word-example { margin: 4px 0; font-size: 1.03rem; }
+#word-translation { margin: 0; font-size: .9rem; }
+#word-note { color: var(--muted); font-size: .83rem; margin-top: 14px; }
+#word-context-details { margin-top: 14px; font-size: .85rem; }
+#word-context-details summary { padding: 4px 0; }
+#word-context { overflow-wrap: anywhere; white-space: pre-line; }
+#word-bank h1 { font-size: 1.25rem; }
+#word-bank-list { list-style: none; padding: 0; display: grid; gap: 8px; }
+.word-bank-button { width: 100%; text-align: start; border: 1px solid var(--line); border-radius: 10px; background: #fff; padding: 12px 16px; display: grid; gap: 4px; color: var(--ink); font: inherit; }
+.word-bank-name { font-weight: bold; font-size: 1rem; text-align: start; }
+.word-bank-meaning { font-size: .9rem; }
+.word-bank-origin { font-size: .75rem; color: var(--muted); }
+#word-bank-more { min-height: 44px; }
+@media (min-width: 640px) {
+  #word-dialog { inset: 0; margin: auto; width: calc(100% - 40px); max-width: 490px; height: fit-content; max-height: 85vh; border-radius: 18px; }
+  .word-sheet { padding: 22px 26px 26px; }
+}

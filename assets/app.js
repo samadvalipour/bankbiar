@@ -76,6 +76,7 @@ function renderSubject() {
   questions.innerHTML = subject.questions.map((question, index) =>
     Mustache.render(template, questionView(question, subject.direction, index), partials)
   ).join('');
+  englishVocabulary.enhance(currentExam, subject, questions);
 }
 
 function sourceView(source, answerIndex) {
@@ -202,6 +203,8 @@ function selectBank() {
 
 function showBookletSection() {
   const type = window.location.hash.slice(1);
+  const isWordBank = type === 'words';
+  englishVocabulary.hideBank();
   bookletType = type === 'general' ? type : null;
   ++requestVersion;
   currentExam = null;
@@ -209,10 +212,11 @@ function showBookletSection() {
   header.hidden = true;
   status.textContent = '';
   if (drawer.open) drawer.close();
-  document.querySelector('#welcome').hidden = Boolean(bookletType);
+  document.querySelector('#welcome').hidden = Boolean(bookletType) || isWordBank;
   document.querySelector('#archive').hidden = !bookletType;
   menuToggle.hidden = !bookletType;
-  document.querySelector('#booklet-back').hidden = !bookletType;
+  document.querySelector('#booklet-back').hidden = !bookletType && !isWordBank;
+  if (isWordBank) { englishVocabulary.showBank(); return; }
   if (!bookletType) return;
   const title = document.querySelector('#booklet-title');
   title.textContent = bookletTitles[bookletType];

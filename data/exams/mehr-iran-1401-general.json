@@ -1,0 +1,3563 @@
+{
+  "id": "mehr-iran-1401-general",
+  "bank": "بانک قرض‌الحسنه مهر ایران",
+  "title": "آزمون استخدامی بانک مهر ایران",
+  "year": 1401,
+  "bookletType": "general",
+  "organizer": "ایران آزمون",
+  "publisher": "ایران استخدام",
+  "pdf": "pdf/mehr-iran-1401-general.pdf",
+  "scopeNote": "سؤالات ۱ تا ۷۰؛ ریاضی و آمار در اصل دفترچه زیر عنوان تخصصی بانکدار قرار دارد؛ ۷۱ تا ۷۳ خارج از محدوده.",
+  "subjects": [
+    {
+      "id": "iq",
+      "title": "هوش و توانمندی‌های عمومی",
+      "direction": "rtl",
+      "questions": [
+        {
+          "id": "mehr-iran-1401-q001",
+          "number": 1,
+          "text": "رابطه پول با بانک مانند رابطه ... است.",
+          "options": [
+            "آب با سد است.",
+            "خورشید با زمین است.",
+            "تانک با توپ است.",
+            "انسان با مسجد است."
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            1
+          ],
+          "status": "resolved",
+          "reviewRationale": "محل ذخیره‌سازی.",
+          "source": {
+            "typedQuestionNumber": 1,
+            "typedPage": 7,
+            "originalPage": 30,
+            "publisherKeyPage": 10
+          },
+          "explanation": "بانک محل نگهداری پول و سد محل ذخیره آب است.",
+          "optionExplanations": [
+            "رابطه ذخیره‌سازی یکسان است.",
+            "زمین محل ذخیره خورشید نیست.",
+            "تانک توپ را به عنوان جزء یا سلاح دارد.",
+            "مسجد محل عبادت است نه ذخیره انسان."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 7,
+          "publisherNumber": 1,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 10): گزینه 1؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 10
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-30.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q002",
+          "number": 2,
+          "text": "رابطه درمان با مردن مانند رابطه 97412 با ... است.",
+          "options": [
+            "4792",
+            "2974",
+            "7492",
+            "1247"
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            1
+          ],
+          "status": "resolved",
+          "reviewRationale": "مردن از حروف سوم، دوم، اول و پنجم درمان ساخته می‌شود.",
+          "source": {
+            "typedQuestionNumber": 2,
+            "typedPage": 7,
+            "originalPage": 30,
+            "publisherKeyPage": 10
+          },
+          "explanation": "ترتیب حروف درمان به مردن تبدیل می‌شود: سوم، دوم، اول، پنجم؛ ارقام متناظر ۴۷۹۲ هستند.",
+          "optionExplanations": [
+            "ترتیب صحیح ارقام است.",
+            "ترتیب حروف را حفظ نمی‌کند.",
+            "جای دو رقم اول نادرست است.",
+            "حذف و جابه‌جایی صحیح نیست."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 7,
+          "publisherNumber": 2,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 10): گزینه 1؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 10
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-30.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q003",
+          "number": 3,
+          "text": "از ترکیب حروف کدام گزینه می‌توان دو کلمه چهارحرفی ساخت که هر دو به معنای «حمله ناگهانی» باشد؟",
+          "options": [
+            "ن ی ا د ذ ا ر ش",
+            "ن ا ر ه ا ل ه ی",
+            "م ی ج ر و ه ش و",
+            "م ا ی ن ب ه ظ م"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            3
+          ],
+          "status": "resolved",
+          "reviewRationale": "هجوم و یورش.",
+          "source": {
+            "typedQuestionNumber": 3,
+            "typedPage": 7,
+            "originalPage": 30,
+            "publisherKeyPage": 10
+          },
+          "explanation": "با حروف گزینه سوم دو واژه هجوم و یورش ساخته می‌شود.",
+          "optionExplanations": [
+            "دو واژه مورد نظر ساخته نمی‌شوند.",
+            "دو واژه چهارحرفی هم‌معنا به دست نمی‌آیند.",
+            "هجوم و یورش هر دو حمله ناگهانی‌اند.",
+            "حروف لازم برای این دو واژه موجود نیست."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 7,
+          "publisherNumber": 3,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 10): گزینه 3؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 10
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-30.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q004",
+          "number": 4,
+          "text": "در سری 7، 26، 63، ؟، 215، 342 به جای علامت سؤال چه عددی باید قرار بگیرد؟",
+          "options": [
+            "108",
+            "124",
+            "146",
+            "162"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            2
+          ],
+          "status": "resolved",
+          "reviewRationale": "مکعب اعداد ۲ تا ۷ منهای یک.",
+          "source": {
+            "typedQuestionNumber": 4,
+            "typedPage": 7,
+            "originalPage": 30,
+            "publisherKeyPage": 10
+          },
+          "explanation": "اعداد به ترتیب ۲³−۱، ۳³−۱، ۴³−۱، ۵³−۱، ۶³−۱، ۷³−۱ هستند؛ مقدار مجهول ۱۲۴ است.",
+          "optionExplanations": [
+            "۱۰۸ حاصل این الگو نیست.",
+            "۵³−۱=۱۲۴.",
+            "۱۴۶ با الگوی مکعب سازگار نیست.",
+            "۱۶۲ با الگو سازگار نیست."
+          ],
+          "correctOption": 2,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            2
+          ],
+          "page": 7,
+          "publisherNumber": 4,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 10): گزینه 2؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 10
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-30.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q005",
+          "number": 5,
+          "text": "با توجه به جدول مقابل، به جای علامت سؤال کدام عدد قرار می‌گیرد؟",
+          "options": [
+            "9",
+            "7",
+            "6",
+            "3"
+          ],
+          "publisherAnswer": null,
+          "independentAnswers": [],
+          "status": "needs_review",
+          "reviewRationale": "مطابق تصمیم کاربر تصویر اصلی حفظ و پاسخ نامشخص باقی می‌ماند.",
+          "source": {
+            "typedQuestionNumber": null,
+            "typedPage": null,
+            "originalPage": 30,
+            "publisherKeyPage": null
+          },
+          "image": "assets/images/mehr-iran-1401/q005-original.png",
+          "answerImage": "assets/images/mehr-iran-1401/q005-original.png",
+          "sourceImage": "assets/images/mehr-iran-1401/source-30.jpg",
+          "explanation": "تصویر اصلی برای بررسی حفظ شده است؛ پاسخ قطعی تعیین نشده است.",
+          "optionExplanations": [
+            "این گزینه بدون بررسی جدول تأیید نمی‌شود.",
+            "این گزینه بدون بررسی جدول تأیید نمی‌شود.",
+            "این گزینه بدون بررسی جدول تأیید نمی‌شود.",
+            "این گزینه بدون بررسی جدول تأیید نمی‌شود."
+          ],
+          "correctOption": null,
+          "answerStatus": "needs-review",
+          "acceptedOptions": [],
+          "page": 30,
+          "publisherNumber": null,
+          "notes": [
+            "مطابق تصمیم کاربر تصویر اصلی حفظ و پاسخ نامشخص باقی می‌ماند.",
+            "تصویر اصل سؤال حفظ شده؛ پاسخ به بررسی کاربر واگذار می‌شود."
+          ],
+          "answerSources": []
+        },
+        {
+          "id": "mehr-iran-1401-q006",
+          "number": 6,
+          "text": "خانواده‌ای 6 دختر دارد و هر دختر یک برادر دارد. تعداد افراد خانواده چند نفر است؟",
+          "options": [
+            "12",
+            "14",
+            "9",
+            "8"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            3
+          ],
+          "status": "resolved",
+          "reviewRationale": "۶ دختر، یک برادر مشترک و دو والد.",
+          "source": {
+            "typedQuestionNumber": 5,
+            "typedPage": 7,
+            "originalPage": 30,
+            "publisherKeyPage": 10
+          },
+          "explanation": "شش دختر یک برادر مشترک دارند؛ با پدر و مادر مجموع ۹ نفر می‌شود.",
+          "optionExplanations": [
+            "برادران را بیش از یک نفر فرض می‌کند.",
+            "تعداد افراد اضافی شمرده شده است.",
+            "۶+۱+۲=۹.",
+            "یک نفر از اعضای خانواده کم شمرده شده است."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 7,
+          "publisherNumber": 5,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 10): گزینه 3؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 10
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-30.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q007",
+          "number": 7,
+          "text": "اگر دو نفر تایپیست دو صفحه را در دو دقیقه تایپ کنند، چند نفر تایپیست لازم است تا 18 صفحه در شش دقیقه تایپ شود؟",
+          "options": [
+            "3",
+            "4",
+            "6",
+            "12"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            3
+          ],
+          "status": "resolved",
+          "reviewRationale": "هر نفر نیم صفحه در دقیقه؛ ۱۸ تقسیم بر ۳ برابر ۶.",
+          "source": {
+            "typedQuestionNumber": 6,
+            "typedPage": 8,
+            "originalPage": 30,
+            "publisherKeyPage": 10
+          },
+          "explanation": "هر تایپیست در دقیقه نیم صفحه می‌نویسد؛ در شش دقیقه سه صفحه. برای ۱۸ صفحه شش تایپیست لازم است.",
+          "optionExplanations": [
+            "۳ نفر فقط ۹ صفحه می‌نویسند.",
+            "۴ نفر ۱۲ صفحه می‌نویسند.",
+            "۶ نفر ۱۸ صفحه می‌نویسند.",
+            "۱۲ نفر ۳۶ صفحه می‌نویسند."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 8,
+          "publisherNumber": 6,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 10): گزینه 3؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 10
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-30.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q008",
+          "number": 8,
+          "text": "به چند طریق می‌توان دو پیراهن، سه شلوار و دو کت مختلف را پوشید؟",
+          "options": [
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          "publisherAnswer": 4,
+          "independentAnswers": [
+            4
+          ],
+          "status": "resolved",
+          "reviewRationale": "۲×۳×۲=۱۲.",
+          "source": {
+            "typedQuestionNumber": 7,
+            "typedPage": 8,
+            "originalPage": 31,
+            "publisherKeyPage": 10
+          },
+          "explanation": "برای هر انتخاب پیراهن، سه انتخاب شلوار و دو انتخاب کت داریم: ۲×۳×۲=۱۲.",
+          "optionExplanations": [
+            "۶ حاصل انتخاب دو نوع پوشاک است.",
+            "۸ حاصل ضرب سه تعداد داده‌شده نیست.",
+            "۱۰ حاصل اصل ضرب نیست.",
+            "۱۲ ترکیب متمایز داریم."
+          ],
+          "correctOption": 4,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            4
+          ],
+          "page": 8,
+          "publisherNumber": 7,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 10): گزینه 4؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 4,
+              "page": 10
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-31.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q009",
+          "number": 9,
+          "text": "در کدام یک از عددهای دو رقمی زیر، اگر ترتیب رقم‌ها معکوس شود، عدد حاصل، مربع یک عدد یک رقمی نمی‌باشد؟",
+          "options": [
+            "63",
+            "46",
+            "92",
+            "18"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            3
+          ],
+          "status": "resolved",
+          "reviewRationale": "۲۹ مربع کامل نیست.",
+          "source": {
+            "typedQuestionNumber": 8,
+            "typedPage": 8,
+            "originalPage": 31,
+            "publisherKeyPage": 10
+          },
+          "explanation": "معکوس ۹۲ عدد ۲۹ است که مربع کامل نیست.",
+          "optionExplanations": [
+            "۳۶=۶².",
+            "۶۴=۸².",
+            "۲۹ بین ۵² و ۶² است.",
+            "۸۱=۹²."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 8,
+          "publisherNumber": 8,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 10): گزینه 3؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 10
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-31.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q010",
+          "number": 10,
+          "text": "خواربارفروشی از برنج‌هایش، یک بار یک سوم و بار دیگر یک دوم باقیمانده را فروخت. حال اگر 30 کیلوگرم برنج داشته باشد، قبل از فروش چند کیلوگرم داشته است؟",
+          "options": [
+            "120",
+            "90",
+            "75",
+            "105"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            2
+          ],
+          "status": "resolved",
+          "reviewRationale": "یک سوم مقدار اولیه باقی مانده؛ ۹۰.",
+          "source": {
+            "typedQuestionNumber": 9,
+            "typedPage": 8,
+            "originalPage": 31,
+            "publisherKeyPage": 10
+          },
+          "explanation": "پس از فروش اول دو سوم باقی می‌ماند؛ نصف آن یک سوم اولیه است. ۳۰×۳=۹۰.",
+          "optionExplanations": [
+            "از ۱۲۰، ۴۰ باقی می‌ماند.",
+            "از ۹۰، ۳۰ باقی می‌ماند.",
+            "از ۷۵، ۲۵ باقی می‌ماند.",
+            "از ۱۰۵، ۳۵ باقی می‌ماند."
+          ],
+          "correctOption": 2,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            2
+          ],
+          "page": 8,
+          "publisherNumber": 9,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 10): گزینه 2؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 10
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-31.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q011",
+          "number": 11,
+          "text": "اگر شخصی در یک سال کبیسه فقط ماه آخر هر فصل را کار کند، در آن سال چند روز کار کرده است؟",
+          "options": [
+            "120",
+            "124",
+            "112",
+            "122"
+          ],
+          "publisherAnswer": 4,
+          "independentAnswers": [
+            4
+          ],
+          "status": "resolved",
+          "reviewRationale": "۳۱+۳۱+۳۰+۳۰=۱۲۲.",
+          "source": {
+            "typedQuestionNumber": 10,
+            "typedPage": 8,
+            "originalPage": 31,
+            "publisherKeyPage": 10
+          },
+          "explanation": "ماه‌های آخر فصل‌ها خرداد، شهریور، آذر و اسفند هستند. در سال کبیسه ۳۱+۳۱+۳۰+۳۰=۱۲۲.",
+          "optionExplanations": [
+            "دو روز کمتر است.",
+            "دو روز بیشتر است.",
+            "ده روز کمتر است.",
+            "مجموع چهار ماه درست است."
+          ],
+          "correctOption": 4,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            4
+          ],
+          "page": 8,
+          "publisherNumber": 10,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 10): گزینه 4؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 4,
+              "page": 10
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-31.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q012",
+          "number": 12,
+          "text": "سه و نیم برابر پول علی 12 تومان بیشتر از 2 برابر آن است. علی چند اسکناس 4 تومانی دارد؟",
+          "options": [
+            "4",
+            "2",
+            "8",
+            "12"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            2
+          ],
+          "status": "resolved",
+          "reviewRationale": "۱٫۵x=۱۲؛ x=۸؛ دو اسکناس.",
+          "source": {
+            "typedQuestionNumber": 11,
+            "typedPage": 9,
+            "originalPage": 31,
+            "publisherKeyPage": 10
+          },
+          "explanation": "اگر پول علی x باشد، ۳٫۵x−۲x=۱۲؛ پس x=۸ و ۸÷۴=۲ اسکناس.",
+          "optionExplanations": [
+            "۴ اسکناس معادل ۱۶ تومان است.",
+            "۲ اسکناس معادل ۸ تومان است.",
+            "۸ اسکناس معادل ۳۲ تومان است.",
+            "۱۲ اسکناس معادل ۴۸ تومان است."
+          ],
+          "correctOption": 2,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            2
+          ],
+          "page": 9,
+          "publisherNumber": 11,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 10): گزینه 2؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 10
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-31.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q013",
+          "number": 13,
+          "text": "چند درصد 45000 برابر 4/5 است؟",
+          "options": [
+            "0/01",
+            "0/001",
+            "0/0001",
+            "0/00001"
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            1
+          ],
+          "status": "resolved",
+          "reviewRationale": "۴٫۵ تقسیم بر ۴۵۰۰۰ ضرب در ۱۰۰ برابر ۰٫۰۱ درصد.",
+          "source": {
+            "typedQuestionNumber": 12,
+            "typedPage": 9,
+            "originalPage": 31,
+            "publisherKeyPage": 10
+          },
+          "explanation": "درصد برابر ۴٫۵÷۴۵۰۰۰×۱۰۰=۰٫۰۱ است.",
+          "optionExplanations": [
+            "۰٫۰۱ درصد برابر ۴٫۵ است.",
+            "۰٫۰۰۱ درصد برابر ۰٫۴۵ است.",
+            "۰٫۰۰۰۱ درصد برابر ۰٫۰۴۵ است.",
+            "۰٫۰۰۰۰۱ درصد برابر ۰٫۰۰۴۵ است."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 9,
+          "publisherNumber": 12,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 10): گزینه 1؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 10
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-31.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q014",
+          "number": 14,
+          "text": "کلاس «گل شقایق» دو برابر کلاس «گل اقاقیا» دانش‌آموز دارد. پس از اضافه شدن 20 نفر به کلاس «گل شقایق» و 20 نفر به کلاس «گل اقاقیا»، تعداد دانش‌آموزان هر دو کلاس 140 نفر شده است. در ابتدا تعداد دانش‌آموزان کلاس «گل شقایق» چند نفر بوده است؟",
+          "options": [
+            "45",
+            "70",
+            "60",
+            "100"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [],
+          "status": "needs_review",
+          "reviewRationale": "۳x+۴۰=۱۴۰؛ ۲x=۲۰۰/۳؛ هیچ گزینه‌ای درست نیست.",
+          "source": {
+            "typedQuestionNumber": 13,
+            "typedPage": 9,
+            "originalPage": 31,
+            "publisherKeyPage": 10
+          },
+          "explanation": "اگر اقاقیا x نفر باشد، شقایق ۲x نفر است؛ ۳x+۴۰=۱۴۰ و ۲x=۲۰۰÷۳. هیچ گزینه‌ای درست نیست.",
+          "optionExplanations": [
+            "۴۵ با نسبت دوبرابر و مجموع سازگار نیست.",
+            "۷۰ نتیجه معادله نیست.",
+            "۶۰ مستلزم مجموع اولیه ۹۰ است نه ۱۰۰.",
+            "۱۰۰ مستلزم مجموع اولیه ۱۵۰ است."
+          ],
+          "correctOption": null,
+          "answerStatus": "needs-review",
+          "acceptedOptions": [],
+          "page": 9,
+          "publisherNumber": 13,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 10): گزینه 3؛ رسمی بودن احراز نشده است.",
+            "اختلاف با کلید ناشر؛ ۳x+۴۰=۱۴۰؛ ۲x=۲۰۰/۳؛ هیچ گزینه‌ای درست نیست.",
+            "۳x+۴۰=۱۴۰؛ ۲x=۲۰۰/۳؛ هیچ گزینه‌ای درست نیست."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 10
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-31.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q015",
+          "number": 15,
+          "text": "تمام دانش‌آموزان نخبه معدل بالای 19 دارند، بعضی دانش‌آموزان معدل بالای 19 درسخوان هستند. کدام حکم درست است؟",
+          "options": [
+            "تمام دانش‌آموزان معدل بالای 19 نخبه هستند.",
+            "بعضی دانش‌آموزان درسخوان معدل بالای 19 دارند.",
+            "دانش‌آموزان درسخوان نخبه هستند.",
+            "دانش‌آموزان نخبه درسخوان هستند."
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            2
+          ],
+          "status": "resolved",
+          "reviewRationale": "تبدیل گزاره وجودی معتبر است.",
+          "source": {
+            "typedQuestionNumber": 14,
+            "typedPage": 9,
+            "originalPage": 32,
+            "publisherKeyPage": 10
+          },
+          "explanation": "از وجود بعضی دانش‌آموزان با معدل بالا که درسخوان‌اند نتیجه می‌شود بعضی درسخوان‌ها معدل بالا دارند.",
+          "optionExplanations": [
+            "عکس گزاره کلی لزوماً درست نیست.",
+            "همان گزاره وجودی با جابه‌جایی دو صفت است.",
+            "درسخوان بودن مستلزم نخبه بودن نیست.",
+            "از مقدمات، درسخوان بودن همه نخبه‌ها نتیجه نمی‌شود."
+          ],
+          "correctOption": 2,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            2
+          ],
+          "page": 9,
+          "publisherNumber": 14,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 10): گزینه 2؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 10
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-32.jpg"
+        }
+      ]
+    },
+    {
+      "id": "icdl",
+      "title": "فناوری اطلاعات و مهارت‌های هفتگانه (ICDL)",
+      "direction": "rtl",
+      "questions": [
+        {
+          "id": "mehr-iran-1401-q016",
+          "number": 16,
+          "text": "کدام بخش از کامپیوتر کار اصلی پردازش داده‌ها را انجام می‌دهد؟",
+          "options": [
+            "CPU",
+            "CU",
+            "هارد",
+            "RAM"
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            1
+          ],
+          "status": "resolved",
+          "reviewRationale": "پردازنده مرکزی.",
+          "source": {
+            "typedQuestionNumber": 1,
+            "typedPage": 12,
+            "originalPage": 32,
+            "publisherKeyPage": 18
+          },
+          "explanation": "پردازنده مرکزی دستورها را اجرا و داده‌ها را پردازش می‌کند.",
+          "optionExplanations": [
+            "پردازنده مرکزی است.",
+            "واحد کنترل بخشی از پردازنده است.",
+            "هارد وسیله ذخیره‌سازی است.",
+            "حافظه موقت است."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 12,
+          "publisherNumber": 1,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 1؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-32.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q017",
+          "number": 17,
+          "text": "محتوای کدام یک از حافظه‌های زیر با قطع جریان برق پاک می‌شود؟",
+          "options": [
+            "ROM",
+            "PROM",
+            "RAM",
+            "EPROM"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            3
+          ],
+          "status": "resolved",
+          "reviewRationale": "RAM فرار است.",
+          "source": {
+            "typedQuestionNumber": 2,
+            "typedPage": 12,
+            "originalPage": 32,
+            "publisherKeyPage": 18
+          },
+          "explanation": "حافظه RAM معمولی فرار است و با قطع برق داده‌هایش از دست می‌رود.",
+          "optionExplanations": [
+            "ROM غیرفرار است.",
+            "PROM غیرفرار و برنامه‌پذیر است.",
+            "RAM معمولی فرار است.",
+            "EPROM غیرفرار و پاک‌شدنی است."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 12,
+          "publisherNumber": 2,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 3؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-32.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q018",
+          "number": 18,
+          "text": "آموزش از راه دور از طریق اینترنت چه نامیده می‌شود؟",
+          "options": [
+            "E-learning",
+            "E-commerce",
+            "E-teaching",
+            "E-technical"
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            1
+          ],
+          "status": "resolved",
+          "reviewRationale": "آموزش الکترونیکی.",
+          "source": {
+            "typedQuestionNumber": 3,
+            "typedPage": 12,
+            "originalPage": 32,
+            "publisherKeyPage": 18
+          },
+          "explanation": "آموزش الکترونیکی اصطلاح رایج آموزش از طریق ابزارهای دیجیتال و اینترنت است.",
+          "optionExplanations": [
+            "آموزش الکترونیکی است.",
+            "تجارت الکترونیکی است.",
+            "به تدریس الکترونیکی اشاره دارد، نه اصطلاح استاندارد مورد سؤال.",
+            "اصطلاح متعارف آموزش اینترنتی نیست."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 12,
+          "publisherNumber": 3,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 1؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-32.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q019",
+          "number": 19,
+          "text": "کدام نرم‌افزار امکان ساخت فایل‌های فشرده را به کاربر می‌دهد؟",
+          "options": [
+            "Windows Explorer",
+            "WinRAR",
+            "Outlook",
+            "Norton Antivirus"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            1,
+            2
+          ],
+          "status": "needs_review",
+          "reviewRationale": "Explorer نیز امکان ایجاد ZIP دارد؛ WinRAR پاسخ مورد انتظار است.",
+          "source": {
+            "typedQuestionNumber": 4,
+            "typedPage": 12,
+            "originalPage": 32,
+            "publisherKeyPage": 18
+          },
+          "explanation": "WinRAR نرم‌افزار تخصصی فشرده‌سازی است؛ Explorer نیز در نسخه‌های رایج ویندوز امکان ساخت ZIP دارد.",
+          "optionExplanations": [
+            "قابلیت ساخت فایل ZIP دارد.",
+            "نرم‌افزار تخصصی فشرده‌سازی است.",
+            "برنامه مدیریت ایمیل است.",
+            "نرم‌افزار امنیتی است."
+          ],
+          "correctOption": 2,
+          "answerStatus": "needs-review",
+          "acceptedOptions": [
+            1,
+            2
+          ],
+          "page": 12,
+          "publisherNumber": 4,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 2؛ رسمی بودن احراز نشده است.",
+            "Explorer نیز امکان ایجاد ZIP دارد؛ WinRAR پاسخ مورد انتظار است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-32.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q020",
+          "number": 20,
+          "text": "کدام یک از گزینه‌های زیر برای Refresh کردن صفحات وب استفاده می‌شود؟",
+          "options": [
+            "F1",
+            "F7",
+            "F5",
+            "F11"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            3
+          ],
+          "status": "resolved",
+          "reviewRationale": "F5 بارگذاری مجدد.",
+          "source": {
+            "typedQuestionNumber": 5,
+            "typedPage": 12,
+            "originalPage": 32,
+            "publisherKeyPage": 18
+          },
+          "explanation": "در مرورگرهای رایج F5 صفحه را دوباره بارگذاری می‌کند.",
+          "optionExplanations": [
+            "معمولاً راهنما را باز می‌کند.",
+            "در برخی مرورگرها مرور با نشانگر را فعال می‌کند.",
+            "کلید بارگذاری مجدد است.",
+            "حالت تمام‌صفحه را تغییر می‌دهد."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 12,
+          "publisherNumber": 5,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 3؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-32.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q021",
+          "number": 21,
+          "text": "از کدام طریق ویروس به رایانه منتقل نمی‌شود؟",
+          "options": [
+            "دیسک",
+            "اینترنت",
+            "فلاش",
+            "ROM"
+          ],
+          "publisherAnswer": 4,
+          "independentAnswers": [
+            4
+          ],
+          "status": "resolved",
+          "reviewRationale": "در فرض ROM واقعی فقط‌خواندنی؛ میان‌افزار قابل‌نوشتن استثناست.",
+          "source": {
+            "typedQuestionNumber": 6,
+            "typedPage": 12,
+            "originalPage": 32,
+            "publisherKeyPage": 18
+          },
+          "explanation": "ROM واقعی فقط خواندنی است؛ در چارچوب سؤال مسیر انتقال ویروس محسوب نمی‌شود.",
+          "optionExplanations": [
+            "دیسک می‌تواند فایل آلوده حمل کند.",
+            "اینترنت می‌تواند بدافزار منتقل کند.",
+            "فلش می‌تواند آلوده باشد.",
+            "ROM واقعی قابل بازنویسی معمول نیست؛ میان‌افزار قابل نوشتن استثناست."
+          ],
+          "correctOption": 4,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            4
+          ],
+          "page": 12,
+          "publisherNumber": 6,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 4؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 4,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-32.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q022",
+          "number": 22,
+          "text": "کدام مورد برای انتخاب چند گزینه پراکنده از یک لیست استفاده می‌شود؟",
+          "options": [
+            "Ctrl",
+            "Ctrl+Alt",
+            "Alt+Shift",
+            "Alt+delete"
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            1
+          ],
+          "status": "resolved",
+          "reviewRationale": "Ctrl همراه انتخاب موارد غیرپیوسته.",
+          "source": {
+            "typedQuestionNumber": 7,
+            "typedPage": 13,
+            "originalPage": 32,
+            "publisherKeyPage": 18
+          },
+          "explanation": "برای انتخاب موارد غیرپیوسته در فهرست‌های رایج ویندوز Ctrl را نگه می‌داریم و کلیک می‌کنیم.",
+          "optionExplanations": [
+            "انتخاب پراکنده را ممکن می‌کند.",
+            "ترکیب استاندارد این کار نیست.",
+            "ترکیب متعارف انتخاب غیرپیوسته نیست.",
+            "کاربرد استاندارد این انتخاب نیست."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 13,
+          "publisherNumber": 7,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 1؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-32.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q023",
+          "number": 23,
+          "text": "از کلیدهای ترکیبی Alt+F4 به چه منظور استفاده می‌شود؟",
+          "options": [
+            "برای ایجاد یک سند جدید",
+            "برای خروج از یک سند جدید",
+            "برای بستن یک سند و خروج از برنامه",
+            "گزینه 2 و 3"
+          ],
+          "publisherAnswer": 4,
+          "independentAnswers": [
+            3
+          ],
+          "status": "needs_review",
+          "reviewRationale": "پنجره فعال بسته می‌شود؛ گزینه ۲ در بعضی موقعیت‌ها نیز مصداق دارد و کلید ناشر ۴ است.",
+          "source": {
+            "typedQuestionNumber": 8,
+            "typedPage": 13,
+            "originalPage": 32,
+            "publisherKeyPage": 18
+          },
+          "explanation": "Alt+F4 پنجره فعال را می‌بندد؛ ممکن است برنامه نیز بسته شود. عبارت خروج از سند جدید مبهم است.",
+          "optionExplanations": [
+            "سند جدید معمولاً با Ctrl+N ایجاد می‌شود.",
+            "در صورت فعال بودن پنجره سند ممکن است مصداق داشته باشد.",
+            "توصیف نزدیک‌تر به عملکرد بستن پنجره است.",
+            "به تفسیر گزینه ۲ وابسته است؛ کلید ناشر همین است."
+          ],
+          "correctOption": 3,
+          "answerStatus": "needs-review",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 13,
+          "publisherNumber": 8,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 4؛ رسمی بودن احراز نشده است.",
+            "اختلاف با کلید ناشر؛ پنجره فعال بسته می‌شود؛ گزینه ۲ در بعضی موقعیت‌ها نیز مصداق دارد و کلید ناشر ۴ است.",
+            "پنجره فعال بسته می‌شود؛ گزینه ۲ در بعضی موقعیت‌ها نیز مصداق دارد و کلید ناشر ۴ است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 4,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-32.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q024",
+          "number": 24,
+          "text": "اعمال کدام مورد به فایل، باعث عدم امکان تغییر محتوای آن می‌شود؟",
+          "options": [
+            "Hidden",
+            "Write Protect",
+            "Advance",
+            "Read only"
+          ],
+          "publisherAnswer": 4,
+          "independentAnswers": [
+            4
+          ],
+          "status": "resolved",
+          "reviewRationale": "ویژگی Read only در سطح فایل؛ محافظت مطلق نیست.",
+          "source": {
+            "typedQuestionNumber": 9,
+            "typedPage": 13,
+            "originalPage": 33,
+            "publisherKeyPage": 18
+          },
+          "explanation": "ویژگی Read only فایل را در حالت فقط‌خواندنی قرار می‌دهد؛ البته کاربر ممکن است ویژگی را تغییر دهد یا نسخه دیگری ذخیره کند.",
+          "optionExplanations": [
+            "فقط فایل را مخفی می‌کند.",
+            "محافظت نوشتن اصطلاح عمومی است، نه نام معمول ویژگی فایل ویندوز.",
+            "نام ویژگی مورد نظر نیست.",
+            "ویژگی فقط‌خواندنی است."
+          ],
+          "correctOption": 4,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            4
+          ],
+          "page": 13,
+          "publisherNumber": 9,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 4؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 4,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-33.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q025",
+          "number": 25,
+          "text": "جهت اضافه نمودن یک سایت به فهرست سایت‌های مطلوب خود، کدام یک از گزینه‌های زیر استفاده می‌شود؟",
+          "options": [
+            "Refresh",
+            "Home",
+            "Favorites",
+            "History"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            3
+          ],
+          "status": "resolved",
+          "reviewRationale": "فهرست علاقه‌مندی‌ها.",
+          "source": {
+            "typedQuestionNumber": 10,
+            "typedPage": 13,
+            "originalPage": 33,
+            "publisherKeyPage": 18
+          },
+          "explanation": "Favorites برای ذخیره نشانی سایت‌های دلخواه استفاده می‌شود.",
+          "optionExplanations": [
+            "بارگذاری مجدد صفحه است.",
+            "صفحه خانه است.",
+            "فهرست علاقه‌مندی‌هاست.",
+            "تاریخچه صفحات بازدیدشده است."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 13,
+          "publisherNumber": 10,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 3؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-33.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q026",
+          "number": 26,
+          "text": "نام پیام‌های ناخواسته و مزاحم که در ایمیل قرار می‌گیرند، چیست؟",
+          "options": [
+            "virus",
+            "spam",
+            "Worms",
+            "noise"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            2
+          ],
+          "status": "resolved",
+          "reviewRationale": "هرزنامه.",
+          "source": {
+            "typedQuestionNumber": 11,
+            "typedPage": 13,
+            "originalPage": 33,
+            "publisherKeyPage": 18
+          },
+          "explanation": "Spam اصطلاح پیام‌های ناخواسته، معمولاً تبلیغاتی یا مزاحم است.",
+          "optionExplanations": [
+            "ویروس نوعی بدافزار است.",
+            "هرزنامه است.",
+            "کرم نوعی بدافزار خودتکثیرشونده است.",
+            "نویز اصطلاح دقیق ایمیل مزاحم نیست."
+          ],
+          "correctOption": 2,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            2
+          ],
+          "page": 13,
+          "publisherNumber": 11,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 2؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-33.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q027",
+          "number": 27,
+          "text": "کدام یک آدرس ایمیل است؟",
+          "options": [
+            "https://qmb.iran-azmoon.ir",
+            "qmb.iran-azmoon.ir",
+            "qmb.iran-azmoon@aut.ac.ir",
+            "qmb.iran-azmoon.gmail.com"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            3
+          ],
+          "status": "resolved",
+          "reviewRationale": "دارای نام محلی، @ و دامنه.",
+          "source": {
+            "typedQuestionNumber": 12,
+            "typedPage": 14,
+            "originalPage": 33,
+            "publisherKeyPage": 18
+          },
+          "explanation": "نشانی ایمیل شامل بخش محلی، علامت @ و دامنه است.",
+          "optionExplanations": [
+            "نشانی وب با پروتکل است.",
+            "نام دامنه است.",
+            "ساختار بخش محلی و @ و دامنه را دارد.",
+            "علامت @ ندارد."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 14,
+          "publisherNumber": 12,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 3؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-33.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q028",
+          "number": 28,
+          "text": "در نرم‌افزار Outlook Express پوشه Drafts چه کاربردی دارد؟",
+          "options": [
+            "محل نگهداری نامه‌های ارسال شده",
+            "محل نگهداری نامه‌های دریافتی",
+            "محل نگهداری نامه‌های آماده به ارسال",
+            "محل نگهداری نامه‌های پیش‌نویس شده"
+          ],
+          "publisherAnswer": 4,
+          "independentAnswers": [
+            4
+          ],
+          "status": "resolved",
+          "reviewRationale": "پیش‌نویس‌ها.",
+          "source": {
+            "typedQuestionNumber": 13,
+            "typedPage": 14,
+            "originalPage": 33,
+            "publisherKeyPage": 18
+          },
+          "explanation": "Drafts محل ذخیره پیام‌هایی است که هنوز به عنوان پیام نهایی ارسال نشده‌اند.",
+          "optionExplanations": [
+            "Sent محل پیام‌های ارسال‌شده است.",
+            "Inbox محل پیام‌های دریافتی است.",
+            "Outbox محل پیام‌های در صف ارسال است.",
+            "Drafts محل پیش‌نویس‌هاست."
+          ],
+          "correctOption": 4,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            4
+          ],
+          "page": 14,
+          "publisherNumber": 13,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 4؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 4,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-33.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q029",
+          "number": 29,
+          "text": "در نرم‌افزار ورد لیست آخرین اسنادی که مشاهده شده است، در کجا قرار می‌گیرد؟",
+          "options": [
+            "Document",
+            "Network Places",
+            "Recent Documents",
+            "Favorites"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            3
+          ],
+          "status": "resolved",
+          "reviewRationale": "اسناد اخیر.",
+          "source": {
+            "typedQuestionNumber": 14,
+            "typedPage": 14,
+            "originalPage": 33,
+            "publisherKeyPage": 18
+          },
+          "explanation": "Recent Documents فهرست اسناد اخیراً بازشده را نشان می‌دهد.",
+          "optionExplanations": [
+            "عنوان عمومی سند است.",
+            "به مکان‌های شبکه مربوط است.",
+            "فهرست اسناد اخیر است.",
+            "موارد دلخواه را نشان می‌دهد."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 14,
+          "publisherNumber": 14,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 3؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-33.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q030",
+          "number": 30,
+          "text": "در نرم‌افزار ورد کلید میانبر پنهان کردن Ribbon کدام است؟",
+          "options": [
+            "Alt+F4",
+            "Ctrl+F1",
+            "Alt+F",
+            "F3"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            2
+          ],
+          "status": "resolved",
+          "reviewRationale": "تغییر وضعیت Ribbon.",
+          "source": {
+            "typedQuestionNumber": 15,
+            "typedPage": 14,
+            "originalPage": 34,
+            "publisherKeyPage": 18
+          },
+          "explanation": "Ctrl+F1 نوار ابزار Ribbon را جمع یا باز می‌کند.",
+          "optionExplanations": [
+            "پنجره فعال را می‌بندد.",
+            "نمایش Ribbon را تغییر می‌دهد.",
+            "منوی File را فعال می‌کند.",
+            "کلید استاندارد جمع کردن Ribbon نیست."
+          ],
+          "correctOption": 2,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            2
+          ],
+          "page": 14,
+          "publisherNumber": 15,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 2؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-34.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q031",
+          "number": 31,
+          "text": "در نرم‌افزار ورد برای تغییر حروف نوشته شده لاتین به حروف بزرگ از کدام گزینه استفاده می‌شود؟",
+          "options": [
+            "Lowercase",
+            "Toggle case",
+            "Outline",
+            "Upper case"
+          ],
+          "publisherAnswer": 4,
+          "independentAnswers": [
+            4
+          ],
+          "status": "resolved",
+          "reviewRationale": "تبدیل به حروف بزرگ.",
+          "source": {
+            "typedQuestionNumber": 16,
+            "typedPage": 14,
+            "originalPage": 34,
+            "publisherKeyPage": 18
+          },
+          "explanation": "Uppercase همه حروف لاتین متن انتخاب‌شده را بزرگ می‌کند.",
+          "optionExplanations": [
+            "حروف را کوچک می‌کند.",
+            "حالت حروف بزرگ و کوچک را معکوس می‌کند.",
+            "به نمای ساختار یا قالب مربوط است.",
+            "حروف را بزرگ می‌کند."
+          ],
+          "correctOption": 4,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            4
+          ],
+          "page": 14,
+          "publisherNumber": 16,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 4؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 4,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-34.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q032",
+          "number": 32,
+          "text": "در نرم‌افزار ورد برای اضافه کردن خط‌کش به صفحه از چه گزینه‌ای استفاده می‌شود؟",
+          "options": [
+            "سربرگ Insert گزینه Ruler",
+            "سربرگ View گزینه Ruler",
+            "سربرگ Review گزینه Ruler",
+            "همه موارد"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            2
+          ],
+          "status": "resolved",
+          "reviewRationale": "View > Ruler.",
+          "source": {
+            "typedQuestionNumber": 17,
+            "typedPage": 15,
+            "originalPage": 34,
+            "publisherKeyPage": 18
+          },
+          "explanation": "در Word از سربرگ View و گزینه Ruler برای نمایش خط‌کش استفاده می‌شود.",
+          "optionExplanations": [
+            "Insert برای درج محتواست.",
+            "مسیر صحیح نمایش خط‌کش است.",
+            "Review برای بازبینی است.",
+            "فقط مسیر View درست است."
+          ],
+          "correctOption": 2,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            2
+          ],
+          "page": 15,
+          "publisherNumber": 17,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 2؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-34.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q033",
+          "number": 33,
+          "text": "ایجاد حاشیه جهت صحافی متن تایپ شده در ورد با استفاده از کدام گزینه حاصل می‌شود؟",
+          "options": [
+            "Gutter",
+            "Cutter",
+            "Left",
+            "Right"
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            1
+          ],
+          "status": "resolved",
+          "reviewRationale": "حاشیه صحافی.",
+          "source": {
+            "typedQuestionNumber": 18,
+            "typedPage": 15,
+            "originalPage": 34,
+            "publisherKeyPage": 18
+          },
+          "explanation": "Gutter فضای اضافه کنار صفحه برای صحافی در نظر می‌گیرد.",
+          "optionExplanations": [
+            "حاشیه صحافی است.",
+            "نام گزینه استاندارد نیست.",
+            "حاشیه چپ عادی است.",
+            "حاشیه راست عادی است."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 15,
+          "publisherNumber": 18,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 1؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-34.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q034",
+          "number": 34,
+          "text": "در نرم‌افزار ورد فرمان BookMark به چه منظور استفاده می‌شود؟",
+          "options": [
+            "برای تغییر علائم",
+            "برای بریدن محل مشخص",
+            "مراجعه ساده‌تر به محل‌های مشخص",
+            "برای کپی کردن قسمتی از متن انتخاب شده"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            3
+          ],
+          "status": "resolved",
+          "reviewRationale": "نشانک محل مشخص.",
+          "source": {
+            "typedQuestionNumber": 19,
+            "typedPage": 15,
+            "originalPage": 34,
+            "publisherKeyPage": 18
+          },
+          "explanation": "Bookmark یک محل یا محدوده سند را نام‌گذاری می‌کند تا مراجعه مجدد آسان باشد.",
+          "optionExplanations": [
+            "کارکرد تغییر علامت‌ها نیست.",
+            "محتوا را برش نمی‌دهد.",
+            "مراجعه به محل مشخص را آسان می‌کند.",
+            "محتوا را کپی نمی‌کند."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 15,
+          "publisherNumber": 19,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 3؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-34.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q035",
+          "number": 35,
+          "text": "فرمول =SUM(A1:A4)/COUNT(A1:A4) معادل کدام یک از دستورات زیر است؟",
+          "options": [
+            "Max(A1:A4)",
+            "Sum(Count((A1:A4))",
+            "Count(Sum((A1:A4))",
+            "Average(A1:A4)"
+          ],
+          "publisherAnswer": 4,
+          "independentAnswers": [
+            4
+          ],
+          "status": "resolved",
+          "reviewRationale": "جمع تقسیم بر تعداد اعداد؛ به شرط وجود داده عددی.",
+          "source": {
+            "typedQuestionNumber": 20,
+            "typedPage": 15,
+            "originalPage": 34,
+            "publisherKeyPage": 18
+          },
+          "explanation": "SUM مجموع اعداد و COUNT تعداد اعداد را می‌دهد؛ تقسیم اولی بر دومی برای بازه دارای عدد همان میانگین است.",
+          "optionExplanations": [
+            "بیشترین مقدار را می‌دهد.",
+            "جمعِ شمارش، میانگین نیست.",
+            "شمارشِ مجموع، میانگین نیست.",
+            "تابع میانگین است."
+          ],
+          "correctOption": 4,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            4
+          ],
+          "page": 15,
+          "publisherNumber": 20,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 4؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 4,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-34.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q036",
+          "number": 36,
+          "text": "برای تقسیم یک خانه به چند خانه، از کدام فرمان استفاده می‌کنیم؟",
+          "options": [
+            "Split Cell",
+            "Split Table",
+            "Convert",
+            "Hide Gridlines"
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            1
+          ],
+          "status": "resolved",
+          "reviewRationale": "تقسیم سلول جدول.",
+          "source": {
+            "typedQuestionNumber": 21,
+            "typedPage": 15,
+            "originalPage": 34,
+            "publisherKeyPage": 18
+          },
+          "explanation": "Split Cell سلول انتخاب‌شده جدول را به چند سلول تقسیم می‌کند.",
+          "optionExplanations": [
+            "تقسیم سلول است.",
+            "جدول را به دو جدول تقسیم می‌کند.",
+            "برای تبدیل ساختار یا متن است.",
+            "خطوط راهنما را مخفی می‌کند."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 15,
+          "publisherNumber": 21,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 1؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-34.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q037",
+          "number": 37,
+          "text": "اگر مقدار D1 تا D6 به ترتیب 8، 14، 16، 10، 17 و 5 باشد، تابع =MAX(D1:D5) چه عددی را برمی‌گرداند؟",
+          "options": [
+            "10",
+            "5",
+            "16",
+            "17"
+          ],
+          "publisherAnswer": 4,
+          "independentAnswers": [
+            4
+          ],
+          "status": "resolved",
+          "reviewRationale": "بزرگ‌ترین مقدار بازه ۱۷.",
+          "source": {
+            "typedQuestionNumber": 22,
+            "typedPage": 16,
+            "originalPage": 34,
+            "publisherKeyPage": 18
+          },
+          "explanation": "در D1 تا D5 اعداد ۸، ۱۴، ۱۶، ۱۰ و ۱۷ قرار دارند؛ MAX برابر ۱۷ است.",
+          "optionExplanations": [
+            "عدد ۱۰ موجود است اما بیشینه نیست.",
+            "۵ خارج از بازه مورد سؤال است.",
+            "۱۶ از ۱۷ کوچک‌تر است.",
+            "۱۷ بیشترین مقدار بازه است."
+          ],
+          "correctOption": 4,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            4
+          ],
+          "page": 16,
+          "publisherNumber": 22,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 4؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 4,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-34.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q038",
+          "number": 38,
+          "text": "در اکسل گزینه Filter در کدام سربرگ قرار دارد؟",
+          "options": [
+            "View",
+            "Data",
+            "Review",
+            "Formulas"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            2
+          ],
+          "status": "resolved",
+          "reviewRationale": "Data.",
+          "source": {
+            "typedQuestionNumber": 23,
+            "typedPage": 16,
+            "originalPage": 34,
+            "publisherKeyPage": 18
+          },
+          "explanation": "در Excel گزینه Filter در سربرگ Data قرار دارد؛ در نسخه‌های جدید از Home نیز مسیر Sort & Filter وجود دارد.",
+          "optionExplanations": [
+            "به نمایش مربوط است.",
+            "مسیر اصلی فیلتر است.",
+            "برای بازبینی است.",
+            "برای توابع و فرمول‌هاست."
+          ],
+          "correctOption": 2,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            2
+          ],
+          "page": 16,
+          "publisherNumber": 23,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 2؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-34.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q039",
+          "number": 39,
+          "text": "در نرم‌افزار Excel توسط کدام تابع، میانگین عددی را می‌توان محاسبه کرد؟",
+          "options": [
+            "Sum",
+            "Average",
+            "SumIf",
+            "Count"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            2
+          ],
+          "status": "resolved",
+          "reviewRationale": "Average.",
+          "source": {
+            "typedQuestionNumber": 24,
+            "typedPage": 16,
+            "originalPage": 35,
+            "publisherKeyPage": 18
+          },
+          "explanation": "AVERAGE جمع اعداد را بر تعداد آن‌ها تقسیم می‌کند.",
+          "optionExplanations": [
+            "اعداد را جمع می‌کند.",
+            "میانگین حسابی را می‌دهد.",
+            "جمع شرطی انجام می‌دهد.",
+            "تعداد داده‌های عددی را می‌شمارد."
+          ],
+          "correctOption": 2,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            2
+          ],
+          "page": 16,
+          "publisherNumber": 24,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 2؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-35.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q040",
+          "number": 40,
+          "text": "کدام یک از موارد زیر نمی‌تواند آدرس یک سلول در Excel باشد؟",
+          "options": [
+            "A5",
+            "AB2",
+            "A72",
+            "A2C"
+          ],
+          "publisherAnswer": 4,
+          "independentAnswers": [
+            4
+          ],
+          "status": "resolved",
+          "reviewRationale": "حروف ستون باید پیش از شماره ردیف باشند.",
+          "source": {
+            "typedQuestionNumber": 25,
+            "typedPage": 16,
+            "originalPage": 35,
+            "publisherKeyPage": 18
+          },
+          "explanation": "در سبک آدرس‌دهی A1 اکسل ابتدا حروف ستون و سپس شماره ردیف قرار می‌گیرند.",
+          "optionExplanations": [
+            "ستون A، ردیف ۵ معتبر است.",
+            "ستون AB، ردیف ۲ معتبر است.",
+            "ستون A، ردیف ۷۲ معتبر است.",
+            "حرف پس از شماره ردیف آمده و نامعتبر است."
+          ],
+          "correctOption": 4,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            4
+          ],
+          "page": 16,
+          "publisherNumber": 25,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 4؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 4,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-35.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q041",
+          "number": 41,
+          "text": "Microsoft PowerPoint یکی از نرم‌افزارهای ... می‌باشد.",
+          "options": [
+            "ایجاد فایل‌های گرافیکی",
+            "تولید بانک اطلاعاتی",
+            "ارائه مطالب",
+            "ایجاد و ویرایش اسناد متنی"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            3
+          ],
+          "status": "resolved",
+          "reviewRationale": "نرم‌افزار ارائه.",
+          "source": {
+            "typedQuestionNumber": 26,
+            "typedPage": 16,
+            "originalPage": 35,
+            "publisherKeyPage": 18
+          },
+          "explanation": "PowerPoint برای ساخت و نمایش اسلایدهای ارائه طراحی شده است.",
+          "optionExplanations": [
+            "امکانات گرافیکی دارد اما هدف اصلی این نیست.",
+            "Access برای بانک اطلاعاتی است.",
+            "ارائه مطالب کاربرد اصلی است.",
+            "Word برای ویرایش اسناد متنی است."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 16,
+          "publisherNumber": 26,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 3؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-35.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q042",
+          "number": 42,
+          "text": "کلید میانبر Ctrl+M در نرم‌افزار PowerPoint برای کدام فرمان است؟",
+          "options": [
+            "حذف اسلاید",
+            "درج اسلاید",
+            "تغییر نام اسلاید",
+            "کپی کردن اسلاید"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            2
+          ],
+          "status": "resolved",
+          "reviewRationale": "اسلاید جدید.",
+          "source": {
+            "typedQuestionNumber": 27,
+            "typedPage": 17,
+            "originalPage": 35,
+            "publisherKeyPage": 18
+          },
+          "explanation": "Ctrl+M در PowerPoint اسلاید جدید درج می‌کند.",
+          "optionExplanations": [
+            "برای حذف اسلاید معمولاً Delete استفاده می‌شود.",
+            "درج اسلاید جدید است.",
+            "فرمان تغییر نام نیست.",
+            "برای تکثیر اسلاید انتخاب‌شده Ctrl+D رایج است."
+          ],
+          "correctOption": 2,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            2
+          ],
+          "page": 17,
+          "publisherNumber": 27,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 2؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-35.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q043",
+          "number": 43,
+          "text": "در PowerPoint برای تغییر رنگ متن داخل Slide از کدام گزینه می‌توان استفاده نمود؟",
+          "options": [
+            "color and Lines",
+            "Font",
+            "Slide color Scheme",
+            "color"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            2
+          ],
+          "status": "resolved",
+          "reviewRationale": "Font Color در گروه Font؛ وابسته به نسخه و عبارت گزینه‌ها.",
+          "source": {
+            "typedQuestionNumber": 28,
+            "typedPage": 17,
+            "originalPage": 35,
+            "publisherKeyPage": 18
+          },
+          "explanation": "رنگ متن از Font Color در گروه Font تغییر می‌کند؛ نام و مسیر دقیق به نسخه وابسته است.",
+          "optionExplanations": [
+            "بیشتر به رنگ و خط شکل مربوط است.",
+            "گزینه متناسب با تنظیم رنگ قلم است.",
+            "طرح رنگ کلی اسلاید را تغییر می‌دهد.",
+            "عبارت کلی است و نام فرمان دقیق را مشخص نمی‌کند."
+          ],
+          "correctOption": 2,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            2
+          ],
+          "page": 17,
+          "publisherNumber": 28,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 2؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-35.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q044",
+          "number": 44,
+          "text": "کدام امکان در Slide Transition وجود ندارد؟",
+          "options": [
+            "Effect گذاری",
+            "تنظیم سرعت نمایش",
+            "تنظیم صدا برای اسلاید",
+            "مخفی کردن اسلاید"
+          ],
+          "publisherAnswer": 4,
+          "independentAnswers": [
+            4
+          ],
+          "status": "resolved",
+          "reviewRationale": "Hide Slide فرمان جداگانه است.",
+          "source": {
+            "typedQuestionNumber": 29,
+            "typedPage": 17,
+            "originalPage": 35,
+            "publisherKeyPage": 18
+          },
+          "explanation": "Transition جلوه عبور بین اسلایدها را تنظیم می‌کند؛ Hide Slide فرمان جداگانه است.",
+          "optionExplanations": [
+            "انتخاب جلوه انتقال ممکن است.",
+            "مدت انتقال تنظیم می‌شود.",
+            "صدای انتقال می‌تواند تنظیم شود.",
+            "مخفی کردن اسلاید فرمان مستقل است."
+          ],
+          "correctOption": 4,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            4
+          ],
+          "page": 17,
+          "publisherNumber": 29,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 4؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 4,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-35.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q045",
+          "number": 45,
+          "text": "هنگام استفاده از PowerPoint برای ایجاد جلوه‌های حرکتی داخل اسلاید از کدام گزینه استفاده می‌شود؟",
+          "options": [
+            "Animation",
+            "Review",
+            "Layout",
+            "هیچ کدام"
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            1
+          ],
+          "status": "resolved",
+          "reviewRationale": "انیمیشن اشیای داخل اسلاید.",
+          "source": {
+            "typedQuestionNumber": 30,
+            "typedPage": 17,
+            "originalPage": 35,
+            "publisherKeyPage": 18
+          },
+          "explanation": "Animation جلوه حرکتی برای متن و اشیای داخل اسلاید ایجاد می‌کند.",
+          "optionExplanations": [
+            "جلوه حرکت اشیای داخل اسلاید است.",
+            "برای بازبینی است.",
+            "چیدمان اسلاید را تعیین می‌کند.",
+            "گزینه ۱ درست است."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 17,
+          "publisherNumber": 30,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 18): گزینه 1؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 18
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-35.jpg"
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "title": "زبان انگلیسی عمومی",
+      "direction": "ltr",
+      "questions": [
+        {
+          "id": "mehr-iran-1401-q046",
+          "number": 46,
+          "text": "The woman … in the kitchen is my mother.",
+          "options": [
+            "cooking",
+            "to cook",
+            "cooks",
+            "cooked"
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            1
+          ],
+          "status": "resolved",
+          "reviewRationale": "عبارت وصفی فعال کوتاه‌شده؛ ترتیب گزینه‌ها مطابق تصویر اصلی.",
+          "source": {
+            "typedQuestionNumber": 1,
+            "typedPage": 20,
+            "originalPage": 36,
+            "publisherKeyPage": 24
+          },
+          "explanation": "عبارت cooking in the kitchen زن را توصیف می‌کند و شکل کوتاه‌شده بند موصولی معلوم است.",
+          "optionExplanations": [
+            "در حال آشپزی؛ عبارت وصفی درست.",
+            "برای آشپزی کردن؛ مصدر در اینجا مناسب نیست.",
+            "آشپزی می‌کند؛ دو فعل اصلی بدون رابط ایجاد می‌کند.",
+            "پخته‌شده؛ معنای مجهول نامناسب است."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 20,
+          "publisherNumber": 1,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 24): گزینه 1؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 24
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-36.jpg",
+          "answerGuide": {
+            "translation": "زنی که در آشپزخانه در حال آشپزی است، مادر من است.",
+            "sentenceGrammar": "فاعل The woman و فعل اصلی is است؛ cooking عبارت وصفی معلوم است.",
+            "focusTitle": "عبارت وصفی کوتاه‌شده",
+            "testStrategy": "فعل اصلی را پیدا کنید؛ برای توصیف فاعل انجام‌دهنده، شکل ing را انتخاب کنید."
+          }
+        },
+        {
+          "id": "mehr-iran-1401-q047",
+          "number": 47,
+          "text": "I don't know how far … from here to your home.",
+          "options": [
+            "there is",
+            "is there",
+            "is it",
+            "it is"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            4
+          ],
+          "status": "publisher_disagreement",
+          "reviewRationale": "سؤال غیرمستقیم ترتیب خبری دارد.",
+          "source": {
+            "typedQuestionNumber": 2,
+            "typedPage": 20,
+            "originalPage": 36,
+            "publisherKeyPage": 24
+          },
+          "explanation": "در پرسش غیرمستقیم پس از how far ترتیب فاعل و فعل خبری است: it is.",
+          "optionExplanations": [
+            "وجود داشتن؛ ساخت مناسب بیان فاصله نیست.",
+            "ترتیب پرسشی و ساخت نامناسب فاصله است.",
+            "ترتیب سؤال مستقیم است.",
+            "ترتیب خبری درست است."
+          ],
+          "correctOption": 4,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            4
+          ],
+          "page": 20,
+          "publisherNumber": 2,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 24): گزینه 3؛ رسمی بودن احراز نشده است.",
+            "اختلاف با کلید ناشر؛ سؤال غیرمستقیم ترتیب خبری دارد."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 24
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-36.jpg",
+          "answerGuide": {
+            "translation": "نمی‌دانم از اینجا تا خانه‌ات چقدر راه است.",
+            "sentenceGrammar": "I فاعل و know فعل اصلی است؛ how far it is بند پرسشی غیرمستقیم است.",
+            "focusTitle": "سؤال غیرمستقیم",
+            "testStrategy": "پس از واژه پرسشی فاعل و سپس فعل را قرار دهید."
+          }
+        },
+        {
+          "id": "mehr-iran-1401-q048",
+          "number": 48,
+          "text": "… it is late, why don't we get a take-away meal instead of cooking for ourselves.",
+          "options": [
+            "As",
+            "So",
+            "When",
+            "Where as"
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            1
+          ],
+          "status": "resolved",
+          "reviewRationale": "As علت را می‌رساند.",
+          "source": {
+            "typedQuestionNumber": 3,
+            "typedPage": 20,
+            "originalPage": 36,
+            "publisherKeyPage": 24
+          },
+          "explanation": "As در آغاز جمله دلیل پیشنهاد گرفتن غذای بیرون‌بر را نشان می‌دهد.",
+          "optionExplanations": [
+            "چون؛ بیان علت.",
+            "پس؛ نتیجه است، نه رابط علت در این ساخت.",
+            "وقتی؛ زمان را بیان می‌کند نه علت مورد انتظار.",
+            "در حالی که؛ تقابل است و صورت استاندارد آن یک کلمه است."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 20,
+          "publisherNumber": 3,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 24): گزینه 1؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 24
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-36.jpg",
+          "answerGuide": {
+            "translation": "چون دیر شده، چرا به‌جای آشپزی برای خودمان غذای بیرون‌بر نگیریم؟",
+            "sentenceGrammar": "As بند علت را آغاز می‌کند؛ why do not we پیشنهاد است و instead of با شکل ing می‌آید.",
+            "focusTitle": "حرف ربط علت",
+            "testStrategy": "رابطی را انتخاب کنید که علت پیشنهاد را برساند."
+          }
+        },
+        {
+          "id": "mehr-iran-1401-q049",
+          "number": 49,
+          "text": "Did you remember how … this problem?",
+          "options": [
+            "he explain",
+            "he explained",
+            "did he explain",
+            "can he explain"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            2
+          ],
+          "status": "resolved",
+          "reviewRationale": "بند مفعولی ترتیب خبری دارد.",
+          "source": {
+            "typedQuestionNumber": 4,
+            "typedPage": 20,
+            "originalPage": 36,
+            "publisherKeyPage": 24
+          },
+          "explanation": "پس از how در بند پرسشی غیرمستقیم ترتیب خبری لازم است؛ he explained از نظر زمان و ساخت درست است.",
+          "optionExplanations": [
+            "فعل explain با فاعل مفرد و گذشته سازگار نیست.",
+            "فاعل قبل از فعل گذشته آمده است.",
+            "ترتیب سؤال مستقیم دارد.",
+            "ترتیب سؤال مستقیم دارد و زمان نیز تغییر می‌کند."
+          ],
+          "correctOption": 2,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            2
+          ],
+          "page": 20,
+          "publisherNumber": 4,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 24): گزینه 2؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 24
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-36.jpg",
+          "answerGuide": {
+            "translation": "یادت بود او این مسئله را چگونه توضیح داد؟",
+            "sentenceGrammar": "Did جمله اصلی را پرسشی می‌کند؛ he explained ترتیب خبری بند وابسته است.",
+            "focusTitle": "سؤال غیرمستقیم در گذشته",
+            "testStrategy": "فقط جمله اصلی وارونگی دارد؛ بند وابسته فاعل سپس فعل."
+          }
+        },
+        {
+          "id": "mehr-iran-1401-q050",
+          "number": 50,
+          "text": "My name is Alan, but you can … me Al.",
+          "options": [
+            "call",
+            "ask",
+            "say",
+            "pay"
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            1
+          ],
+          "status": "resolved",
+          "reviewRationale": "call someone a name.",
+          "source": {
+            "typedQuestionNumber": 5,
+            "typedPage": 20,
+            "originalPage": 36,
+            "publisherKeyPage": 24
+          },
+          "explanation": "در ساخت call someone a name نامی را به کسی نسبت می‌دهیم.",
+          "optionExplanations": [
+            "صدا کردن؛ ساخت درست.",
+            "پرسیدن؛ با نام دوم در این ساخت سازگار نیست.",
+            "گفتن؛ معمولاً به متمم دیگری نیاز دارد.",
+            "پرداخت کردن؛ نام شخص مفعول دوم مناسب آن نیست."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 20,
+          "publisherNumber": 5,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 24): گزینه 1؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 24
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-36.jpg",
+          "answerGuide": {
+            "translation": "اسم من آلن است، اما می‌توانی مرا اَل صدا کنی.",
+            "sentenceGrammar": "My name فاعل است؛ can با فعل ساده call می‌آید و me مفعول است.",
+            "focusTitle": "ساخت نامیدن شخص",
+            "testStrategy": "به ترکیب فعل، شخص و نام توجه کنید."
+          }
+        },
+        {
+          "id": "mehr-iran-1401-q051",
+          "number": 51,
+          "text": "The building was … for hours before the firemen arrived at the scene.",
+          "options": [
+            "breaking",
+            "burning",
+            "picking",
+            "climbing"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            2
+          ],
+          "status": "resolved",
+          "reviewRationale": "ساختمان در حال سوختن بود.",
+          "source": {
+            "typedQuestionNumber": 6,
+            "typedPage": 21,
+            "originalPage": 36,
+            "publisherKeyPage": 24
+          },
+          "explanation": "ساختمان پیش از رسیدن آتش‌نشانان ساعت‌ها در حال سوختن بود؛ گذشته استمراری مناسب است.",
+          "optionExplanations": [
+            "شکستن؛ با قرینه آتش‌نشانان سازگار نیست.",
+            "سوختن؛ با قرینه آتش‌نشانی سازگار است.",
+            "چیدن یا برداشتن؛ مناسب نیست.",
+            "بالا رفتن؛ ساختمان فاعل طبیعی آن نیست."
+          ],
+          "correctOption": 2,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            2
+          ],
+          "page": 21,
+          "publisherNumber": 6,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 24): گزینه 2؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 24
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-36.jpg",
+          "answerGuide": {
+            "translation": "ساختمان ساعت‌ها در حال سوختن بود، پیش از آنکه آتش‌نشانان به محل برسند.",
+            "sentenceGrammar": "was burning گذشته استمراری و before بند زمانی با فعل arrived است.",
+            "focusTitle": "گذشته استمراری و واژگان",
+            "testStrategy": "قرینه firemen و ساخت was + ing را بررسی کنید."
+          }
+        },
+        {
+          "id": "mehr-iran-1401-q052",
+          "number": 52,
+          "text": "Last week, the … of our composition was “The Role of TV”.",
+          "options": [
+            "area",
+            "basis",
+            "branch",
+            "topic"
+          ],
+          "publisherAnswer": 4,
+          "independentAnswers": [
+            4
+          ],
+          "status": "resolved",
+          "reviewRationale": "موضوع انشا.",
+          "source": {
+            "typedQuestionNumber": 7,
+            "typedPage": 21,
+            "originalPage": 36,
+            "publisherKeyPage": 24
+          },
+          "explanation": "عنوان «نقش تلویزیون» موضوع انشا است.",
+          "optionExplanations": [
+            "ناحیه؛ معنی دقیق موضوع انشا نیست.",
+            "پایه؛ به اساس اشاره می‌کند.",
+            "شاخه؛ به زیرمجموعه اشاره می‌کند.",
+            "موضوع؛ ترکیب طبیعی با انشا است."
+          ],
+          "correctOption": 4,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            4
+          ],
+          "page": 21,
+          "publisherNumber": 7,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 24): گزینه 4؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 4,
+              "page": 24
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-36.jpg",
+          "answerGuide": {
+            "translation": "هفته گذشته، موضوع انشای ما «نقش تلویزیون» بود.",
+            "sentenceGrammar": "Last week قید زمان؛ the topic of our composition فاعل و was فعل ربطی است.",
+            "focusTitle": "واژگان بافتی",
+            "testStrategy": "عنوان انشا نشان می‌دهد جای خالی به معنای موضوع است."
+          }
+        },
+        {
+          "id": "mehr-iran-1401-q053",
+          "number": 53,
+          "text": "Controlling your fear and practicing some skills in public speaking can bring you …",
+          "options": [
+            "rank",
+            "contact",
+            "focus",
+            "success"
+          ],
+          "publisherAnswer": 4,
+          "independentAnswers": [
+            4
+          ],
+          "status": "resolved",
+          "reviewRationale": "موفقیت نتیجه تمرین است.",
+          "source": {
+            "typedQuestionNumber": 8,
+            "typedPage": 21,
+            "originalPage": 36,
+            "publisherKeyPage": 24
+          },
+          "explanation": "کنترل ترس و تمرین سخنرانی عمومی باعث موفقیت می‌شود.",
+          "optionExplanations": [
+            "رتبه؛ نتیجه مشخصی در جمله بیان نشده است.",
+            "تماس؛ نتیجه طبیعی این ترکیب نیست.",
+            "تمرکز؛ نتیجه احتمالی است اما ترکیب مورد انتظار موفقیت است.",
+            "موفقیت؛ نتیجه طبیعی تمرین مهارت است."
+          ],
+          "correctOption": 4,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            4
+          ],
+          "page": 21,
+          "publisherNumber": 8,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 24): گزینه 4؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 4,
+              "page": 24
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-36.jpg",
+          "answerGuide": {
+            "translation": "کنترل ترس و تمرین برخی مهارت‌ها در سخنرانی عمومی می‌تواند برایت موفقیت به همراه بیاورد.",
+            "sentenceGrammar": "Controlling و practicing دو مصدر اسمی هماهنگ هستند؛ can bring فعل وجهی و فعل ساده است.",
+            "focusTitle": "مصدر اسمی و هم‌آیی واژگان",
+            "testStrategy": "نتیجه طبیعی تمرین سخنرانی را انتخاب کنید."
+          }
+        },
+        {
+          "id": "mehr-iran-1401-q054",
+          "number": 54,
+          "text": "He is completely … He won't tell you lies.",
+          "options": [
+            "strong",
+            "attractive",
+            "trustworthy",
+            "relaxed"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            3
+          ],
+          "status": "resolved",
+          "reviewRationale": "قابل اعتماد.",
+          "source": {
+            "typedQuestionNumber": 9,
+            "typedPage": 21,
+            "originalPage": 36,
+            "publisherKeyPage": 24
+          },
+          "explanation": "کسی که دروغ نمی‌گوید قابل اعتماد است.",
+          "optionExplanations": [
+            "قوی؛ به توانایی اشاره دارد.",
+            "جذاب؛ به ظاهر یا جذابیت مربوط است.",
+            "قابل اعتماد؛ با جمله دوم سازگار است.",
+            "آرام؛ صداقت را بیان نمی‌کند."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 21,
+          "publisherNumber": 9,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 24): گزینه 3؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 24
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-36.jpg",
+          "answerGuide": {
+            "translation": "او کاملاً قابل اعتماد است. به تو دروغ نخواهد گفت.",
+            "sentenceGrammar": "is فعل ربطی و completely قید شدت است؛ will not فعل کمکی آینده منفی است.",
+            "focusTitle": "صفت و قرینه معنایی",
+            "testStrategy": "جمله دوم معنای صفت جمله اول را تعیین می‌کند."
+          }
+        },
+        {
+          "id": "mehr-iran-1401-q055",
+          "number": 55,
+          "text": "Mary is in a good shape physically … she doesn't get much exercise.",
+          "options": [
+            "but",
+            "however",
+            "since",
+            "although"
+          ],
+          "publisherAnswer": 4,
+          "independentAnswers": [
+            1,
+            4
+          ],
+          "status": "needs_review",
+          "reviewRationale": "although بهترین پاسخ؛ but نیز از نظر معنا و ساخت با نشانه‌گذاری مناسب ممکن است.",
+          "source": {
+            "typedQuestionNumber": 10,
+            "typedPage": 21,
+            "originalPage": 36,
+            "publisherKeyPage": 24
+          },
+          "explanation": "Although تضاد میان آمادگی جسمانی و کم‌ورزشی را نشان می‌دهد؛ but نیز با نشانه‌گذاری مناسب جمله مرکب می‌سازد.",
+          "optionExplanations": [
+            "اما؛ از نظر معنا و ساخت جمله مرکب ممکن است.",
+            "با این حال؛ برای اتصال دو جمله به نشانه‌گذاری مناسب نیاز دارد.",
+            "از آنجا که؛ علت می‌رساند و با تضاد نمی‌خواند.",
+            "اگرچه؛ پاسخ مورد انتظار و پیوند وابسته تقابلی است."
+          ],
+          "correctOption": 4,
+          "answerStatus": "needs-review",
+          "acceptedOptions": [
+            1,
+            4
+          ],
+          "page": 21,
+          "publisherNumber": 10,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 24): گزینه 4؛ رسمی بودن احراز نشده است.",
+            "although بهترین پاسخ؛ but نیز از نظر معنا و ساخت با نشانه‌گذاری مناسب ممکن است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 4,
+              "page": 24
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-36.jpg",
+          "answerGuide": {
+            "translation": "مری از نظر جسمانی وضعیت خوبی دارد، اگرچه زیاد ورزش نمی‌کند.",
+            "sentenceGrammar": "although بند وابسته تقابلی را آغاز می‌کند؛ but رابط هم‌پایه است؛ however قید پیوندی است.",
+            "focusTitle": "حروف ربط تقابلی",
+            "testStrategy": "تضاد دو بند را تشخیص دهید و نوع پیوند و نشانه‌گذاری را بسنجید."
+          }
+        },
+        {
+          "id": "mehr-iran-1401-q056",
+          "number": 56,
+          "text": "I remember my first day at school very well. I knew the school quite well because my older sister Sandy, went there and every day, dad and I met her at the school gate after school. Every day, she ran out of the school with her friends. She often carried a painting. I felt jealous. I wanted to paint too!\nI was five years old when I started school. Most children in my class started school in September, but I started school in January, when I was five years old, because my birthday is in December. Three other kids started school on the same day as me. I was excited about my first day. I had my new uniform: a black skirt, a white t-shirt and green jumper, and a new red bag. When we arrived that day, a teacher met the new children at the school gate. Dad hugged me and said goodbye. I stood with the other children. I didn't talk to them because I was too nervous.\nThen, Mrs Wilson took us to our classroom. All the other children were already there. They looked at us when we entered the room. When thirty children looked at me, I started to cry! But I wasn't upset for long. I sat with the other children on the carpet and the class teacher, Miss Holland, read us a story. Later, we drew pictures with colored pencils, and at break time, I made friends with a girl called Megan. At the end of the day, I ran to the school gate with Megan and my picture, just like Sandy always did.\n\nThe writer was jealous of Sandy because she … at school.",
+          "options": [
+            "learned to write",
+            "painted pictures",
+            "had many friends",
+            "said goodbye"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            2
+          ],
+          "status": "resolved",
+          "reviewRationale": "راوی می‌خواست نقاشی کند.",
+          "source": {
+            "typedQuestionNumber": 11,
+            "typedPage": 22,
+            "originalPage": 37,
+            "publisherKeyPage": 24
+          },
+          "explanation": "راوی از نقاشی‌های سندی حسادت می‌کرد و خودش نیز می‌خواست نقاشی کند.",
+          "optionExplanations": [
+            "یادگیری نوشتن علت ذکرشده نیست.",
+            "نقاشی کشیدن همان علت بیان‌شده است.",
+            "داشتن دوستان علت تصریح‌شده نیست.",
+            "خداحافظی علت نیست."
+          ],
+          "correctOption": 2,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            2
+          ],
+          "page": 22,
+          "publisherNumber": 11,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 24): گزینه 2؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 24
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-37.jpg",
+          "answerGuide": {
+            "translation": "روز اول مدرسه‌ام را خیلی خوب به یاد دارم. مدرسه را نسبتاً خوب می‌شناختم، چون خواهر بزرگ‌ترم سندی به آنجا می‌رفت و هر روز من و پدرم بعد از مدرسه او را کنار در مدرسه ملاقات می‌کردیم. هر روز او با دوستانش از مدرسه بیرون می‌دوید. اغلب نقاشی‌ای همراهش داشت. حسادت می‌کردم. من هم می‌خواستم نقاشی کنم!\nوقتی مدرسه را شروع کردم پنج ساله بودم. بیشتر کودکان کلاسم در سپتامبر مدرسه را شروع کردند، اما من در ژانویه، وقتی پنج ساله بودم، شروع کردم چون تولدم در دسامبر است. سه کودک دیگر همان روز من مدرسه را شروع کردند. برای روز اول هیجان‌زده بودم. لباس فرم نو داشتم: دامن سیاه، تی‌شرت سفید، پلیور سبز و کیف قرمز نو. وقتی آن روز رسیدیم، معلمی کودکان تازه‌وارد را کنار در مدرسه ملاقات کرد. پدرم مرا در آغوش گرفت و خداحافظی کرد. با کودکان دیگر ایستادم. چون خیلی مضطرب بودم با آن‌ها حرف نزدم.\nسپس خانم ویلسون ما را به کلاس برد. همه کودکان دیگر از قبل آنجا بودند. وقتی وارد اتاق شدیم به ما نگاه کردند. وقتی سی کودک به من نگاه کردند شروع به گریه کردم! اما مدت زیادی ناراحت نبودم. با کودکان دیگر روی فرش نشستم و معلم کلاس، دوشیزه هالند، برایمان داستانی خواند. بعد با مدادهای رنگی نقاشی کشیدیم و در زنگ تفریح با دختری به نام مگان دوست شدم. در پایان روز با مگان و نقاشی‌ام به سوی در مدرسه دویدم، درست همان‌طور که سندی همیشه انجام می‌داد.\n\nنویسنده به سندی حسادت می‌کرد، چون او در مدرسه نقاشی می‌کشید.",
+            "sentenceGrammar": "was jealous of ساخت صفت با حرف اضافه است؛ because دلیل را معرفی می‌کند.",
+            "focusTitle": "درک مطلب — علت",
+            "testStrategy": "جمله مربوط به نقاشی و حسادت در بند اول را پیدا کنید."
+          }
+        },
+        {
+          "id": "mehr-iran-1401-q057",
+          "number": 57,
+          "text": "I remember my first day at school very well. I knew the school quite well because my older sister Sandy, went there and every day, dad and I met her at the school gate after school. Every day, she ran out of the school with her friends. She often carried a painting. I felt jealous. I wanted to paint too!\nI was five years old when I started school. Most children in my class started school in September, but I started school in January, when I was five years old, because my birthday is in December. Three other kids started school on the same day as me. I was excited about my first day. I had my new uniform: a black skirt, a white t-shirt and green jumper, and a new red bag. When we arrived that day, a teacher met the new children at the school gate. Dad hugged me and said goodbye. I stood with the other children. I didn't talk to them because I was too nervous.\nThen, Mrs Wilson took us to our classroom. All the other children were already there. They looked at us when we entered the room. When thirty children looked at me, I started to cry! But I wasn't upset for long. I sat with the other children on the carpet and the class teacher, Miss Holland, read us a story. Later, we drew pictures with colored pencils, and at break time, I made friends with a girl called Megan. At the end of the day, I ran to the school gate with Megan and my picture, just like Sandy always did.\n\nThe writer started school in …",
+          "options": [
+            "September",
+            "December",
+            "January",
+            "June"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            3
+          ],
+          "status": "resolved",
+          "reviewRationale": "ماه ژانویه.",
+          "source": {
+            "typedQuestionNumber": 12,
+            "typedPage": 22,
+            "originalPage": 37,
+            "publisherKeyPage": 24
+          },
+          "explanation": "راوی صریحاً می‌گوید در ژانویه مدرسه را شروع کرد.",
+          "optionExplanations": [
+            "سپتامبر زمان شروع بیشتر کودکان بود.",
+            "دسامبر ماه تولد راوی بود.",
+            "ژانویه زمان شروع راوی است.",
+            "ژوئن ذکر نشده است."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 22,
+          "publisherNumber": 12,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 24): گزینه 3؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 24
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-37.jpg",
+          "answerGuide": {
+            "translation": "روز اول مدرسه‌ام را خیلی خوب به یاد دارم. مدرسه را نسبتاً خوب می‌شناختم، چون خواهر بزرگ‌ترم سندی به آنجا می‌رفت و هر روز من و پدرم بعد از مدرسه او را کنار در مدرسه ملاقات می‌کردیم. هر روز او با دوستانش از مدرسه بیرون می‌دوید. اغلب نقاشی‌ای همراهش داشت. حسادت می‌کردم. من هم می‌خواستم نقاشی کنم!\nوقتی مدرسه را شروع کردم پنج ساله بودم. بیشتر کودکان کلاسم در سپتامبر مدرسه را شروع کردند، اما من در ژانویه، وقتی پنج ساله بودم، شروع کردم چون تولدم در دسامبر است. سه کودک دیگر همان روز من مدرسه را شروع کردند. برای روز اول هیجان‌زده بودم. لباس فرم نو داشتم: دامن سیاه، تی‌شرت سفید، پلیور سبز و کیف قرمز نو. وقتی آن روز رسیدیم، معلمی کودکان تازه‌وارد را کنار در مدرسه ملاقات کرد. پدرم مرا در آغوش گرفت و خداحافظی کرد. با کودکان دیگر ایستادم. چون خیلی مضطرب بودم با آن‌ها حرف نزدم.\nسپس خانم ویلسون ما را به کلاس برد. همه کودکان دیگر از قبل آنجا بودند. وقتی وارد اتاق شدیم به ما نگاه کردند. وقتی سی کودک به من نگاه کردند شروع به گریه کردم! اما مدت زیادی ناراحت نبودم. با کودکان دیگر روی فرش نشستم و معلم کلاس، دوشیزه هالند، برایمان داستانی خواند. بعد با مدادهای رنگی نقاشی کشیدیم و در زنگ تفریح با دختری به نام مگان دوست شدم. در پایان روز با مگان و نقاشی‌ام به سوی در مدرسه دویدم، درست همان‌طور که سندی همیشه انجام می‌داد.\n\nنویسنده در ژانویه مدرسه را شروع کرد.",
+            "sentenceGrammar": "started گذشته ساده و in حرف اضافه ماه است.",
+            "focusTitle": "درک مطلب — زمان",
+            "testStrategy": "زمان شروع را از ماه تولد و زمان شروع سایر کودکان جدا کنید."
+          }
+        },
+        {
+          "id": "mehr-iran-1401-q058",
+          "number": 58,
+          "text": "I remember my first day at school very well. I knew the school quite well because my older sister Sandy, went there and every day, dad and I met her at the school gate after school. Every day, she ran out of the school with her friends. She often carried a painting. I felt jealous. I wanted to paint too!\nI was five years old when I started school. Most children in my class started school in September, but I started school in January, when I was five years old, because my birthday is in December. Three other kids started school on the same day as me. I was excited about my first day. I had my new uniform: a black skirt, a white t-shirt and green jumper, and a new red bag. When we arrived that day, a teacher met the new children at the school gate. Dad hugged me and said goodbye. I stood with the other children. I didn't talk to them because I was too nervous.\nThen, Mrs Wilson took us to our classroom. All the other children were already there. They looked at us when we entered the room. When thirty children looked at me, I started to cry! But I wasn't upset for long. I sat with the other children on the carpet and the class teacher, Miss Holland, read us a story. Later, we drew pictures with colored pencils, and at break time, I made friends with a girl called Megan. At the end of the day, I ran to the school gate with Megan and my picture, just like Sandy always did.\n\nThe writer and … other children started school that day.",
+          "options": [
+            "three",
+            "five",
+            "thirty",
+            "four"
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            1
+          ],
+          "status": "resolved",
+          "reviewRationale": "سه کودک دیگر.",
+          "source": {
+            "typedQuestionNumber": 13,
+            "typedPage": 23,
+            "originalPage": 37,
+            "publisherKeyPage": 24
+          },
+          "explanation": "متن می‌گوید سه کودک دیگر همان روز شروع کردند؛ راوی جدا از آن سه نفر است.",
+          "optionExplanations": [
+            "سه کودک دیگر؛ مطابق متن.",
+            "پنج نفر سن راوی است نه تعداد کودکان دیگر.",
+            "سی نفر به کودکان کلاس اشاره دارد.",
+            "چهار نفر شامل خود راوی است، نه چهار کودک دیگر."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 23,
+          "publisherNumber": 13,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 24): گزینه 1؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 24
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-37.jpg",
+          "answerGuide": {
+            "translation": "روز اول مدرسه‌ام را خیلی خوب به یاد دارم. مدرسه را نسبتاً خوب می‌شناختم، چون خواهر بزرگ‌ترم سندی به آنجا می‌رفت و هر روز من و پدرم بعد از مدرسه او را کنار در مدرسه ملاقات می‌کردیم. هر روز او با دوستانش از مدرسه بیرون می‌دوید. اغلب نقاشی‌ای همراهش داشت. حسادت می‌کردم. من هم می‌خواستم نقاشی کنم!\nوقتی مدرسه را شروع کردم پنج ساله بودم. بیشتر کودکان کلاسم در سپتامبر مدرسه را شروع کردند، اما من در ژانویه، وقتی پنج ساله بودم، شروع کردم چون تولدم در دسامبر است. سه کودک دیگر همان روز من مدرسه را شروع کردند. برای روز اول هیجان‌زده بودم. لباس فرم نو داشتم: دامن سیاه، تی‌شرت سفید، پلیور سبز و کیف قرمز نو. وقتی آن روز رسیدیم، معلمی کودکان تازه‌وارد را کنار در مدرسه ملاقات کرد. پدرم مرا در آغوش گرفت و خداحافظی کرد. با کودکان دیگر ایستادم. چون خیلی مضطرب بودم با آن‌ها حرف نزدم.\nسپس خانم ویلسون ما را به کلاس برد. همه کودکان دیگر از قبل آنجا بودند. وقتی وارد اتاق شدیم به ما نگاه کردند. وقتی سی کودک به من نگاه کردند شروع به گریه کردم! اما مدت زیادی ناراحت نبودم. با کودکان دیگر روی فرش نشستم و معلم کلاس، دوشیزه هالند، برایمان داستانی خواند. بعد با مدادهای رنگی نقاشی کشیدیم و در زنگ تفریح با دختری به نام مگان دوست شدم. در پایان روز با مگان و نقاشی‌ام به سوی در مدرسه دویدم، درست همان‌طور که سندی همیشه انجام می‌داد.\n\nنویسنده و سه کودک دیگر در آن روز مدرسه را شروع کردند.",
+            "sentenceGrammar": "The writer and three other children فاعل مرکب و started فعل گذشته است.",
+            "focusTitle": "درک مطلب — شمارش",
+            "testStrategy": "به کلمه other توجه کنید؛ خود راوی در تعداد دیگران نیست."
+          }
+        },
+        {
+          "id": "mehr-iran-1401-q059",
+          "number": 59,
+          "text": "I remember my first day at school very well. I knew the school quite well because my older sister Sandy, went there and every day, dad and I met her at the school gate after school. Every day, she ran out of the school with her friends. She often carried a painting. I felt jealous. I wanted to paint too!\nI was five years old when I started school. Most children in my class started school in September, but I started school in January, when I was five years old, because my birthday is in December. Three other kids started school on the same day as me. I was excited about my first day. I had my new uniform: a black skirt, a white t-shirt and green jumper, and a new red bag. When we arrived that day, a teacher met the new children at the school gate. Dad hugged me and said goodbye. I stood with the other children. I didn't talk to them because I was too nervous.\nThen, Mrs Wilson took us to our classroom. All the other children were already there. They looked at us when we entered the room. When thirty children looked at me, I started to cry! But I wasn't upset for long. I sat with the other children on the carpet and the class teacher, Miss Holland, read us a story. Later, we drew pictures with colored pencils, and at break time, I made friends with a girl called Megan. At the end of the day, I ran to the school gate with Megan and my picture, just like Sandy always did.\n\nBefore the writer started school, she felt …",
+          "options": [
+            "excited",
+            "nervous",
+            "upset",
+            "happy"
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            1
+          ],
+          "status": "resolved",
+          "reviewRationale": "پیش از شروع هیجان‌زده بود؛ در دروازه مدرسه مضطرب شد. ترتیب گزینه‌ها از تصویر اصلی.",
+          "source": {
+            "typedQuestionNumber": 14,
+            "typedPage": 23,
+            "originalPage": 37,
+            "publisherKeyPage": 24
+          },
+          "explanation": "پیش از شروع مدرسه راوی هیجان‌زده بود؛ اضطراب بعداً در کنار کودکان تازه‌وارد رخ داد.",
+          "optionExplanations": [
+            "هیجان‌زده؛ متن صریحاً می‌گوید.",
+            "مضطرب؛ در دروازه مدرسه و پس از رسیدن بود.",
+            "ناراحت؛ پس از ورود به کلاس گریه کرد.",
+            "خوشحال معنای عام است؛ متن واژه هیجان‌زده را به کار برده است."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 23,
+          "publisherNumber": 14,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 24): گزینه 1؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 24
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-37.jpg",
+          "answerGuide": {
+            "translation": "روز اول مدرسه‌ام را خیلی خوب به یاد دارم. مدرسه را نسبتاً خوب می‌شناختم، چون خواهر بزرگ‌ترم سندی به آنجا می‌رفت و هر روز من و پدرم بعد از مدرسه او را کنار در مدرسه ملاقات می‌کردیم. هر روز او با دوستانش از مدرسه بیرون می‌دوید. اغلب نقاشی‌ای همراهش داشت. حسادت می‌کردم. من هم می‌خواستم نقاشی کنم!\nوقتی مدرسه را شروع کردم پنج ساله بودم. بیشتر کودکان کلاسم در سپتامبر مدرسه را شروع کردند، اما من در ژانویه، وقتی پنج ساله بودم، شروع کردم چون تولدم در دسامبر است. سه کودک دیگر همان روز من مدرسه را شروع کردند. برای روز اول هیجان‌زده بودم. لباس فرم نو داشتم: دامن سیاه، تی‌شرت سفید، پلیور سبز و کیف قرمز نو. وقتی آن روز رسیدیم، معلمی کودکان تازه‌وارد را کنار در مدرسه ملاقات کرد. پدرم مرا در آغوش گرفت و خداحافظی کرد. با کودکان دیگر ایستادم. چون خیلی مضطرب بودم با آن‌ها حرف نزدم.\nسپس خانم ویلسون ما را به کلاس برد. همه کودکان دیگر از قبل آنجا بودند. وقتی وارد اتاق شدیم به ما نگاه کردند. وقتی سی کودک به من نگاه کردند شروع به گریه کردم! اما مدت زیادی ناراحت نبودم. با کودکان دیگر روی فرش نشستم و معلم کلاس، دوشیزه هالند، برایمان داستانی خواند. بعد با مدادهای رنگی نقاشی کشیدیم و در زنگ تفریح با دختری به نام مگان دوست شدم. در پایان روز با مگان و نقاشی‌ام به سوی در مدرسه دویدم، درست همان‌طور که سندی همیشه انجام می‌داد.\n\nپیش از شروع مدرسه، نویسنده هیجان‌زده بود.",
+            "sentenceGrammar": "Before بند زمانی و felt فعل ربطی گذشته با صفت excited است.",
+            "focusTitle": "درک مطلب — احساس و ترتیب زمانی",
+            "testStrategy": "زمان احساس را با عبارت before تطبیق دهید."
+          }
+        },
+        {
+          "id": "mehr-iran-1401-q060",
+          "number": 60,
+          "text": "I remember my first day at school very well. I knew the school quite well because my older sister Sandy, went there and every day, dad and I met her at the school gate after school. Every day, she ran out of the school with her friends. She often carried a painting. I felt jealous. I wanted to paint too!\nI was five years old when I started school. Most children in my class started school in September, but I started school in January, when I was five years old, because my birthday is in December. Three other kids started school on the same day as me. I was excited about my first day. I had my new uniform: a black skirt, a white t-shirt and green jumper, and a new red bag. When we arrived that day, a teacher met the new children at the school gate. Dad hugged me and said goodbye. I stood with the other children. I didn't talk to them because I was too nervous.\nThen, Mrs Wilson took us to our classroom. All the other children were already there. They looked at us when we entered the room. When thirty children looked at me, I started to cry! But I wasn't upset for long. I sat with the other children on the carpet and the class teacher, Miss Holland, read us a story. Later, we drew pictures with colored pencils, and at break time, I made friends with a girl called Megan. At the end of the day, I ran to the school gate with Megan and my picture, just like Sandy always did.\n\nThe writer started to cry when …",
+          "options": [
+            "her father left",
+            "she entered the school",
+            "other children looked at her",
+            "she talked to her teacher"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            3
+          ],
+          "status": "resolved",
+          "reviewRationale": "زمان نگاه کردن کودکان دیگر.",
+          "source": {
+            "typedQuestionNumber": 15,
+            "typedPage": 23,
+            "originalPage": 37,
+            "publisherKeyPage": 24
+          },
+          "explanation": "راوی می‌گوید وقتی سی کودک به او نگاه کردند شروع به گریه کرد.",
+          "optionExplanations": [
+            "رفتن پدر پیش‌تر رخ داده بود.",
+            "ورود به مدرسه به تنهایی علت بیان‌شده نیست.",
+            "نگاه کودکان دیگر علت و زمان ذکرشده است.",
+            "صحبت با معلم علت ذکرشده نیست."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 23,
+          "publisherNumber": 15,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 24): گزینه 3؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 24
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-37.jpg",
+          "answerGuide": {
+            "translation": "روز اول مدرسه‌ام را خیلی خوب به یاد دارم. مدرسه را نسبتاً خوب می‌شناختم، چون خواهر بزرگ‌ترم سندی به آنجا می‌رفت و هر روز من و پدرم بعد از مدرسه او را کنار در مدرسه ملاقات می‌کردیم. هر روز او با دوستانش از مدرسه بیرون می‌دوید. اغلب نقاشی‌ای همراهش داشت. حسادت می‌کردم. من هم می‌خواستم نقاشی کنم!\nوقتی مدرسه را شروع کردم پنج ساله بودم. بیشتر کودکان کلاسم در سپتامبر مدرسه را شروع کردند، اما من در ژانویه، وقتی پنج ساله بودم، شروع کردم چون تولدم در دسامبر است. سه کودک دیگر همان روز من مدرسه را شروع کردند. برای روز اول هیجان‌زده بودم. لباس فرم نو داشتم: دامن سیاه، تی‌شرت سفید، پلیور سبز و کیف قرمز نو. وقتی آن روز رسیدیم، معلمی کودکان تازه‌وارد را کنار در مدرسه ملاقات کرد. پدرم مرا در آغوش گرفت و خداحافظی کرد. با کودکان دیگر ایستادم. چون خیلی مضطرب بودم با آن‌ها حرف نزدم.\nسپس خانم ویلسون ما را به کلاس برد. همه کودکان دیگر از قبل آنجا بودند. وقتی وارد اتاق شدیم به ما نگاه کردند. وقتی سی کودک به من نگاه کردند شروع به گریه کردم! اما مدت زیادی ناراحت نبودم. با کودکان دیگر روی فرش نشستم و معلم کلاس، دوشیزه هالند، برایمان داستانی خواند. بعد با مدادهای رنگی نقاشی کشیدیم و در زنگ تفریح با دختری به نام مگان دوست شدم. در پایان روز با مگان و نقاشی‌ام به سوی در مدرسه دویدم، درست همان‌طور که سندی همیشه انجام می‌داد.\n\nنویسنده وقتی کودکان دیگر به او نگاه کردند، شروع به گریه کرد.",
+            "sentenceGrammar": "started to cry ساخت فعل با مصدر است؛ when بند زمانی را می‌سازد.",
+            "focusTitle": "درک مطلب — رویداد",
+            "testStrategy": "عبارت زمانی کنار شروع گریه را عیناً در متن بیابید."
+          }
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "ریاضی و آمار",
+      "direction": "rtl",
+      "questions": [
+        {
+          "id": "mehr-iran-1401-q061",
+          "number": 61,
+          "text": "میانه داده‌های آماری 3، 10، 7، 1، 5، 12، 2، 8، 2، 16 کدام است؟",
+          "options": [
+            "6",
+            "5/6",
+            "5/7",
+            "5/8"
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            1
+          ],
+          "status": "resolved",
+          "reviewRationale": "میانگین داده‌های پنجم و ششم مرتب‌شده: ۵ و ۷.",
+          "source": {
+            "typedQuestionNumber": 1,
+            "typedPage": 26,
+            "originalPage": 38,
+            "publisherKeyPage": 28
+          },
+          "explanation": "داده‌ها را مرتب می‌کنیم: ۱،۲،۲،۳،۵،۷،۸،۱۰،۱۲،۱۶. میانه میانگین دو داده وسط است: ۶.",
+          "optionExplanations": [
+            "(۵+۷)÷۲=۶.",
+            "۵٫۶ حاصل دو مقدار وسط نیست.",
+            "۵٫۷ حاصل دو مقدار وسط نیست.",
+            "۵٫۸ حاصل دو مقدار وسط نیست."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 26,
+          "publisherNumber": 1,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 28): گزینه 1؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 28
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-38.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q062",
+          "number": 62,
+          "text": "در یک دنباله حسابی جمله اول و قدر نسبت با هم برابرند. اگر جمله ششم 20 باشد مجموع بیست جمله اول این دنباله کدام است؟",
+          "options": [
+            "1150",
+            "700",
+            "1000",
+            "1050"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            2
+          ],
+          "status": "resolved",
+          "reviewRationale": "a=d=۲۰/۶؛ مجموع ۲۱۰d=۷۰۰.",
+          "source": {
+            "typedQuestionNumber": 2,
+            "typedPage": 26,
+            "originalPage": 38,
+            "publisherKeyPage": 28
+          },
+          "explanation": "اگر جمله اول و تفاضل مشترک d باشد، جمله ششم ۶d=۲۰؛ مجموع ۲۰ جمله برابر d×۲۰×۲۱÷۲=۷۰۰ است.",
+          "optionExplanations": [
+            "با فرمول مجموع سازگار نیست.",
+            "۲۱۰×۲۰÷۶=۷۰۰.",
+            "حاصل فرمول نیست.",
+            "حاصل فرمول نیست."
+          ],
+          "correctOption": 2,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            2
+          ],
+          "page": 26,
+          "publisherNumber": 2,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 28): گزینه 2؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 28
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-38.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q063",
+          "number": 63,
+          "text": "کارگاه نجاری به ارزش 20/000 ریال به مبلغ 15000 ریال بیمه کرده است. نرخ بیمه را معادل 2 در هزار تعیین کرده‌اند. حق بیمه برابر چند ریال است؟",
+          "options": [
+            "7/5",
+            "10",
+            "30",
+            "40"
+          ],
+          "publisherAnswer": 4,
+          "independentAnswers": [
+            3
+          ],
+          "status": "publisher_disagreement",
+          "reviewRationale": "مبلغ بیمه‌شده ۱۵۰۰۰ ضرب در ۲/۱۰۰۰ برابر ۳۰؛ کلید بر ارزش کل تکیه کرده است.",
+          "source": {
+            "typedQuestionNumber": 3,
+            "typedPage": 26,
+            "originalPage": 38,
+            "publisherKeyPage": 28
+          },
+          "explanation": "حق بیمه بر مبلغ بیمه‌شده محاسبه می‌شود: ۱۵۰۰۰×۲÷۱۰۰۰=۳۰ ریال؛ ۴۰ بر ارزش کل مبتنی است.",
+          "optionExplanations": [
+            "۷٫۵ حاصل ضرب نرخ اعلامی نیست.",
+            "۱۰ حاصل نرخ و سرمایه بیمه‌شده نیست.",
+            "۳۰ حق بیمه سرمایه بیمه‌شده است.",
+            "۴۰ بر ارزش کل ۲۰۰۰۰ ریال مبتنی است، نه مبلغ بیمه‌شده."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 26,
+          "publisherNumber": 3,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 28): گزینه 4؛ رسمی بودن احراز نشده است.",
+            "اختلاف با کلید ناشر؛ مبلغ بیمه‌شده ۱۵۰۰۰ ضرب در ۲/۱۰۰۰ برابر ۳۰؛ کلید بر ارزش کل تکیه کرده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 4,
+              "page": 28
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-38.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q064",
+          "number": 64,
+          "text": "استفاده از روش نمونه‌گیری با طبقه‌بندی در کدام یک از موارد زیر توصیه می‌شود؟",
+          "options": [
+            "جامعه مورد بررسی خیلی بزرگ باشد.",
+            "هزینه نمونه‌گیری خیلی زیاد باشد.",
+            "تغییرات متغیر مورد بررسی در داخل و بین طبقات تقریباً هم‌اندازه باشد.",
+            "تغییرات متغیر مورد بررسی در داخل طبقات کمتر از تغییرات آن بین طبقات باشد."
+          ],
+          "publisherAnswer": 4,
+          "independentAnswers": [
+            4
+          ],
+          "status": "resolved",
+          "reviewRationale": "همگنی درون طبقات و ناهمگنی بین طبقات.",
+          "source": {
+            "typedQuestionNumber": 4,
+            "typedPage": 26,
+            "originalPage": 38,
+            "publisherKeyPage": 28
+          },
+          "explanation": "نمونه‌گیری طبقه‌بندی‌شده وقتی مناسب است که اعضای هر طبقه مشابه و طبقات با هم متفاوت باشند.",
+          "optionExplanations": [
+            "بزرگی جامعه به تنهایی معیار کافی نیست.",
+            "هزینه به تنهایی معیار انتخاب این روش نیست.",
+            "هم‌اندازه بودن تغییرات مزیت طبقه‌بندی را نشان نمی‌دهد.",
+            "همگنی درون و ناهمگنی بین طبقات شرط مناسب است."
+          ],
+          "correctOption": 4,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            4
+          ],
+          "page": 26,
+          "publisherNumber": 4,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 28): گزینه 4؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 4,
+              "page": 28
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-38.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q065",
+          "number": 65,
+          "text": "از میان 5 مرد و 5 زن متقاضی کار برای استخدام در یک بانک، به چند طریق می‌توان گروهی شامل 3 مرد و 2 زن را انتخاب کرد؟",
+          "options": [
+            "20",
+            "60",
+            "100",
+            "252"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            3
+          ],
+          "status": "resolved",
+          "reviewRationale": "C(5,3)×C(5,2)=۱۰۰.",
+          "source": {
+            "typedQuestionNumber": 5,
+            "typedPage": 26,
+            "originalPage": 38,
+            "publisherKeyPage": 28
+          },
+          "explanation": "ترتیب افراد مهم نیست؛ انتخاب ۳ مرد از ۵ و ۲ زن از ۵، هر کدام ۱۰ حالت دارد؛ حاصل ۱۰۰ است.",
+          "optionExplanations": [
+            "فقط جمع دو تعداد انتخاب است.",
+            "حاصل ضرب ترکیب‌ها نیست.",
+            "۱۰×۱۰=۱۰۰.",
+            "ترکیب ۵ از ۱۰ بدون شرط جنسیت است."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 26,
+          "publisherNumber": 5,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 28): گزینه 3؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 28
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-38.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q066",
+          "number": 66,
+          "text": "برای یک جلد کتاب با 30% تخفیف مبلغ 1400 ریال و یک کیف با 20% تخفیف مبلغ 8000 ریال پرداخت کرده‌ایم، روی هم چند ریال تخفیف گرفته‌ایم؟",
+          "options": [
+            "2600",
+            "2020",
+            "2000",
+            "940"
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            1
+          ],
+          "status": "resolved",
+          "reviewRationale": "۶۰۰+۲۰۰۰=۲۶۰۰.",
+          "source": {
+            "typedQuestionNumber": 6,
+            "typedPage": 27,
+            "originalPage": 38,
+            "publisherKeyPage": 28
+          },
+          "explanation": "قیمت کتاب ۱۴۰۰÷۰٫۷=۲۰۰۰ و کیف ۸۰۰۰÷۰٫۸=۱۰۰۰۰ است؛ تخفیف‌ها ۶۰۰ و ۲۰۰۰ و مجموع ۲۶۰۰ است.",
+          "optionExplanations": [
+            "۶۰۰+۲۰۰۰=۲۶۰۰.",
+            "مجموع صحیح نیست.",
+            "فقط تخفیف کیف است.",
+            "حاصل محاسبه قیمت اولیه نیست."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 27,
+          "publisherNumber": 6,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 28): گزینه 1؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 28
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-38.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q067",
+          "number": 67,
+          "text": "میانه داده‌های آماری 9، 10، 14، 17، 17، 15، 12، 11، 7، 3، 4، 7، 19، 14، 5 کدام است؟",
+          "options": [
+            "10",
+            "10/5",
+            "11",
+            "11/5"
+          ],
+          "publisherAnswer": 3,
+          "independentAnswers": [
+            3
+          ],
+          "status": "resolved",
+          "reviewRationale": "داده هشتم مرتب‌شده ۱۱.",
+          "source": {
+            "typedQuestionNumber": 7,
+            "typedPage": 27,
+            "originalPage": 38,
+            "publisherKeyPage": 28
+          },
+          "explanation": "۱۵ داده داریم؛ پس از مرتب‌سازی، مقدار هشتم ۱۱ است.",
+          "optionExplanations": [
+            "۱۰ مقدار هفتم است.",
+            "برای تعداد فرد میانگین دو مقدار لازم نیست.",
+            "۱۱ مقدار هشتم است.",
+            "میانگین دو مقدار میانی برای تعداد فرد لازم نیست."
+          ],
+          "correctOption": 3,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            3
+          ],
+          "page": 27,
+          "publisherNumber": 7,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 28): گزینه 3؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 3,
+              "page": 28
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-38.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q068",
+          "number": 68,
+          "text": "در یک بانک، میانگین حقوق ماهیانه کارکنان مرد 120 هزار تومان، کارکنان زن 70 هزار تومان و کلیه کارکنان 100 هزار تومان می‌باشد. چند درصد کارکنان زن هستند؟",
+          "options": [
+            "40",
+            "78",
+            "30",
+            "25"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            1
+          ],
+          "status": "publisher_disagreement",
+          "reviewRationale": "۱۲۰(۱−p)+۷۰p=۱۰۰؛ p=۰٫۴.",
+          "source": {
+            "typedQuestionNumber": 8,
+            "typedPage": 27,
+            "originalPage": 39,
+            "publisherKeyPage": 28
+          },
+          "explanation": "اگر سهم زنان p باشد، ۱۲۰(۱−p)+۷۰p=۱۰۰؛ بنابراین ۵۰p=۲۰ و p=۰٫۴.",
+          "optionExplanations": [
+            "۴۰ درصد میانگین ۱۰۰ می‌دهد.",
+            "۷۸ درصد میانگین ۸۱ می‌دهد.",
+            "۳۰ درصد میانگین ۱۰۵ می‌دهد.",
+            "۲۵ درصد میانگین ۱۰۷٫۵ می‌دهد."
+          ],
+          "correctOption": 1,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            1
+          ],
+          "page": 27,
+          "publisherNumber": 8,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 28): گزینه 2؛ رسمی بودن احراز نشده است.",
+            "اختلاف با کلید ناشر؛ ۱۲۰(۱−p)+۷۰p=۱۰۰؛ p=۰٫۴."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 28
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-39.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q069",
+          "number": 69,
+          "text": "کدام شاخص مرکزی زیر است که اگر به جای کلیه داده‌ها قرار گیرد، مجموع آن‌ها تغییر نخواهد کرد؟",
+          "options": [
+            "میانه",
+            "میانگین",
+            "مد",
+            "چارک سوم"
+          ],
+          "publisherAnswer": 2,
+          "independentAnswers": [
+            2
+          ],
+          "status": "resolved",
+          "reviewRationale": "تعداد ضرب در میانگین برابر مجموع است.",
+          "source": {
+            "typedQuestionNumber": 9,
+            "typedPage": 27,
+            "originalPage": 39,
+            "publisherKeyPage": 28
+          },
+          "explanation": "میانگین حسابی برابر مجموع تقسیم بر تعداد است؛ جایگزینی همه داده‌ها با میانگین مجموع را ثابت نگه می‌دارد.",
+          "optionExplanations": [
+            "میانه فقط موقعیت مرکزی را نشان می‌دهد.",
+            "تعداد ضرب در میانگین همان مجموع است.",
+            "مد پرتکرارترین مقدار است.",
+            "چارک سوم مرز ۷۵ درصد داده‌هاست."
+          ],
+          "correctOption": 2,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            2
+          ],
+          "page": 27,
+          "publisherNumber": 9,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 28): گزینه 2؛ رسمی بودن احراز نشده است."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 2,
+              "page": 28
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-39.jpg"
+        },
+        {
+          "id": "mehr-iran-1401-q070",
+          "number": 70,
+          "text": "اگر میانگین 20 عدد 15 و انحراف معیار آنها 3 باشد و به هر عدد 4 واحد اضافه کنیم و حاصل را در 3 ضرب کنیم، واریانس برابر چند خواهد بود؟",
+          "options": [
+            "9",
+            "60",
+            "27",
+            "81"
+          ],
+          "publisherAnswer": 1,
+          "independentAnswers": [
+            4
+          ],
+          "status": "publisher_disagreement",
+          "reviewRationale": "واریانس اولیه ۹؛ انتقال ثابت بی‌اثر و ضرب در ۳ موجب ضرب واریانس در ۹ می‌شود.",
+          "source": {
+            "typedQuestionNumber": 10,
+            "typedPage": 27,
+            "originalPage": 39,
+            "publisherKeyPage": 28
+          },
+          "explanation": "واریانس اولیه ۳²=۹ است. جمع ثابت واریانس را تغییر نمی‌دهد؛ ضرب در ۳ واریانس را ۹ برابر می‌کند: ۸۱.",
+          "optionExplanations": [
+            "واریانس پیش از ضرب است.",
+            "از قانون تبدیل واریانس به دست نمی‌آید.",
+            "واریانس را به اشتباه سه برابر کرده است.",
+            "۳²×۹=۸۱."
+          ],
+          "correctOption": 4,
+          "answerStatus": "confirmed",
+          "acceptedOptions": [
+            4
+          ],
+          "page": 27,
+          "publisherNumber": 10,
+          "notes": [
+            "کلید ناشر (ایران استخدام، صفحه 28): گزینه 1؛ رسمی بودن احراز نشده است.",
+            "اختلاف با کلید ناشر؛ واریانس اولیه ۹؛ انتقال ثابت بی‌اثر و ضرب در ۳ موجب ضرب واریانس در ۹ می‌شود."
+          ],
+          "answerSources": [
+            {
+              "type": "publisher",
+              "title": "کلید تستی ایران استخدام؛ رسمی بودن احراز نشده است",
+              "option": 1,
+              "page": 28
+            }
+          ],
+          "sourceImage": "assets/images/mehr-iran-1401/source-39.jpg"
+        }
+      ]
+    }
+  ]
+}

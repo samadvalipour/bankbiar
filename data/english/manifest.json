@@ -117,6 +117,15 @@
       "file": "data/english/mehr-iran-1398-general.json",
       "questions": 20,
       "words": 1371
+    },
+    {
+      "examId": "mehr-iran-1401-general",
+      "bank": "بانک قرض‌الحسنه مهر ایران",
+      "title": "آزمون استخدامی بانک مهر ایران",
+      "year": 1401,
+      "file": "data/english/mehr-iran-1401-general.json",
+      "questions": 15,
+      "words": 1684
     }
   ]
 }

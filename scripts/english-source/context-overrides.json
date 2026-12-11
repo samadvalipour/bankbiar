@@ -1983,5 +1983,915 @@
         "translation": "آن‌ها برای کمک آمدند."
       }
     ]
+  },
+  "mehr-iran-1402-general": {
+    "entries": {
+      "acquire": {
+        "meaning": "به دست آوردن",
+        "example": "She can afford to acquire a small car.",
+        "translation": "او توان مالی خریدن یک خودروی کوچک را دارد.",
+        "topic": "banking"
+      },
+      "afford": {
+        "meaning": "توان مالی داشتن",
+        "example": "She can afford to acquire a small car.",
+        "translation": "او توان مالی خریدن یک خودروی کوچک را دارد.",
+        "topic": "banking"
+      },
+      "appear": {
+        "meaning": "ظاهر شدن؛ به نظر رسیدن",
+        "example": "Clouds appear in the sky.",
+        "translation": "ابرها در آسمان ظاهر می‌شوند.",
+        "topic": "daily"
+      },
+      "act": {
+        "meaning": "عمل کردن؛ عمل",
+        "example": "We must act now.",
+        "translation": "باید اکنون اقدام کنیم.",
+        "topic": "daily"
+      },
+      "antihero": {
+        "meaning": "ضدقهرمان",
+        "example": "The story has a hero and an antihero.",
+        "translation": "داستان یک قهرمان و یک ضدقهرمان دارد.",
+        "topic": "education"
+      },
+      "hero": {
+        "meaning": "قهرمان",
+        "example": "The story has a hero and an antihero.",
+        "translation": "داستان یک قهرمان و یک ضدقهرمان دارد.",
+        "topic": "education"
+      },
+      "aren't": {
+        "meaning": "نیستند؛ صورت کوتاه are not",
+        "example": "Noisy rooms aren't conducive to reading.",
+        "translation": "اتاق‌های پرسروصدا برای مطالعه مساعد نیستند.",
+        "topic": "daily"
+      },
+      "noisy": {
+        "meaning": "پرسروصدا",
+        "example": "Noisy rooms aren't conducive to reading.",
+        "translation": "اتاق‌های پرسروصدا برای مطالعه مساعد نیستند.",
+        "topic": "daily"
+      },
+      "conducive": {
+        "meaning": "مساعد؛ کمک‌کننده",
+        "example": "Noisy rooms aren't conducive to reading.",
+        "translation": "اتاق‌های پرسروصدا برای مطالعه مساعد نیستند.",
+        "topic": "daily"
+      },
+      "articles": {
+        "meaning": "مقاله‌ها",
+        "example": "These journals publish useful articles.",
+        "translation": "این نشریه‌ها مقاله‌های مفیدی منتشر می‌کنند.",
+        "topic": "education"
+      },
+      "journals": {
+        "meaning": "نشریه‌ها؛ مجله‌های علمی",
+        "example": "These journals publish useful articles.",
+        "translation": "این نشریه‌ها مقاله‌های مفیدی منتشر می‌کنند.",
+        "topic": "education"
+      },
+      "assist": {
+        "meaning": "کمک کردن",
+        "example": "Please assist the new student.",
+        "translation": "لطفاً به دانش‌آموز جدید کمک کنید.",
+        "topic": "education"
+      },
+      "assistant": {
+        "meaning": "دستیار",
+        "example": "The assistant offered assistance and assisted us.",
+        "translation": "دستیار پیشنهاد کمک داد و به ما کمک کرد.",
+        "topic": "work"
+      },
+      "assistance": {
+        "meaning": "کمک؛ یاری",
+        "example": "The assistant offered assistance and assisted us.",
+        "translation": "دستیار پیشنهاد کمک داد و به ما کمک کرد.",
+        "topic": "work"
+      },
+      "assisted": {
+        "meaning": "کمک‌شده؛ صورت گذشته و سوم assist",
+        "example": "The assistant offered assistance and assisted us.",
+        "translation": "دستیار پیشنهاد کمک داد و به ما کمک کرد.",
+        "topic": "work"
+      },
+      "boldface": {
+        "meaning": "حروف پررنگ",
+        "example": "The entries are printed in boldface with thick lines.",
+        "translation": "مدخل‌ها با حروف پررنگ و خطوط ضخیم چاپ می‌شوند.",
+        "topic": "education"
+      },
+      "entries": {
+        "meaning": "مدخل‌های فرهنگ لغت",
+        "example": "The entries are printed in boldface with thick lines.",
+        "translation": "مدخل‌ها با حروف پررنگ و خطوط ضخیم چاپ می‌شوند.",
+        "topic": "education"
+      },
+      "thick": {
+        "meaning": "ضخیم",
+        "example": "The entries are printed in boldface with thick lines.",
+        "translation": "مدخل‌ها با حروف پررنگ و خطوط ضخیم چاپ می‌شوند.",
+        "topic": "education"
+      },
+      "lines": {
+        "meaning": "خطوط",
+        "example": "The entries are printed in boldface with thick lines.",
+        "translation": "مدخل‌ها با حروف پررنگ و خطوط ضخیم چاپ می‌شوند.",
+        "topic": "education"
+      },
+      "printed": {
+        "meaning": "چاپ می‌شوند؛ شکل سوم print",
+        "example": "The entries are printed in boldface with thick lines.",
+        "translation": "مدخل‌ها با حروف پررنگ و خطوط ضخیم چاپ می‌شوند.",
+        "topic": "education"
+      },
+      "break": {
+        "meaning": "تجزیه کردن؛ در break down",
+        "example": "Breaking down a text helps us find its main points.",
+        "translation": "بخش‌بندی یک متن کمک می‌کند نکته‌های اصلی‌اش را پیدا کنیم.",
+        "topic": "education"
+      },
+      "breaking": {
+        "meaning": "تجزیه کردن؛ در breaking down",
+        "example": "Breaking down a text helps us find its main points.",
+        "translation": "بخش‌بندی یک متن کمک می‌کند نکته‌های اصلی‌اش را پیدا کنیم.",
+        "topic": "education"
+      },
+      "points": {
+        "meaning": "نکته‌ها",
+        "example": "Breaking down a text helps us find its main points.",
+        "translation": "بخش‌بندی یک متن کمک می‌کند نکته‌های اصلی‌اش را پیدا کنیم.",
+        "topic": "education"
+      },
+      "capital": {
+        "meaning": "پایتخت",
+        "example": "The capital is near the center of the country.",
+        "translation": "پایتخت نزدیک مرکز کشور است.",
+        "topic": "society"
+      },
+      "center": {
+        "meaning": "مرکز",
+        "example": "The capital is near the center of the country.",
+        "translation": "پایتخت نزدیک مرکز کشور است.",
+        "topic": "society"
+      },
+      "category": {
+        "meaning": "دسته؛ گروه",
+        "example": "Each category has a clear definition.",
+        "translation": "هر دسته تعریف روشنی دارد.",
+        "topic": "education"
+      },
+      "definition": {
+        "meaning": "تعریف؛ معنی",
+        "example": "Each category has a clear definition.",
+        "translation": "هر دسته تعریف روشنی دارد.",
+        "topic": "education"
+      },
+      "caution": {
+        "meaning": "احتیاط",
+        "example": "Use caution when driving.",
+        "translation": "هنگام رانندگی احتیاط کنید.",
+        "topic": "daily"
+      },
+      "changing": {
+        "meaning": "در حال تغییر",
+        "example": "The meanings of words are changing.",
+        "translation": "معنی واژه‌ها در حال تغییر است.",
+        "topic": "education"
+      },
+      "child's": {
+        "meaning": "متعلق به کودک؛ شکل ملکی child",
+        "example": "Considering the child's remarks, we changed the plan.",
+        "translation": "با توجه به گفته‌های کودک، برنامه را تغییر دادیم.",
+        "topic": "society"
+      },
+      "remarks": {
+        "meaning": "گفته‌ها؛ اظهارات",
+        "example": "Considering the child's remarks, we changed the plan.",
+        "translation": "با توجه به گفته‌های کودک، برنامه را تغییر دادیم.",
+        "topic": "society"
+      },
+      "considering": {
+        "meaning": "با توجه به",
+        "example": "Considering the child's remarks, we changed the plan.",
+        "translation": "با توجه به گفته‌های کودک، برنامه را تغییر دادیم.",
+        "topic": "society"
+      },
+      "competition": {
+        "meaning": "رقابت",
+        "example": "The competition requires concentration and offers an incentive.",
+        "translation": "این رقابت به تمرکز نیاز دارد و مشوقی فراهم می‌کند.",
+        "topic": "daily"
+      },
+      "concentration": {
+        "meaning": "تمرکز",
+        "example": "The competition requires concentration and offers an incentive.",
+        "translation": "این رقابت به تمرکز نیاز دارد و مشوقی فراهم می‌کند.",
+        "topic": "daily"
+      },
+      "incentive": {
+        "meaning": "انگیزه؛ مشوق",
+        "example": "The competition requires concentration and offers an incentive.",
+        "translation": "این رقابت به تمرکز نیاز دارد و مشوقی فراهم می‌کند.",
+        "topic": "daily"
+      },
+      "desert": {
+        "meaning": "بیابان",
+        "example": "The desert is inhospitable, but the local people are hospitable.",
+        "translation": "بیابان نامساعد برای زندگی است، اما مردم محلی مهمان‌نوازند.",
+        "topic": "nature"
+      },
+      "hospitable": {
+        "meaning": "مهمان‌نواز؛ برای محیط، مناسب زندگی",
+        "example": "The desert is inhospitable, but the local people are hospitable.",
+        "translation": "بیابان نامساعد برای زندگی است، اما مردم محلی مهمان‌نوازند.",
+        "topic": "nature"
+      },
+      "inhospitable": {
+        "meaning": "نامساعد برای زندگی؛ نامهمان‌نواز",
+        "example": "The desert is inhospitable, but the local people are hospitable.",
+        "translation": "بیابان نامساعد برای زندگی است، اما مردم محلی مهمان‌نوازند.",
+        "topic": "nature"
+      },
+      "discussed": {
+        "meaning": "بحث کرد",
+        "example": "The lecturer discussed an important issue.",
+        "translation": "سخنران دربارهٔ موضوع مهمی بحث کرد.",
+        "topic": "education"
+      },
+      "issue": {
+        "meaning": "موضوع؛ مسئله",
+        "example": "The lecturer discussed an important issue.",
+        "translation": "سخنران دربارهٔ موضوع مهمی بحث کرد.",
+        "topic": "education"
+      },
+      "lecturer": {
+        "meaning": "سخنران؛ مدرس",
+        "example": "The lecturer discussed an important issue.",
+        "translation": "سخنران دربارهٔ موضوع مهمی بحث کرد.",
+        "topic": "education"
+      },
+      "matter": {
+        "meaning": "موضوع؛ مسئله",
+        "example": "We discussed an important matter.",
+        "translation": "دربارهٔ موضوع مهمی بحث کردیم.",
+        "topic": "education"
+      },
+      "e": {
+        "meaning": "پیشوند به معنی بیرون؛ در تجزیهٔ eject",
+        "example": "The root ject appears in eject and reject.",
+        "translation": "ریشهٔ ject در واژه‌های eject و reject دیده می‌شود.",
+        "topic": "education"
+      },
+      "re": {
+        "meaning": "پیشوند بازگشت؛ در تجزیهٔ reject",
+        "example": "The root ject appears in eject and reject.",
+        "translation": "ریشهٔ ject در واژه‌های eject و reject دیده می‌شود.",
+        "topic": "education"
+      },
+      "ject": {
+        "meaning": "ریشهٔ به معنی انداختن در تجزیهٔ این واژه‌ها",
+        "example": "The root ject appears in eject and reject.",
+        "translation": "ریشهٔ ject در واژه‌های eject و reject دیده می‌شود.",
+        "topic": "education"
+      },
+      "root": {
+        "meaning": "ریشهٔ واژه",
+        "example": "The root ject appears in eject and reject.",
+        "translation": "ریشهٔ ject در واژه‌های eject و reject دیده می‌شود.",
+        "topic": "education"
+      },
+      "economics": {
+        "meaning": "علم اقتصاد",
+        "example": "She studies economics.",
+        "translation": "او اقتصاد می‌خواند.",
+        "topic": "education"
+      },
+      "geography": {
+        "meaning": "جغرافیا",
+        "example": "We study geography at school.",
+        "translation": "در مدرسه جغرافیا می‌خوانیم.",
+        "topic": "education"
+      },
+      "etymology": {
+        "meaning": "ریشه‌شناسی واژه‌ها",
+        "example": "Etymology studies the origin of words.",
+        "translation": "ریشه‌شناسی، خاستگاه واژه‌ها را مطالعه می‌کند.",
+        "topic": "education"
+      },
+      "origin": {
+        "meaning": "خاستگاه؛ منشأ",
+        "example": "Etymology studies the origin of words.",
+        "translation": "ریشه‌شناسی، خاستگاه واژه‌ها را مطالعه می‌کند.",
+        "topic": "education"
+      },
+      "term": {
+        "meaning": "اصطلاح",
+        "example": "Etymology studies the origin of words.",
+        "translation": "ریشه‌شناسی، خاستگاه واژه‌ها را مطالعه می‌کند.",
+        "topic": "education"
+      },
+      "eject": {
+        "meaning": "بیرون انداختن",
+        "example": "Press this button to eject the disc.",
+        "translation": "برای بیرون آوردن دیسک این دکمه را فشار دهید.",
+        "topic": "daily"
+      },
+      "reject": {
+        "meaning": "رد کردن",
+        "example": "They reject the offer.",
+        "translation": "آن‌ها پیشنهاد را رد می‌کنند.",
+        "topic": "daily"
+      },
+      "else": {
+        "meaning": "دیگر؛ در somebody else",
+        "example": "Somebody else can help, especially with this task.",
+        "translation": "فرد دیگری می‌تواند کمک کند، به‌ویژه در این کار.",
+        "topic": "grammar"
+      },
+      "somebody": {
+        "meaning": "کسی",
+        "example": "Somebody else can help, especially with this task.",
+        "translation": "فرد دیگری می‌تواند کمک کند، به‌ویژه در این کار.",
+        "topic": "grammar"
+      },
+      "especially": {
+        "meaning": "به‌ویژه",
+        "example": "Somebody else can help, especially with this task.",
+        "translation": "فرد دیگری می‌تواند کمک کند، به‌ویژه در این کار.",
+        "topic": "grammar"
+      },
+      "entertain": {
+        "meaning": "سرگرم کردن",
+        "example": "They entertain the children.",
+        "translation": "آن‌ها بچه‌ها را سرگرم می‌کنند.",
+        "topic": "education"
+      },
+      "entertains": {
+        "meaning": "سرگرم می‌کند",
+        "example": "The teacher entertains students while teaching.",
+        "translation": "معلم هنگام آموزش دادن دانش‌آموزان را سرگرم می‌کند.",
+        "topic": "education"
+      },
+      "entertained": {
+        "meaning": "سرگرم کرد؛ سرگرم‌شده",
+        "example": "The story entertained the class.",
+        "translation": "داستان کلاس را سرگرم کرد.",
+        "topic": "education"
+      },
+      "teaching": {
+        "meaning": "آموزش دادن",
+        "example": "The teacher entertains students while teaching.",
+        "translation": "معلم هنگام آموزش دادن دانش‌آموزان را سرگرم می‌کند.",
+        "topic": "education"
+      },
+      "film": {
+        "meaning": "فیلم",
+        "example": "The team locates a place for the film.",
+        "translation": "گروه محلی را برای فیلم پیدا می‌کند.",
+        "topic": "technology"
+      },
+      "locate": {
+        "meaning": "مکان‌یابی کردن",
+        "example": "The team locates a place for the film.",
+        "translation": "گروه محلی را برای فیلم پیدا می‌کند.",
+        "topic": "technology"
+      },
+      "located": {
+        "meaning": "واقع‌شده؛ شکل سوم locate",
+        "example": "The school is located near the park.",
+        "translation": "مدرسه نزدیک پارک واقع شده است.",
+        "topic": "daily"
+      },
+      "locates": {
+        "meaning": "مکان‌یابی می‌کند",
+        "example": "The team locates a place for the film.",
+        "translation": "گروه محلی را برای فیلم پیدا می‌کند.",
+        "topic": "technology"
+      },
+      "fits": {
+        "meaning": "متناسب است؛ جور درمی‌آید",
+        "example": "The following definition fits this sentence.",
+        "translation": "تعریف زیر با این جمله جور است.",
+        "topic": "education"
+      },
+      "following": {
+        "meaning": "زیر؛ بعدی در اشاره به گزینه‌ها",
+        "example": "The following definition fits this sentence.",
+        "translation": "تعریف زیر با این جمله جور است.",
+        "topic": "education"
+      },
+      "football": {
+        "meaning": "فوتبال",
+        "example": "Young Iranians enjoy watching football games.",
+        "translation": "ایرانیان جوان از تماشای مسابقه‌های فوتبال لذت می‌برند.",
+        "topic": "daily"
+      },
+      "games": {
+        "meaning": "مسابقه‌ها؛ بازی‌ها",
+        "example": "Young Iranians enjoy watching football games.",
+        "translation": "ایرانیان جوان از تماشای مسابقه‌های فوتبال لذت می‌برند.",
+        "topic": "daily"
+      },
+      "watching": {
+        "meaning": "تماشا کردن",
+        "example": "Young Iranians enjoy watching football games.",
+        "translation": "ایرانیان جوان از تماشای مسابقه‌های فوتبال لذت می‌برند.",
+        "topic": "daily"
+      },
+      "young": {
+        "meaning": "جوان",
+        "example": "Young Iranians enjoy watching football games.",
+        "translation": "ایرانیان جوان از تماشای مسابقه‌های فوتبال لذت می‌برند.",
+        "topic": "daily"
+      },
+      "iranians": {
+        "meaning": "ایرانیان",
+        "example": "Young Iranians enjoy watching football games.",
+        "translation": "ایرانیان جوان از تماشای مسابقه‌های فوتبال لذت می‌برند.",
+        "topic": "daily"
+      },
+      "forgive": {
+        "meaning": "بخشیدن",
+        "example": "Please forgive my mistake.",
+        "translation": "لطفاً اشتباهم را ببخشید.",
+        "topic": "daily"
+      },
+      "friendship": {
+        "meaning": "دوستی",
+        "example": "Friendship is important.",
+        "translation": "دوستی مهم است.",
+        "topic": "society"
+      },
+      "ship": {
+        "meaning": "پسوندِ ساخت اسم حالت یا رابطه در friendship",
+        "example": "Friendship means being friends.",
+        "translation": "دوستی به معنی دوست بودن است.",
+        "topic": "education"
+      },
+      "hate": {
+        "meaning": "متنفر بودن",
+        "example": "I hate to worry, so I wander in the park to relax.",
+        "translation": "از نگران بودن بدم می‌آید، پس برای آرامش در پارک قدم می‌زنم.",
+        "topic": "daily"
+      },
+      "worry": {
+        "meaning": "نگران بودن",
+        "example": "Do not worry about the test.",
+        "translation": "نگران آزمون نباشید.",
+        "topic": "daily"
+      },
+      "wander": {
+        "meaning": "پرسه زدن",
+        "example": "They wander through the park.",
+        "translation": "آن‌ها در پارک پرسه می‌زنند.",
+        "topic": "daily"
+      },
+      "helpful": {
+        "meaning": "مفید؛ کمک‌کننده",
+        "example": "This helpful exercise is logical and pleasurable.",
+        "translation": "این تمرین مفید، منطقی و لذت‌بخش است.",
+        "topic": "education"
+      },
+      "logical": {
+        "meaning": "منطقی",
+        "example": "This helpful exercise is logical and pleasurable.",
+        "translation": "این تمرین مفید، منطقی و لذت‌بخش است.",
+        "topic": "education"
+      },
+      "pleasurable": {
+        "meaning": "لذت‌بخش",
+        "example": "This helpful exercise is logical and pleasurable.",
+        "translation": "این تمرین مفید، منطقی و لذت‌بخش است.",
+        "topic": "education"
+      },
+      "image": {
+        "meaning": "تصویر",
+        "example": "A mental picture is an image in your imagination.",
+        "translation": "تصویر ذهنی، تصویری در خیال شماست.",
+        "topic": "education"
+      },
+      "imagination": {
+        "meaning": "تخیل",
+        "example": "A mental picture is an image in your imagination.",
+        "translation": "تصویر ذهنی، تصویری در خیال شماست.",
+        "topic": "education"
+      },
+      "mental": {
+        "meaning": "ذهنی",
+        "example": "A mental picture is an image in your imagination.",
+        "translation": "تصویر ذهنی، تصویری در خیال شماست.",
+        "topic": "education"
+      },
+      "picture": {
+        "meaning": "تصویر",
+        "example": "A mental picture is an image in your imagination.",
+        "translation": "تصویر ذهنی، تصویری در خیال شماست.",
+        "topic": "education"
+      },
+      "indulge": {
+        "meaning": "با میل به لذتی پرداختن",
+        "example": "They indulge in watching films.",
+        "translation": "آن‌ها با لذت به تماشای فیلم می‌پردازند.",
+        "topic": "daily"
+      },
+      "insignificant": {
+        "meaning": "ناچیز؛ کم‌اهمیت",
+        "example": "This small difference is insignificant.",
+        "translation": "این تفاوت کوچک ناچیز است.",
+        "topic": "education"
+      },
+      "unimportant": {
+        "meaning": "بی‌اهمیت",
+        "example": "The detail is unimportant, but the evidence is insufficient.",
+        "translation": "آن جزئیات بی‌اهمیت است، اما شواهد ناکافی است.",
+        "topic": "education"
+      },
+      "insufficient": {
+        "meaning": "ناکافی",
+        "example": "The detail is unimportant, but the evidence is insufficient.",
+        "translation": "آن جزئیات بی‌اهمیت است، اما شواهد ناکافی است.",
+        "topic": "education"
+      },
+      "internet": {
+        "meaning": "اینترنت",
+        "example": "I found the image on the internet.",
+        "translation": "تصویر را در اینترنت پیدا کردم.",
+        "topic": "technology"
+      },
+      "involve": {
+        "meaning": "شامل شدن؛ در بر داشتن",
+        "example": "The task may involve reading.",
+        "translation": "این کار ممکن است شامل مطالعه باشد.",
+        "topic": "work"
+      },
+      "left": {
+        "meaning": "ترک کرده است؛ شکل سوم leave در این جمله",
+        "example": "The thief has left the city.",
+        "translation": "دزد شهر را ترک کرده است.",
+        "topic": "society"
+      },
+      "thief": {
+        "meaning": "دزد",
+        "example": "The thief has left the city.",
+        "translation": "دزد شهر را ترک کرده است.",
+        "topic": "society"
+      },
+      "lose": {
+        "meaning": "گم کردن؛ از دست دادن",
+        "example": "Do not lose the book.",
+        "translation": "کتاب را گم نکنید.",
+        "topic": "daily"
+      },
+      "mastery": {
+        "meaning": "تسلط",
+        "example": "Mastery of a skill takes practice.",
+        "translation": "تسلط بر یک مهارت به تمرین نیاز دارد.",
+        "topic": "education"
+      },
+      "pursuit": {
+        "meaning": "پیگیری؛ دنبال کردن",
+        "example": "The pursuit of knowledge takes time.",
+        "translation": "پیگیری دانش به زمان نیاز دارد.",
+        "topic": "education"
+      },
+      "tissue": {
+        "meaning": "بافت بدن؛ دستمال",
+        "example": "Muscle tissue can be damaged.",
+        "translation": "بافت ماهیچه می‌تواند آسیب ببیند.",
+        "topic": "health"
+      },
+      "message": {
+        "meaning": "پیام",
+        "example": "I did not miss the message.",
+        "translation": "پیام را از دست ندادم.",
+        "topic": "education"
+      },
+      "miss": {
+        "meaning": "متوجه نشدن؛ از دست دادن",
+        "example": "I did not miss the message.",
+        "translation": "پیام را از دست ندادم.",
+        "topic": "education"
+      },
+      "n": {
+        "meaning": "نشانهٔ اختیاری بودن n در a(n)؛ واژهٔ مستقلی نیست",
+        "example": "Use a or an before a singular countable noun.",
+        "translation": "پیش از اسم مفردِ قابل شمارش از a یا an استفاده کنید.",
+        "topic": "grammar"
+      },
+      "obvious": {
+        "meaning": "روشن؛ آشکار",
+        "example": "The answer is obvious, but the reason is unclear.",
+        "translation": "پاسخ روشن است، اما دلیل نامشخص است.",
+        "topic": "education"
+      },
+      "unclear": {
+        "meaning": "نامشخص",
+        "example": "The answer is obvious, but the reason is unclear.",
+        "translation": "پاسخ روشن است، اما دلیل نامشخص است.",
+        "topic": "education"
+      },
+      "uncommon": {
+        "meaning": "نامعمول",
+        "example": "The answer is obvious, but the reason is unclear.",
+        "translation": "پاسخ روشن است، اما دلیل نامشخص است.",
+        "topic": "education"
+      },
+      "paperback": {
+        "meaning": "کتاب با جلد نرم",
+        "example": "I bought a paperback.",
+        "translation": "یک کتاب با جلد نرم خریدم.",
+        "topic": "education"
+      },
+      "place": {
+        "meaning": "مکان؛ جا",
+        "example": "This is a good place to live.",
+        "translation": "این جا محل خوبی برای زندگی است.",
+        "topic": "daily"
+      },
+      "profession": {
+        "meaning": "حرفه",
+        "example": "Teaching is her profession.",
+        "translation": "معلمی حرفهٔ اوست.",
+        "topic": "work"
+      },
+      "reading": {
+        "meaning": "خواندن؛ مطالعه کردن",
+        "example": "She studies reading techniques.",
+        "translation": "او روش‌های مطالعه را بررسی می‌کند.",
+        "topic": "education"
+      },
+      "studies": {
+        "meaning": "درس می‌خواند",
+        "example": "She studies reading techniques.",
+        "translation": "او روش‌های مطالعه را بررسی می‌کند.",
+        "topic": "education"
+      },
+      "techniques": {
+        "meaning": "روش‌ها؛ فنون",
+        "example": "She studies reading techniques.",
+        "translation": "او روش‌های مطالعه را بررسی می‌کند.",
+        "topic": "education"
+      },
+      "since": {
+        "meaning": "چون؛ به دلیل اینکه",
+        "example": "Since it is cold, we will stay home.",
+        "translation": "چون هوا سرد است، در خانه می‌مانیم.",
+        "topic": "grammar"
+      },
+      "sum": {
+        "meaning": "مجموع؛ جمع",
+        "example": "The sum of two and three is five.",
+        "translation": "جمع دو و سه برابر پنج است.",
+        "topic": "education"
+      },
+      "supports": {
+        "meaning": "پشتیبانی می‌کند؛ کمک می‌کند",
+        "example": "She supports her classmates.",
+        "translation": "او از هم‌کلاسی‌هایش حمایت می‌کند.",
+        "topic": "society"
+      },
+      "teacher's": {
+        "meaning": "متعلق به معلم؛ شکل ملکی teacher",
+        "example": "The teacher's time is valuable.",
+        "translation": "وقت معلم ارزشمند است.",
+        "topic": "education"
+      },
+      "relate": {
+        "meaning": "مربوط بودن؛ در relate to",
+        "example": "These articles relate to our work.",
+        "translation": "این مقاله‌ها به کار ما مربوط‌اند.",
+        "topic": "education"
+      },
+      "get": {
+        "meaning": "فهمیدن؛ در get the message",
+        "example": "I get your message.",
+        "translation": "منظور تو را می‌فهمم.",
+        "topic": "education"
+      },
+      "subject": {
+        "meaning": "موضوع",
+        "example": "This subject is important.",
+        "translation": "این موضوع مهم است.",
+        "topic": "education"
+      },
+      "entry": {
+        "meaning": "مدخل فرهنگ لغت",
+        "example": "Read this dictionary entry.",
+        "translation": "این مدخل فرهنگ لغت را بخوانید.",
+        "topic": "education"
+      },
+      "heavy": {
+        "meaning": "پررنگ؛ ضخیم در توصیف خطوط چاپ",
+        "example": "The letters have heavy lines.",
+        "translation": "حروف خطوط پررنگی دارند.",
+        "topic": "education"
+      },
+      "used": {
+        "meaning": "به‌کاررفته؛ در توصیف کاربرد خطوط",
+        "example": "These lines are used for emphasis.",
+        "translation": "این خطوط برای تأکید به کار می‌روند.",
+        "topic": "education"
+      },
+      "one": {
+        "meaning": "یک؛ یا جانشین اسم در ساخت مربوط",
+        "example": "Choose one answer.",
+        "translation": "یک پاسخ را انتخاب کنید.",
+        "topic": "grammar"
+      },
+      "location": {
+        "meaning": "محل؛ مکان",
+        "example": "The film location is nearby.",
+        "translation": "محل فیلم نزدیک است.",
+        "topic": "daily"
+      },
+      "associate": {
+        "meaning": "مرتبط کردن؛ معاشرت کردن",
+        "example": "Do not associate this word with that meaning.",
+        "translation": "این واژه را به آن معنی مرتبط نکنید.",
+        "topic": "daily"
+      },
+      "interesting": {
+        "meaning": "جالب",
+        "example": "This is an interesting book.",
+        "translation": "این کتاب جالبی است.",
+        "topic": "education"
+      },
+      "difficult": {
+        "meaning": "دشوار",
+        "example": "This question is difficult.",
+        "translation": "این سؤال دشوار است.",
+        "topic": "education"
+      },
+      "jobs": {
+        "meaning": "کارها؛ وظایف",
+        "example": "Her jobs include helping students.",
+        "translation": "کارهای او شامل کمک به دانش‌آموزان است.",
+        "topic": "work"
+      },
+      "common": {
+        "meaning": "رایج؛ مشترک",
+        "example": "This is a common word.",
+        "translation": "این واژه‌ای رایج است.",
+        "topic": "daily"
+      }
+    },
+    "rules": [
+      {
+        "phrase": "looked for",
+        "values": {
+          "looked": "جست‌وجو کردم؛ همراه for",
+          "for": "دنبالِ؛ جزئی از look for"
+        },
+        "example": "I looked for the picture.",
+        "translation": "دنبال تصویر گشتم."
+      },
+      {
+        "phrase": "mental picture",
+        "values": {
+          "mental": "ذهنی",
+          "picture": "تصویر ذهنی"
+        },
+        "example": "I have a mental picture of it.",
+        "translation": "تصویری ذهنی از آن دارم."
+      },
+      {
+        "phrase": "printed in",
+        "values": {
+          "in": "با؛ بیان نوع چاپ"
+        },
+        "example": "The title is printed in boldface.",
+        "translation": "عنوان با حروف پررنگ چاپ شده است."
+      },
+      {
+        "phrase": "of supports",
+        "values": {
+          "of": "غلط تایپیِ or در منبع؛ منظور «یا» است"
+        },
+        "example": "A friend helps or supports you.",
+        "translation": "دوست به تو کمک می‌کند یا از تو پشتیبانی می‌کند.",
+        "numbers": [
+          50
+        ]
+      },
+      {
+        "phrase": "He entries",
+        "values": {
+          "he": "غلط تایپیِ The در نسخهٔ ناشر؛ اینجا ضمیر «او» نیست"
+        },
+        "example": "The entries are in boldface.",
+        "translation": "مدخل‌ها با حروف پررنگ‌اند.",
+        "numbers": [
+          47
+        ]
+      },
+      {
+        "phrase": "must have left",
+        "values": {
+          "must": "حتماً؛ استنباط قوی دربارهٔ گذشته",
+          "have": "فعل کمکی زمان کامل؛ معنی مستقلِ داشتن ندارد",
+          "left": "ترک کرده است؛ شکل سوم leave"
+        },
+        "example": "He must have left the city.",
+        "translation": "او حتماً شهر را ترک کرده است."
+      },
+      {
+        "phrase": "one",
+        "values": {
+          "one": "تعریف؛ جانشینِ definition در این سؤال"
+        },
+        "example": "Choose the one that fits the sentence.",
+        "translation": "تعریفی را که با جمله جور است انتخاب کنید.",
+        "numbers": [
+          49
+        ]
+      },
+      {
+        "phrase": "one definition",
+        "values": {
+          "one": "یک؛ عددِ تعریف‌ها"
+        },
+        "example": "This word has one definition.",
+        "translation": "این واژه یک تعریف دارد."
+      },
+      {
+        "phrase": "indulge in",
+        "values": {
+          "indulge": "با لذت به کاری پرداختن",
+          "in": "حرف اضافهٔ indulge in؛ به کاری پرداختن"
+        },
+        "example": "They indulge in watching films.",
+        "translation": "آن‌ها با لذت به تماشای فیلم می‌پردازند."
+      },
+      {
+        "phrase": "breaking down",
+        "values": {
+          "breaking": "تجزیه و بخش‌بندی کردن",
+          "down": "جزئی از break down؛ یعنی تجزیه کردن"
+        },
+        "example": "Breaking down information makes it clearer.",
+        "translation": "بخش‌بندی اطلاعات آن را روشن‌تر می‌کند."
+      },
+      {
+        "phrase": "break down",
+        "values": {
+          "break": "تجزیه کردن؛ اطلاعات را بخش‌بندی کردن",
+          "down": "جزئی از break down به معنی تجزیه کردن"
+        },
+        "example": "Break down the text into sections.",
+        "translation": "متن را به بخش‌ها تقسیم کنید."
+      },
+      {
+        "phrase": "conducive to",
+        "values": {
+          "conducive": "مساعد؛ فراهم‌کنندهٔ شرایط",
+          "to": "برای؛ حرف اضافهٔ conducive to"
+        },
+        "example": "Quiet rooms are conducive to reading.",
+        "translation": "اتاق‌های آرام برای مطالعه مساعدند."
+      },
+      {
+        "phrase": "to reading",
+        "values": {
+          "to": "حرف اضافهٔ conducive to؛ برایِ مطالعه"
+        },
+        "example": "This room is conducive to reading.",
+        "translation": "این اتاق برای مطالعه مساعد است.",
+        "numbers": [
+          59
+        ]
+      },
+      {
+        "phrase": "would study",
+        "values": {
+          "study": "درس خواندن؛ فعل ساده پس از would"
+        },
+        "example": "She would study if she had time.",
+        "translation": "اگر وقت داشت درس می‌خواند."
+      },
+      {
+        "phrase": "had enough time",
+        "values": {
+          "had": "داشت؛ گذشتهٔ ساده در شرط فرضی"
+        },
+        "example": "If I had enough time, I would read.",
+        "translation": "اگر وقت کافی داشتم مطالعه می‌کردم."
+      },
+      {
+        "phrase": "of",
+        "values": {
+          "of": "واژهٔ مورد اشاره در این یادداشت؛ در منبع به‌اشتباه به جای or آمده است"
+        },
+        "example": "A friend helps or supports you.",
+        "translation": "دوست به تو کمک می‌کند یا از تو پشتیبانی می‌کند.",
+        "numbers": [
+          50
+        ],
+        "fields": [
+          "notes.2"
+        ]
+      }
+    ]
   }
 }

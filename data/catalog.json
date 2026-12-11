@@ -114,5 +114,14 @@
     "bookletType": "general",
     "organizer": "ایران آزمون",
     "file": "data/exams/mehr-iran-1403-general.json"
+  },
+  {
+    "id": "mehr-iran-1402-general",
+    "bank": "بانک قرض‌الحسنه مهر ایران",
+    "title": "آزمون استخدامی بانک مهر ایران ـ بانکدار / متصدی امور اداری",
+    "year": 1402,
+    "bookletType": "general",
+    "organizer": "ایران آزمون",
+    "file": "data/exams/mehr-iran-1402-general.json"
   }
 ]

@@ -99,6 +99,15 @@
       "file": "data/english/mehr-iran-1403-general.json",
       "questions": 10,
       "words": 639
+    },
+    {
+      "examId": "mehr-iran-1402-general",
+      "bank": "بانک قرض‌الحسنه مهر ایران",
+      "title": "آزمون استخدامی بانک مهر ایران ـ بانکدار / متصدی امور اداری",
+      "year": 1402,
+      "file": "data/english/mehr-iran-1402-general.json",
+      "questions": 20,
+      "words": 726
     }
   ]
 }

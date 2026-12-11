@@ -70,6 +70,17 @@ class VocabularyTests(unittest.TestCase):
         self.assertIn('هوایی',words(48,'text','air')[0]['meaning'])
         self.assertIn('هوا',words(47,'text','air')[0]['meaning'])
 
+    def test_mehr1402_idioms_and_source_errors_are_explicit(self):
+        data=json.loads((ROOT/'data/english/mehr-iran-1402-general.json').read_text())
+        def meaning(number,field,token):
+            return next(w['meaning'] for w in data['questions'][f'mehr-iran-1402-q{number:03}']['fields'][field]['words'] if w['word'].lower()==token)
+        self.assertIn('فهمیدن',meaning(46,'text','get'))
+        self.assertIn('غلط',meaning(50,'text','of'))
+        self.assertIn('پایتخت',meaning(58,'text','capital'))
+        self.assertIn('ترک',meaning(60,'text','left'))
+        self.assertIn('کمکی',meaning(60,'text','have'))
+        self.assertIn('تجزیه',meaning(55,'text','breaking'))
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -121,6 +121,7 @@ function questionView(question, direction, questionIndex) {
     direction: ['rtl', 'ltr'].includes(direction) ? direction : 'auto',
     image: safeLocalPath(question.image),
     sourceImage: safeLocalPath(question.sourceImage),
+    answerImage: safeLocalPath(question.answerImage),
     imageAlt: question.imageAlt || 'تصویر سؤال',
     options: question.options.map((text, index) => ({text, value: index + 1, number: number(index + 1)})),
     needsReview,

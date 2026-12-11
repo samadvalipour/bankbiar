@@ -270,6 +270,31 @@ def build():
  for entry in json.loads((ROOT/'data/catalog.json').read_text()):
   if entry['id'].startswith('demo-'):continue
   exam=json.loads((ROOT/entry['file']).read_text());result={};count=0;qcount=0
+  authored_path=SOURCE/(entry['id']+'-occurrences.json')
+  if authored_path.exists():
+   out=json.loads(authored_path.read_text()); assert out['examId']==entry['id']
+   english=[q for s in exam['subjects'] if s.get('direction')=='ltr' or 'انگلیسی' in s['title'] for q in s['questions']]
+   assert set(out['questions'])=={q['id'] for q in english}
+   valid_topics={t['id'] for t in json.loads((SOURCE/'topics.json').read_text())}
+   for question in english:
+    fields={'text':question['text'],'explanation':question['explanation']}
+    fields.update({f'answerGuide.{k}':question['answerGuide'][k] for k in ['translation','sentenceGrammar','focusTitle','testStrategy']})
+    for name in ['notes','options','optionExplanations']:
+     fields.update({f'{name}.{i}':t for i,t in enumerate(question.get(name,[]))})
+    qdata=out['questions'][question['id']]; assert qdata['number']==question['number']
+    assert set(fields)==set(qdata['fields'])
+    for scope,t in fields.items():
+     field=qdata['fields'][scope]; assert field['text']==t
+     tokens=matches(t); assert len(tokens)==len(field['words'])
+     for m,word in zip(tokens,field['words']):
+      assert (word['word'],word['start'],word['end'])==(m[0],m.start(),m.end())
+      assert all(word[k] for k in ['common','meaning','example','translation','context','topics'])
+      assert set(word['topics'])<=valid_topics
+     count+=len(tokens)
+   qcount=len(english);path=f'data/english/{entry["id"]}.json'
+   (ROOT/path).write_text(json.dumps(out,ensure_ascii=False,separators=(',',':'))+'\n')
+   manifest.append({'examId':entry['id'],'bank':entry['bank'],'title':entry['title'],'year':entry['year'],'file':path,'questions':qcount,'words':count});total+=count;questions+=qcount
+   continue
   for subject in exam['subjects']:
    if subject.get('direction')!='ltr' and 'انگلیسی' not in subject['title']:continue
    for question in subject['questions']:

@@ -30,7 +30,7 @@ def build():
             for field, content in question['fields'].items():
                 for position, word in enumerate(content['words']):
                     key = word_key(word['word'])
-                    assert key in tags, f'Missing reviewed topic: {key}'
+                    assert key in tags or word.get('topics'), f'Missing reviewed topic: {key}'
                     word_topics = set(tags[key])
                     # Classify by the sense actually used, rather than the containing exam's topic.
                     if key == 'cold':
@@ -60,6 +60,9 @@ def build():
                         word_topics = {'society', 'technology'}
                     elif key in ('carry', 'out') and 'انجام' in word['meaning']:
                         word_topics = {'work'}
+                    if word.get('topics'):
+                        word_topics = set(word['topics'])
+                        assert word_topics <= {t['id'] for t in topics}, f'Invalid authored topic: {key}'
                     entry = grouped.setdefault(key, {'id': key, 'word': word['word'], 'common': word['common'], 'topics': set(), 'exams': set(), 'senses': [], 'usages': []})
                     if word['meaning'] not in entry['senses']:
                         entry['senses'].append(word['meaning'])

@@ -26,7 +26,7 @@ class AnswerGuideTests(unittest.TestCase):
                         self.assertEqual(guide[field], authored[question['id']][field])
                     self.assertEqual(question['optionExplanations'], authored[question['id']]['optionExplanations'])
                     self.assertEqual(len(question['optionExplanations']), len(question['options']))
-        self.assertEqual(count, 144)
+        self.assertEqual(count, len(authored))
 
 
 if __name__ == '__main__':

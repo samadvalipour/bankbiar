@@ -1,0 +1,1366 @@
+{
+  "mehr-iran-1404-general": {
+    "entries": {
+      "able": {
+        "meaning": "قادر؛ توانمند",
+        "example": "She was able to work for her entire career.",
+        "translation": "او توانست در تمام دوران کاری‌اش کار کند.",
+        "topic": "work"
+      },
+      "entire": {
+        "meaning": "تمام؛ سراسر",
+        "example": "She was able to work for her entire career.",
+        "translation": "او توانست در تمام دوران کاری‌اش کار کند.",
+        "topic": "work"
+      },
+      "career": {
+        "meaning": "دوران کاری؛ مسیر شغلی",
+        "example": "She was able to work for her entire career.",
+        "translation": "او توانست در تمام دوران کاری‌اش کار کند.",
+        "topic": "work"
+      },
+      "agreed": {
+        "meaning": "توافق کردند",
+        "example": "They agreed on a price.",
+        "translation": "آن‌ها بر سر قیمتی توافق کردند.",
+        "topic": "society"
+      },
+      "appeared": {
+        "meaning": "پدیدار شدند",
+        "example": "New banknotes appeared last year.",
+        "translation": "اسکناس‌های جدید پارسال عرضه شدند.",
+        "topic": "banking"
+      },
+      "banknotes": {
+        "meaning": "اسکناس‌ها",
+        "example": "New banknotes appeared last year.",
+        "translation": "اسکناس‌های جدید پارسال عرضه شدند.",
+        "topic": "banking"
+      },
+      "army": {
+        "meaning": "ارتش",
+        "example": "The army surrendered after receiving reasonable terms.",
+        "translation": "ارتش پس از دریافت شرایط معقول تسلیم شد.",
+        "topic": "society"
+      },
+      "surrendered": {
+        "meaning": "تسلیم شده بود؛ شکل گذشته و سوم تسلیم شدن",
+        "example": "The army surrendered after receiving reasonable terms.",
+        "translation": "ارتش پس از دریافت شرایط معقول تسلیم شد.",
+        "topic": "society"
+      },
+      "reasonable": {
+        "meaning": "معقول",
+        "example": "The army surrendered after receiving reasonable terms.",
+        "translation": "ارتش پس از دریافت شرایط معقول تسلیم شد.",
+        "topic": "society"
+      },
+      "terms": {
+        "meaning": "شرایط؛ مفاد توافق",
+        "example": "The army surrendered after receiving reasonable terms.",
+        "translation": "ارتش پس از دریافت شرایط معقول تسلیم شد.",
+        "topic": "society"
+      },
+      "around": {
+        "meaning": "حدود؛ تقریباً",
+        "example": "History has constantly changed over centuries.",
+        "translation": "تاریخ طی قرن‌ها پیوسته تغییر کرده است.",
+        "topic": "society"
+      },
+      "centuries": {
+        "meaning": "قرن‌ها",
+        "example": "History has constantly changed over centuries.",
+        "translation": "تاریخ طی قرن‌ها پیوسته تغییر کرده است.",
+        "topic": "society"
+      },
+      "changed": {
+        "meaning": "تغییر داده‌اند؛ تغییر کرد",
+        "example": "History has constantly changed over centuries.",
+        "translation": "تاریخ طی قرن‌ها پیوسته تغییر کرده است.",
+        "topic": "society"
+      },
+      "constantly": {
+        "meaning": "پیوسته",
+        "example": "History has constantly changed over centuries.",
+        "translation": "تاریخ طی قرن‌ها پیوسته تغییر کرده است.",
+        "topic": "society"
+      },
+      "history": {
+        "meaning": "تاریخ؛ سرگذشت",
+        "example": "History has constantly changed over centuries.",
+        "translation": "تاریخ طی قرن‌ها پیوسته تغییر کرده است.",
+        "topic": "society"
+      },
+      "awful": {
+        "meaning": "افتضاح؛ بسیار بد",
+        "example": "That movie was awful.",
+        "translation": "آن فیلم افتضاح بود.",
+        "topic": "daily"
+      },
+      "movie": {
+        "meaning": "فیلم",
+        "example": "That movie was awful.",
+        "translation": "آن فیلم افتضاح بود.",
+        "topic": "daily"
+      },
+      "barter": {
+        "meaning": "تهاتر؛ مبادلهٔ کالا با کالا",
+        "example": "They used a barter system to exchange food.",
+        "translation": "آن‌ها برای مبادلهٔ غذا از نظام تهاتر استفاده می‌کردند.",
+        "topic": "banking"
+      },
+      "system": {
+        "meaning": "نظام؛ سامانه",
+        "example": "They used a barter system to exchange food.",
+        "translation": "آن‌ها برای مبادلهٔ غذا از نظام تهاتر استفاده می‌کردند.",
+        "topic": "banking"
+      },
+      "bce": {
+        "meaning": "پیش از میلاد؛ سرواژهٔ پیش از دوران مشترک",
+        "example": "The coin dates to 600 BCE.",
+        "translation": "قدمت این سکه به ۶۰۰ پیش از میلاد می‌رسد.",
+        "topic": "society"
+      },
+      "being": {
+        "meaning": "بودن؛ شکل ing فعل be",
+        "example": "Being kind is important.",
+        "translation": "مهربان بودن مهم است.",
+        "topic": "grammar"
+      },
+      "bitcoin": {
+        "meaning": "بیت‌کوین؛ نام یک رمزارز",
+        "example": "Bitcoin is one of many cryptocurrencies.",
+        "translation": "بیت‌کوین یکی از رمزارزهای متعدد است.",
+        "topic": "banking"
+      },
+      "cryptocurrencies": {
+        "meaning": "رمزارزها",
+        "example": "Bitcoin is one of many cryptocurrencies.",
+        "translation": "بیت‌کوین یکی از رمزارزهای متعدد است.",
+        "topic": "banking"
+      },
+      "borrow": {
+        "meaning": "قرض گرفتن",
+        "example": "They save money, borrow carefully, and invest.",
+        "translation": "آن‌ها پول پس‌انداز می‌کنند، با احتیاط قرض می‌گیرند و سرمایه‌گذاری می‌کنند.",
+        "topic": "banking"
+      },
+      "invest": {
+        "meaning": "سرمایه‌گذاری کردن",
+        "example": "They save money, borrow carefully, and invest.",
+        "translation": "آن‌ها پول پس‌انداز می‌کنند، با احتیاط قرض می‌گیرند و سرمایه‌گذاری می‌کنند.",
+        "topic": "banking"
+      },
+      "save": {
+        "meaning": "پس‌انداز کردن",
+        "example": "They save money, borrow carefully, and invest.",
+        "translation": "آن‌ها پول پس‌انداز می‌کنند، با احتیاط قرض می‌گیرند و سرمایه‌گذاری می‌کنند.",
+        "topic": "banking"
+      },
+      "both": {
+        "meaning": "هر دو",
+        "example": "Both people agreed.",
+        "translation": "هر دو نفر موافقت کردند.",
+        "topic": "grammar"
+      },
+      "brings": {
+        "meaning": "به همراه می‌آورد",
+        "example": "Cybercrime brings risks of fraud and other crime.",
+        "translation": "جرم سایبری خطر کلاه‌برداری و جرم‌های دیگر را به همراه می‌آورد.",
+        "topic": "technology"
+      },
+      "fraud": {
+        "meaning": "تقلب؛ کلاه‌برداری",
+        "example": "Cybercrime brings risks of fraud and other crime.",
+        "translation": "جرم سایبری خطر کلاه‌برداری و جرم‌های دیگر را به همراه می‌آورد.",
+        "topic": "technology"
+      },
+      "cybercrime": {
+        "meaning": "جرم سایبری",
+        "example": "Cybercrime brings risks of fraud and other crime.",
+        "translation": "جرم سایبری خطر کلاه‌برداری و جرم‌های دیگر را به همراه می‌آورد.",
+        "topic": "technology"
+      },
+      "crime": {
+        "meaning": "جرم",
+        "example": "Cybercrime brings risks of fraud and other crime.",
+        "translation": "جرم سایبری خطر کلاه‌برداری و جرم‌های دیگر را به همراه می‌آورد.",
+        "topic": "technology"
+      },
+      "brochure": {
+        "meaning": "بروشور؛ دفترچهٔ معرفی",
+        "example": "I read a brochure and a pamphlet about the course.",
+        "translation": "یک بروشور و یک جزوه دربارهٔ دوره خواندم.",
+        "topic": "education"
+      },
+      "pamphlet": {
+        "meaning": "جزوه؛ رسالهٔ کوتاه",
+        "example": "I read a brochure and a pamphlet about the course.",
+        "translation": "یک بروشور و یک جزوه دربارهٔ دوره خواندم.",
+        "topic": "education"
+      },
+      "case": {
+        "meaning": "پرونده",
+        "example": "The police are solving the case.",
+        "translation": "پلیس در حال حل پرونده است.",
+        "topic": "society"
+      },
+      "police": {
+        "meaning": "پلیس",
+        "example": "The police are solving the case.",
+        "translation": "پلیس در حال حل پرونده است.",
+        "topic": "society"
+      },
+      "solving": {
+        "meaning": "حل کردن؛ شکل ing فعل solve",
+        "example": "The police are solving the case.",
+        "translation": "پلیس در حال حل پرونده است.",
+        "topic": "society"
+      },
+      "cash": {
+        "meaning": "پول نقد",
+        "example": "She paid in cash with a few coins.",
+        "translation": "او با چند سکه نقدی پرداخت کرد.",
+        "topic": "banking"
+      },
+      "coins": {
+        "meaning": "سکه‌ها",
+        "example": "She paid in cash with a few coins.",
+        "translation": "او با چند سکه نقدی پرداخت کرد.",
+        "topic": "banking"
+      },
+      "certain": {
+        "meaning": "مشخص؛ معین",
+        "example": "They work a certain number of hours.",
+        "translation": "آن‌ها تعداد مشخصی ساعت کار می‌کنند.",
+        "topic": "work"
+      },
+      "hours": {
+        "meaning": "ساعت‌ها",
+        "example": "They work a certain number of hours.",
+        "translation": "آن‌ها تعداد مشخصی ساعت کار می‌کنند.",
+        "topic": "work"
+      },
+      "chinese": {
+        "meaning": "چینی‌ها؛ مردم چین",
+        "example": "The Chinese made objects from metal.",
+        "translation": "چینی‌ها اشیایی از فلز ساختند.",
+        "topic": "society"
+      },
+      "metal": {
+        "meaning": "فلز؛ فلزی",
+        "example": "The Chinese made objects from metal.",
+        "translation": "چینی‌ها اشیایی از فلز ساختند.",
+        "topic": "society"
+      },
+      "committee": {
+        "meaning": "کمیته",
+        "example": "The committee made new safety recommendations.",
+        "translation": "کمیته توصیه‌های ایمنی جدیدی ارائه کرد.",
+        "topic": "work"
+      },
+      "recommendations": {
+        "meaning": "توصیه‌ها",
+        "example": "The committee made new safety recommendations.",
+        "translation": "کمیته توصیه‌های ایمنی جدیدی ارائه کرد.",
+        "topic": "work"
+      },
+      "safety": {
+        "meaning": "ایمنی",
+        "example": "The committee made new safety recommendations.",
+        "translation": "کمیته توصیه‌های ایمنی جدیدی ارائه کرد.",
+        "topic": "work"
+      },
+      "commodity": {
+        "meaning": "کالایی؛ کالا",
+        "example": "Salt and shells once served as commodity money.",
+        "translation": "نمک و صدف زمانی نقش پول کالایی داشتند.",
+        "topic": "banking"
+      },
+      "salt": {
+        "meaning": "نمک",
+        "example": "Salt and shells once served as commodity money.",
+        "translation": "نمک و صدف زمانی نقش پول کالایی داشتند.",
+        "topic": "banking"
+      },
+      "shells": {
+        "meaning": "صدف‌ها",
+        "example": "Salt and shells once served as commodity money.",
+        "translation": "نمک و صدف زمانی نقش پول کالایی داشتند.",
+        "topic": "banking"
+      },
+      "company": {
+        "meaning": "شرکت",
+        "example": "The company director showed mettle when meeting industrialists.",
+        "translation": "مدیر شرکت هنگام ملاقات با صنعتگران جسارت و توانمندی نشان داد.",
+        "topic": "work"
+      },
+      "director": {
+        "meaning": "مدیر",
+        "example": "The company director showed mettle when meeting industrialists.",
+        "translation": "مدیر شرکت هنگام ملاقات با صنعتگران جسارت و توانمندی نشان داد.",
+        "topic": "work"
+      },
+      "mettle": {
+        "meaning": "جسارت و توانمندی در رویارویی با دشواری",
+        "example": "The company director showed mettle when meeting industrialists.",
+        "translation": "مدیر شرکت هنگام ملاقات با صنعتگران جسارت و توانمندی نشان داد.",
+        "topic": "work"
+      },
+      "industrialists": {
+        "meaning": "صنعتگران؛ صاحبان صنایع",
+        "example": "The company director showed mettle when meeting industrialists.",
+        "translation": "مدیر شرکت هنگام ملاقات با صنعتگران جسارت و توانمندی نشان داد.",
+        "topic": "work"
+      },
+      "created": {
+        "meaning": "ساختند؛ ایجاد کردند",
+        "example": "They created useful objects.",
+        "translation": "آن‌ها اشیای مفیدی ساختند.",
+        "topic": "daily"
+      },
+      "objects": {
+        "meaning": "اشیا",
+        "example": "They created useful objects.",
+        "translation": "آن‌ها اشیای مفیدی ساختند.",
+        "topic": "daily"
+      },
+      "credit": {
+        "meaning": "اعتبار؛ در credit cards: اعتباری",
+        "example": "My tax return lists income from credit card payments.",
+        "translation": "اظهارنامهٔ مالیاتی من درآمد حاصل از پرداخت‌های کارت اعتباری را فهرست می‌کند.",
+        "topic": "banking"
+      },
+      "return": {
+        "meaning": "اظهارنامه؛ در tax return",
+        "example": "My tax return lists income from credit card payments.",
+        "translation": "اظهارنامهٔ مالیاتی من درآمد حاصل از پرداخت‌های کارت اعتباری را فهرست می‌کند.",
+        "topic": "banking"
+      },
+      "tax": {
+        "meaning": "مالیات",
+        "example": "My tax return lists income from credit card payments.",
+        "translation": "اظهارنامهٔ مالیاتی من درآمد حاصل از پرداخت‌های کارت اعتباری را فهرست می‌کند.",
+        "topic": "banking"
+      },
+      "declaration": {
+        "meaning": "اظهارنامه؛ اعلام رسمی",
+        "example": "Please complete your tax declaration.",
+        "translation": "لطفاً اظهارنامهٔ مالیاتی‌تان را تکمیل کنید.",
+        "topic": "banking"
+      },
+      "database": {
+        "meaning": "پایگاه داده",
+        "example": "The platform has a database and a surveillance tool.",
+        "translation": "این بستر یک پایگاه داده و یک ابزار نظارت دارد.",
+        "topic": "technology"
+      },
+      "surveillance": {
+        "meaning": "نظارت؛ پایش",
+        "example": "The platform has a database and a surveillance tool.",
+        "translation": "این بستر یک پایگاه داده و یک ابزار نظارت دارد.",
+        "topic": "technology"
+      },
+      "platform": {
+        "meaning": "بستر؛ سامانهٔ ارائهٔ خدمات",
+        "example": "The platform has a database and a surveillance tool.",
+        "translation": "این بستر یک پایگاه داده و یک ابزار نظارت دارد.",
+        "topic": "technology"
+      },
+      "tool": {
+        "meaning": "ابزار",
+        "example": "The platform has a database and a surveillance tool.",
+        "translation": "این بستر یک پایگاه داده و یک ابزار نظارت دارد.",
+        "topic": "technology"
+      },
+      "delicious": {
+        "meaning": "خوشمزه",
+        "example": "Some fatty foods are delicious, but I prefer fresh fruit.",
+        "translation": "بعضی غذاهای پرچرب خوشمزه‌اند، اما من میوهٔ تازه را ترجیح می‌دهم.",
+        "topic": "health"
+      },
+      "fatty": {
+        "meaning": "پرچرب",
+        "example": "Some fatty foods are delicious, but I prefer fresh fruit.",
+        "translation": "بعضی غذاهای پرچرب خوشمزه‌اند، اما من میوهٔ تازه را ترجیح می‌دهم.",
+        "topic": "health"
+      },
+      "foods": {
+        "meaning": "غذاها",
+        "example": "Some fatty foods are delicious, but I prefer fresh fruit.",
+        "translation": "بعضی غذاهای پرچرب خوشمزه‌اند، اما من میوهٔ تازه را ترجیح می‌دهم.",
+        "topic": "health"
+      },
+      "fresh": {
+        "meaning": "تازه",
+        "example": "Some fatty foods are delicious, but I prefer fresh fruit.",
+        "translation": "بعضی غذاهای پرچرب خوشمزه‌اند، اما من میوهٔ تازه را ترجیح می‌دهم.",
+        "topic": "health"
+      },
+      "denied": {
+        "meaning": "انکار کرد",
+        "example": "She strongly denied involvement in the murder.",
+        "translation": "او به‌شدت دست داشتن در قتل را انکار کرد.",
+        "topic": "society"
+      },
+      "strongly": {
+        "meaning": "به‌شدت",
+        "example": "She strongly denied involvement in the murder.",
+        "translation": "او به‌شدت دست داشتن در قتل را انکار کرد.",
+        "topic": "society"
+      },
+      "murder": {
+        "meaning": "قتل",
+        "example": "She strongly denied involvement in the murder.",
+        "translation": "او به‌شدت دست داشتن در قتل را انکار کرد.",
+        "topic": "society"
+      },
+      "involvement": {
+        "meaning": "دخالت؛ دست داشتن",
+        "example": "She strongly denied involvement in the murder.",
+        "translation": "او به‌شدت دست داشتن در قتل را انکار کرد.",
+        "topic": "society"
+      },
+      "development": {
+        "meaning": "توسعه",
+        "example": "Development and improvement require movement toward a goal.",
+        "translation": "توسعه و بهبود به حرکت به سوی هدف نیاز دارند.",
+        "topic": "work"
+      },
+      "improvement": {
+        "meaning": "بهبود",
+        "example": "Development and improvement require movement toward a goal.",
+        "translation": "توسعه و بهبود به حرکت به سوی هدف نیاز دارند.",
+        "topic": "work"
+      },
+      "movement": {
+        "meaning": "حرکت",
+        "example": "Development and improvement require movement toward a goal.",
+        "translation": "توسعه و بهبود به حرکت به سوی هدف نیاز دارند.",
+        "topic": "work"
+      },
+      "difficult": {
+        "meaning": "دشوار",
+        "example": "It is difficult to speak directly and say exactly what you mean.",
+        "translation": "مستقیم حرف زدن و گفتن دقیق منظورتان دشوار است.",
+        "topic": "daily"
+      },
+      "exactly": {
+        "meaning": "دقیقاً",
+        "example": "It is difficult to speak directly and say exactly what you mean.",
+        "translation": "مستقیم حرف زدن و گفتن دقیق منظورتان دشوار است.",
+        "topic": "daily"
+      },
+      "directly": {
+        "meaning": "مستقیماً",
+        "example": "It is difficult to speak directly and say exactly what you mean.",
+        "translation": "مستقیم حرف زدن و گفتن دقیق منظورتان دشوار است.",
+        "topic": "daily"
+      },
+      "easier": {
+        "meaning": "آسان‌تر",
+        "example": "This bag is lighter and easier to carry than the heavy one.",
+        "translation": "این کیف از آن کیف سنگین سبک‌تر است و راحت‌تر حمل می‌شود.",
+        "topic": "daily"
+      },
+      "lighter": {
+        "meaning": "سبک‌تر",
+        "example": "This bag is lighter and easier to carry than the heavy one.",
+        "translation": "این کیف از آن کیف سنگین سبک‌تر است و راحت‌تر حمل می‌شود.",
+        "topic": "daily"
+      },
+      "heavy": {
+        "meaning": "سنگین",
+        "example": "This bag is lighter and easier to carry than the heavy one.",
+        "translation": "این کیف از آن کیف سنگین سبک‌تر است و راحت‌تر حمل می‌شود.",
+        "topic": "daily"
+      },
+      "eating": {
+        "meaning": "خوردن",
+        "example": "Eating well is good for the heart.",
+        "translation": "خوب غذا خوردن برای قلب مفید است.",
+        "topic": "health"
+      },
+      "heart": {
+        "meaning": "قلب",
+        "example": "Eating well is good for the heart.",
+        "translation": "خوب غذا خوردن برای قلب مفید است.",
+        "topic": "health"
+      },
+      "egypt": {
+        "meaning": "مصر",
+        "example": "The lesson mentions Egypt, Rome, and Lydia in present-day Turkey.",
+        "translation": "درس از مصر، رُم و لیدیه در ترکیهٔ امروزی نام می‌برد.",
+        "topic": "names"
+      },
+      "rome": {
+        "meaning": "رُم",
+        "example": "The lesson mentions Egypt, Rome, and Lydia in present-day Turkey.",
+        "translation": "درس از مصر، رُم و لیدیه در ترکیهٔ امروزی نام می‌برد.",
+        "topic": "names"
+      },
+      "lydia": {
+        "meaning": "لیدیه؛ سرزمین باستانی",
+        "example": "The lesson mentions Egypt, Rome, and Lydia in present-day Turkey.",
+        "translation": "درس از مصر، رُم و لیدیه در ترکیهٔ امروزی نام می‌برد.",
+        "topic": "names"
+      },
+      "turkey": {
+        "meaning": "ترکیه",
+        "example": "The lesson mentions Egypt, Rome, and Lydia in present-day Turkey.",
+        "translation": "درس از مصر، رُم و لیدیه در ترکیهٔ امروزی نام می‌برد.",
+        "topic": "names"
+      },
+      "electrum": {
+        "meaning": "الکتروم؛ آلیاژ طلا و نقره",
+        "example": "Electrum is a mixture of gold and silver.",
+        "translation": "الکتروم آلیاژی از طلا و نقره است.",
+        "topic": "nature"
+      },
+      "silver": {
+        "meaning": "نقره",
+        "example": "Electrum is a mixture of gold and silver.",
+        "translation": "الکتروم آلیاژی از طلا و نقره است.",
+        "topic": "nature"
+      },
+      "encouraging": {
+        "meaning": "تشویق کردن",
+        "example": "They are encouraging public transport instead of individual car use.",
+        "translation": "آن‌ها استفاده از حمل‌ونقل عمومی را به جای استفادهٔ انفرادی از خودرو تشویق می‌کنند.",
+        "topic": "society"
+      },
+      "transport": {
+        "meaning": "حمل‌ونقل",
+        "example": "They are encouraging public transport instead of individual car use.",
+        "translation": "آن‌ها استفاده از حمل‌ونقل عمومی را به جای استفادهٔ انفرادی از خودرو تشویق می‌کنند.",
+        "topic": "society"
+      },
+      "individual": {
+        "meaning": "انفرادی؛ فردی",
+        "example": "They are encouraging public transport instead of individual car use.",
+        "translation": "آن‌ها استفاده از حمل‌ونقل عمومی را به جای استفادهٔ انفرادی از خودرو تشویق می‌کنند.",
+        "topic": "society"
+      },
+      "end": {
+        "meaning": "پایان",
+        "example": "Thousands of workers will finish at the end of these months.",
+        "translation": "هزاران کارگر در پایان این ماه‌ها کارشان را تمام خواهند کرد.",
+        "topic": "work"
+      },
+      "months": {
+        "meaning": "ماه‌ها",
+        "example": "Thousands of workers will finish at the end of these months.",
+        "translation": "هزاران کارگر در پایان این ماه‌ها کارشان را تمام خواهند کرد.",
+        "topic": "work"
+      },
+      "thousands": {
+        "meaning": "هزاران",
+        "example": "Thousands of workers will finish at the end of these months.",
+        "translation": "هزاران کارگر در پایان این ماه‌ها کارشان را تمام خواهند کرد.",
+        "topic": "work"
+      },
+      "environment": {
+        "meaning": "محیط زیست",
+        "example": "We should protect the environment.",
+        "translation": "باید از محیط زیست محافظت کنیم.",
+        "topic": "nature"
+      },
+      "everyone": {
+        "meaning": "همه؛ هرکس",
+        "example": "Everyone knows the answer.",
+        "translation": "همه پاسخ را می‌دانند.",
+        "topic": "grammar"
+      },
+      "knows": {
+        "meaning": "می‌داند",
+        "example": "Everyone knows the answer.",
+        "translation": "همه پاسخ را می‌دانند.",
+        "topic": "grammar"
+      },
+      "exchange": {
+        "meaning": "مبادله کردن",
+        "example": "They traded goods and continued to exchange them through trade.",
+        "translation": "آن‌ها کالاها را مبادله می‌کردند و مبادله را از راه دادوستد ادامه می‌دادند.",
+        "topic": "banking"
+      },
+      "goods": {
+        "meaning": "کالاها",
+        "example": "They traded goods and continued to exchange them through trade.",
+        "translation": "آن‌ها کالاها را مبادله می‌کردند و مبادله را از راه دادوستد ادامه می‌دادند.",
+        "topic": "banking"
+      },
+      "trade": {
+        "meaning": "تجارت؛ دادوستد",
+        "example": "They traded goods and continued to exchange them through trade.",
+        "translation": "آن‌ها کالاها را مبادله می‌کردند و مبادله را از راه دادوستد ادامه می‌دادند.",
+        "topic": "banking"
+      },
+      "traded": {
+        "meaning": "مبادله می‌کردند",
+        "example": "They traded goods and continued to exchange them through trade.",
+        "translation": "آن‌ها کالاها را مبادله می‌کردند و مبادله را از راه دادوستد ادامه می‌دادند.",
+        "topic": "banking"
+      },
+      "farmer": {
+        "meaning": "کشاورز",
+        "example": "The farmer exchanged rice for a pot made by a potter.",
+        "translation": "کشاورز برنج را با دیگی که سفالگر ساخته بود عوض کرد.",
+        "topic": "work"
+      },
+      "rice": {
+        "meaning": "برنج",
+        "example": "The farmer exchanged rice for a pot made by a potter.",
+        "translation": "کشاورز برنج را با دیگی که سفالگر ساخته بود عوض کرد.",
+        "topic": "work"
+      },
+      "pot": {
+        "meaning": "دیگ؛ ظرف",
+        "example": "The farmer exchanged rice for a pot made by a potter.",
+        "translation": "کشاورز برنج را با دیگی که سفالگر ساخته بود عوض کرد.",
+        "topic": "work"
+      },
+      "potter": {
+        "meaning": "سفالگر",
+        "example": "The farmer exchanged rice for a pot made by a potter.",
+        "translation": "کشاورز برنج را با دیگی که سفالگر ساخته بود عوض کرد.",
+        "topic": "work"
+      },
+      "fill": {
+        "meaning": "پر کردن؛ در fill in: تکمیل کردن فرم",
+        "example": "Please fill in this form.",
+        "translation": "لطفاً این فرم را پر کنید.",
+        "topic": "work"
+      },
+      "happy": {
+        "meaning": "خوشحال",
+        "example": "I'm happy to see you.",
+        "translation": "از دیدنت خوشحالم.",
+        "topic": "daily"
+      },
+      "i'm": {
+        "meaning": "من هستم؛ صورت کوتاه I am",
+        "example": "I'm happy to see you.",
+        "translation": "از دیدنت خوشحالم.",
+        "topic": "daily"
+      },
+      "interesting": {
+        "meaning": "جالب",
+        "example": "This interesting invention is a nice gift.",
+        "translation": "این اختراع جالب هدیهٔ خوبی است.",
+        "topic": "daily"
+      },
+      "nice": {
+        "meaning": "خوب؛ دلپذیر",
+        "example": "This interesting invention is a nice gift.",
+        "translation": "این اختراع جالب هدیهٔ خوبی است.",
+        "topic": "daily"
+      },
+      "invention": {
+        "meaning": "اختراع",
+        "example": "This interesting invention is a nice gift.",
+        "translation": "این اختراع جالب هدیهٔ خوبی است.",
+        "topic": "daily"
+      },
+      "issuing": {
+        "meaning": "منتشر کردن؛ در مورد اسکناس، به گردش انداختن",
+        "example": "The bank began issuing notes that represented a promise to pay.",
+        "translation": "بانک شروع به انتشار اسکناس‌هایی کرد که نشان‌دهندهٔ وعدهٔ پرداخت بودند.",
+        "topic": "banking"
+      },
+      "represented": {
+        "meaning": "نشان‌دهنده بودند",
+        "example": "The bank began issuing notes that represented a promise to pay.",
+        "translation": "بانک شروع به انتشار اسکناس‌هایی کرد که نشان‌دهندهٔ وعدهٔ پرداخت بودند.",
+        "topic": "banking"
+      },
+      "promise": {
+        "meaning": "وعده",
+        "example": "The bank began issuing notes that represented a promise to pay.",
+        "translation": "بانک شروع به انتشار اسکناس‌هایی کرد که نشان‌دهندهٔ وعدهٔ پرداخت بودند.",
+        "topic": "banking"
+      },
+      "law": {
+        "meaning": "قانون",
+        "example": "The law requires that all children be in school.",
+        "translation": "قانون مقرر می‌کند که همهٔ کودکان در مدرسه باشند.",
+        "topic": "society"
+      },
+      "requires": {
+        "meaning": "الزام می‌کند؛ مقرر می‌کند",
+        "example": "The law requires that all children be in school.",
+        "translation": "قانون مقرر می‌کند که همهٔ کودکان در مدرسه باشند.",
+        "topic": "society"
+      },
+      "lining": {
+        "meaning": "آستر",
+        "example": "This coat has a soft lining.",
+        "translation": "این کت آستر نرمی دارد.",
+        "topic": "daily"
+      },
+      "location": {
+        "meaning": "مکان",
+        "example": "What is the location of the bank?",
+        "translation": "بانک در چه مکانی است؟",
+        "topic": "daily"
+      },
+      "theory": {
+        "meaning": "نظریه",
+        "example": "This theory explains the change.",
+        "translation": "این نظریه آن تغییر را توضیح می‌دهد.",
+        "topic": "education"
+      },
+      "track": {
+        "meaning": "مسیر؛ رد",
+        "example": "They are on the track of a solution.",
+        "translation": "آن‌ها در پی یافتن راه‌حلی هستند.",
+        "topic": "daily"
+      },
+      "long": {
+        "meaning": "طولانی",
+        "example": "Nowadays people mostly avoid long journeys.",
+        "translation": "امروزه مردم عمدتاً از سفرهای طولانی پرهیز می‌کنند.",
+        "topic": "daily"
+      },
+      "mostly": {
+        "meaning": "عمدتاً",
+        "example": "Nowadays people mostly avoid long journeys.",
+        "translation": "امروزه مردم عمدتاً از سفرهای طولانی پرهیز می‌کنند.",
+        "topic": "daily"
+      },
+      "nowadays": {
+        "meaning": "امروزه",
+        "example": "Nowadays people mostly avoid long journeys.",
+        "translation": "امروزه مردم عمدتاً از سفرهای طولانی پرهیز می‌کنند.",
+        "topic": "daily"
+      },
+      "pieces": {
+        "meaning": "قطعات",
+        "example": "She kept pieces of precious metal.",
+        "translation": "او قطعاتی از فلز گران‌بها را نگه داشت.",
+        "topic": "nature"
+      },
+      "precious": {
+        "meaning": "گران‌بها",
+        "example": "She kept pieces of precious metal.",
+        "translation": "او قطعاتی از فلز گران‌بها را نگه داشت.",
+        "topic": "nature"
+      },
+      "recently": {
+        "meaning": "اخیراً",
+        "example": "I remember what happened recently.",
+        "translation": "آنچه اخیراً رخ داد به یاد دارم.",
+        "topic": "daily"
+      },
+      "remember": {
+        "meaning": "به یاد داشتن",
+        "example": "I remember what happened recently.",
+        "translation": "آنچه اخیراً رخ داد به یاد دارم.",
+        "topic": "daily"
+      },
+      "replaced": {
+        "meaning": "جایگزین کرد",
+        "example": "The new method replaced one that required more time.",
+        "translation": "روش جدید جایگزین روشی شد که به زمان بیشتری نیاز داشت.",
+        "topic": "work"
+      },
+      "required": {
+        "meaning": "نیاز داشت؛ مستلزم بود",
+        "example": "The new method replaced one that required more time.",
+        "translation": "روش جدید جایگزین روشی شد که به زمان بیشتری نیاز داشت.",
+        "topic": "work"
+      },
+      "showed": {
+        "meaning": "نشان داد",
+        "example": "She showed us a chart showing what the report shows.",
+        "translation": "او نموداری به ما نشان داد که آنچه گزارش نشان می‌دهد را نمایش می‌داد.",
+        "topic": "education"
+      },
+      "showing": {
+        "meaning": "در حال نشان دادن",
+        "example": "She showed us a chart showing what the report shows.",
+        "translation": "او نموداری به ما نشان داد که آنچه گزارش نشان می‌دهد را نمایش می‌داد.",
+        "topic": "education"
+      },
+      "shows": {
+        "meaning": "نشان می‌دهد",
+        "example": "She showed us a chart showing what the report shows.",
+        "translation": "او نموداری به ما نشان داد که آنچه گزارش نشان می‌دهد را نمایش می‌داد.",
+        "topic": "education"
+      },
+      "societies": {
+        "meaning": "جوامع",
+        "example": "Societies depend on how people trust one another.",
+        "translation": "جوامع به شیوهٔ اعتماد مردم به یکدیگر وابسته‌اند.",
+        "topic": "society"
+      },
+      "trust": {
+        "meaning": "اعتماد کردن",
+        "example": "Societies depend on how people trust one another.",
+        "translation": "جوامع به شیوهٔ اعتماد مردم به یکدیگر وابسته‌اند.",
+        "topic": "society"
+      },
+      "started": {
+        "meaning": "شروع کردند",
+        "example": "They started a task that takes an hour.",
+        "translation": "آن‌ها کاری را شروع کردند که یک ساعت طول می‌کشد.",
+        "topic": "daily"
+      },
+      "takes": {
+        "meaning": "طول می‌کشد",
+        "example": "They started a task that takes an hour.",
+        "translation": "آن‌ها کاری را شروع کردند که یک ساعت طول می‌کشد.",
+        "topic": "daily"
+      },
+      "useless": {
+        "meaning": "بی‌فایده",
+        "example": "This broken tool is useless.",
+        "translation": "این ابزار خراب بی‌فایده است.",
+        "topic": "daily"
+      },
+      "sell": {
+        "meaning": "فروختن",
+        "example": "They sell fresh rice.",
+        "translation": "آن‌ها برنج تازه می‌فروشند.",
+        "topic": "banking"
+      },
+      "played": {
+        "meaning": "ایفا کرده است؛ در play a role",
+        "example": "Education has played a key role in my life.",
+        "translation": "آموزش نقش مهمی در زندگی من ایفا کرده است.",
+        "topic": "society"
+      },
+      "role": {
+        "meaning": "نقش",
+        "example": "Education has played a key role in my life.",
+        "translation": "آموزش نقش مهمی در زندگی من ایفا کرده است.",
+        "topic": "society"
+      },
+      "forms": {
+        "meaning": "شکل‌ها؛ انواع",
+        "example": "We use different forms of money.",
+        "translation": "ما از انواع مختلف پول استفاده می‌کنیم.",
+        "topic": "banking"
+      },
+      "paper": {
+        "meaning": "کاغذی؛ در paper money",
+        "example": "Paper money is easy to carry.",
+        "translation": "حمل پول کاغذی آسان است.",
+        "topic": "banking"
+      },
+      "money": {
+        "meaning": "پول",
+        "example": "Paper money is easy to carry.",
+        "translation": "حمل پول کاغذی آسان است.",
+        "topic": "banking"
+      },
+      "access": {
+        "meaning": "دسترسی پیدا کردن",
+        "example": "You can access the file online.",
+        "translation": "می‌توانید به صورت برخط به فایل دسترسی پیدا کنید.",
+        "topic": "technology"
+      },
+      "customers": {
+        "meaning": "مشتریان",
+        "example": "Banks offer customers cards and online transfers.",
+        "translation": "بانک‌ها به مشتریان کارت و انتقال برخط ارائه می‌کنند.",
+        "topic": "banking"
+      },
+      "banks": {
+        "meaning": "بانک‌ها",
+        "example": "Banks offer customers cards and online transfers.",
+        "translation": "بانک‌ها به مشتریان کارت و انتقال برخط ارائه می‌کنند.",
+        "topic": "banking"
+      },
+      "cards": {
+        "meaning": "کارت‌ها",
+        "example": "Banks offer customers cards and online transfers.",
+        "translation": "بانک‌ها به مشتریان کارت و انتقال برخط ارائه می‌کنند.",
+        "topic": "banking"
+      },
+      "transfers": {
+        "meaning": "انتقال‌ها؛ حواله‌ها",
+        "example": "Banks offer customers cards and online transfers.",
+        "translation": "بانک‌ها به مشتریان کارت و انتقال برخط ارائه می‌کنند.",
+        "topic": "banking"
+      },
+      "announced": {
+        "meaning": "اعلام کرد",
+        "example": "The police announced the news.",
+        "translation": "پلیس خبر را اعلام کرد.",
+        "topic": "society"
+      },
+      "offered": {
+        "meaning": "پیشنهاد شده بود؛ شکل سوم offer",
+        "example": "They offered reasonable terms.",
+        "translation": "آن‌ها شرایط معقولی پیشنهاد کردند.",
+        "topic": "society"
+      },
+      "shown": {
+        "meaning": "نشان داده؛ شکل سوم show",
+        "example": "She has shown great courage.",
+        "translation": "او شجاعت زیادی نشان داده است.",
+        "topic": "work"
+      },
+      "hurts": {
+        "meaning": "درد می‌کند",
+        "example": "My throat hurts today.",
+        "translation": "امروز گلویم درد می‌کند.",
+        "topic": "health"
+      },
+      "invented": {
+        "meaning": "اختراع کرد",
+        "example": "She invented a new tool.",
+        "translation": "او ابزار جدیدی اختراع کرد.",
+        "topic": "technology"
+      },
+      "experiments": {
+        "meaning": "آزمایش‌ها",
+        "example": "They did several experiments.",
+        "translation": "آن‌ها چند آزمایش انجام دادند.",
+        "topic": "education"
+      },
+      "store": {
+        "meaning": "ذخیره کردن؛ نگهداری کردن",
+        "example": "We store value in different ways.",
+        "translation": "ارزش را به روش‌های مختلف نگهداری می‌کنیم.",
+        "topic": "banking"
+      },
+      "made": {
+        "meaning": "ساختند؛ ساخته‌شده",
+        "example": "They made a pot from clay.",
+        "translation": "آن‌ها از گل یک دیگ ساختند.",
+        "topic": "daily"
+      },
+      "needed": {
+        "meaning": "نیاز داشتند",
+        "example": "They needed more time.",
+        "translation": "آن‌ها به زمان بیشتری نیاز داشتند.",
+        "topic": "daily"
+      },
+      "on": {
+        "meaning": "بر؛ روی؛ در ترکیب تابع معنای کل عبارت",
+        "example": "The book is on the table in the room.",
+        "translation": "کتاب روی میز در اتاق است.",
+        "topic": "grammar"
+      },
+      "in": {
+        "meaning": "در؛ در ترکیب تابع معنای کل عبارت",
+        "example": "The book is on the table in the room.",
+        "translation": "کتاب روی میز در اتاق است.",
+        "topic": "grammar"
+      },
+      "cold": {
+        "meaning": "سرماخوردگی؛ در cold medicine نه سرد",
+        "example": "I need some cold medicine.",
+        "translation": "به مقداری داروی سرماخوردگی نیاز دارم."
+      }
+    },
+    "rules": [
+      {
+        "phrase": "play a role",
+        "values": {
+          "play": "نقش ایفا کردن؛ در play a role"
+        },
+        "example": "Schools play a role in society.",
+        "translation": "مدرسه‌ها در جامعه نقش ایفا می‌کنند."
+      },
+      {
+        "phrase": "has always played",
+        "values": {
+          "has": "فعل کمکیِ حال کامل؛ نقش داشتن تا امروز",
+          "played": "ایفا کرده است؛ در played ... role"
+        },
+        "example": "Money has always played a role in trade.",
+        "translation": "پول همیشه در تجارت نقش داشته است."
+      },
+      {
+        "phrase": "made trade faster",
+        "values": {
+          "made": "باعث شد؛ در make + مفعول + صفت"
+        },
+        "example": "Coins made trade easier.",
+        "translation": "سکه‌ها تجارت را آسان‌تر کردند."
+      },
+      {
+        "phrase": "made it easier",
+        "values": {
+          "made": "آسان‌تر کرد؛ ساخت سببی با صفت",
+          "it": "ضمیرِ پیش‌انداز؛ به کارِ بیان‌شده در ادامه اشاره دارد"
+        },
+        "example": "Cards made it easier to pay.",
+        "translation": "کارت‌ها پرداخت را آسان‌تر کردند."
+      },
+      {
+        "phrase": "have been made",
+        "values": {
+          "made": "ارائه شده؛ در make recommendations",
+          "been": "جزئی از حال کامل مجهول؛ همراه made یعنی ارائه شده‌اند"
+        },
+        "example": "New recommendations have been made.",
+        "translation": "توصیه‌های جدیدی ارائه شده‌اند."
+      },
+      {
+        "phrase": "been made",
+        "values": {
+          "made": "ارائه شده؛ دربارهٔ توصیه‌ها"
+        },
+        "example": "Several recommendations have been made.",
+        "translation": "چند توصیه ارائه شده است.",
+        "numbers": [
+          42
+        ]
+      },
+      {
+        "phrase": "give up",
+        "values": {
+          "give": "دست کشیدن؛ در give up",
+          "up": "جزئی از give up به معنی دست کشیدن"
+        },
+        "example": "Do not give up.",
+        "translation": "تسلیم نشوید."
+      },
+      {
+        "phrase": "get to know",
+        "values": {
+          "get": "آشنا شدن؛ در get to know",
+          "to": "جزئی از get to know؛ مستقل ترجمه نمی‌شود",
+          "know": "شناختن؛ آشنا شدن"
+        },
+        "example": "We want to get to know you.",
+        "translation": "می‌خواهیم با شما آشنا شویم."
+      },
+      {
+        "phrase": "one another",
+        "values": {
+          "one": "یکدیگر؛ جزئی از one another",
+          "another": "یکدیگر؛ جزئی از one another"
+        },
+        "example": "They trust one another.",
+        "translation": "آن‌ها به یکدیگر اعتماد دارند."
+      },
+      {
+        "phrase": "have some cold",
+        "values": {
+          "have": "گرفتن؛ در درخواست دارو"
+        },
+        "example": "Can I have some cold medicine?",
+        "translation": "می‌توانم مقداری داروی سرماخوردگی بگیرم؟"
+      },
+      {
+        "phrase": "fill in",
+        "values": {
+          "fill": "پر کردن؛ تکمیل فرم",
+          "in": "جزئی از fill in؛ یعنی تکمیل کردن"
+        },
+        "example": "Please fill in your name.",
+        "translation": "لطفاً نامتان را وارد کنید."
+      },
+      {
+        "phrase": "tax return",
+        "values": {
+          "tax": "مالیاتی؛ در tax return",
+          "return": "اظهارنامه؛ اینجا به معنی بازگشت نیست"
+        },
+        "example": "Please fill in your tax return.",
+        "translation": "لطفاً اظهارنامهٔ مالیاتی‌تان را پر کنید."
+      },
+      {
+        "phrase": "tax declaration",
+        "values": {
+          "tax": "مالیاتی",
+          "declaration": "اظهارنامهٔ مالیاتی"
+        },
+        "example": "She submitted her tax declaration.",
+        "translation": "او اظهارنامهٔ مالیاتی‌اش را تسلیم کرد."
+      },
+      {
+        "phrase": "pay attention to",
+        "values": {
+          "pay": "توجه کردن؛ در pay attention to",
+          "to": "به؛ حرف اضافهٔ ترکیب توجه کردن به"
+        },
+        "example": "Please pay attention to the road.",
+        "translation": "لطفاً به جاده توجه کنید."
+      },
+      {
+        "phrase": "paying more",
+        "values": {
+          "paying": "توجه می‌کنند؛ در paying more attention"
+        },
+        "example": "They are paying more attention to safety.",
+        "translation": "آن‌ها بیشتر به ایمنی توجه می‌کنند.",
+        "numbers": [
+          55
+        ]
+      },
+      {
+        "phrase": "to environment",
+        "values": {
+          "to": "به؛ در pay attention to"
+        },
+        "example": "Pay attention to the environment.",
+        "translation": "به محیط زیست توجه کنید."
+      },
+      {
+        "phrase": "to the environment",
+        "values": {
+          "to": "به؛ حرف اضافهٔ توجه کردن به"
+        },
+        "example": "Pay attention to the environment.",
+        "translation": "به محیط زیست توجه کنید."
+      },
+      {
+        "phrase": "on their value",
+        "values": {
+          "on": "بر سر؛ در agree on"
+        },
+        "example": "They agreed on the price.",
+        "translation": "آن‌ها بر سر قیمت توافق کردند."
+      },
+      {
+        "phrase": "on the",
+        "values": {
+          "on": "در؛ جزئی از on the track of به معنی در پیِ"
+        },
+        "example": "They are on the track of an answer.",
+        "translation": "آن‌ها در پی یافتن پاسخی هستند.",
+        "numbers": [
+          48
+        ]
+      },
+      {
+        "phrase": "for a pot",
+        "values": {
+          "for": "در ازای؛ برای مبادله"
+        },
+        "example": "He exchanged rice for a pot.",
+        "translation": "او برنج را با یک دیگ مبادله کرد."
+      },
+      {
+        "phrase": "to pay",
+        "values": {
+          "to": "نشانهٔ مصدر؛ پرداخت کردن"
+        },
+        "example": "She promised to pay tomorrow.",
+        "translation": "او وعده داد فردا پرداخت کند."
+      },
+      {
+        "phrase": "such as",
+        "values": {
+          "such": "مانند؛ جزئی از such as",
+          "as": "مانند؛ برای آوردن مثال"
+        },
+        "example": "Metals such as gold have value.",
+        "translation": "فلزهایی مانند طلا ارزش دارند."
+      },
+      {
+        "phrase": "even if",
+        "values": {
+          "even": "حتی؛ تأکید بر شرط",
+          "if": "اگر؛ در شرط امتیازی even if"
+        },
+        "example": "I will go even if it rains.",
+        "translation": "حتی اگر باران ببارد می‌روم."
+      },
+      {
+        "phrase": "so happy",
+        "values": {
+          "so": "خیلی؛ نشان‌دهندهٔ شدت"
+        },
+        "example": "I am so happy today.",
+        "translation": "امروز خیلی خوشحالم."
+      },
+      {
+        "phrase": "at last",
+        "values": {
+          "at": "جزئی از at last به معنی سرانجام",
+          "last": "سرانجام؛ جزئی از at last"
+        },
+        "example": "At last we arrived.",
+        "translation": "سرانجام رسیدیم."
+      },
+      {
+        "phrase": "in time",
+        "values": {
+          "in": "با گذشت زمان؛ جزئی از in time",
+          "time": "زمان؛ در in time یعنی به‌تدریج"
+        },
+        "example": "In time, new banks appeared.",
+        "translation": "به‌تدریج بانک‌های جدید پدید آمدند."
+      },
+      {
+        "phrase": "longer used",
+        "values": {
+          "longer": "دیگر؛ با no یعنی دیگر نه"
+        },
+        "example": "This coin is no longer used.",
+        "translation": "این سکه دیگر استفاده نمی‌شود."
+      },
+      {
+        "phrase": "made of",
+        "values": {
+          "made": "ساخته‌شده؛ دربارهٔ جنس سکه",
+          "of": "از؛ بیان مادهٔ سازنده"
+        },
+        "example": "The ring is made of gold.",
+        "translation": "انگشتر از طلا ساخته شده است."
+      },
+      {
+        "phrase": "made by",
+        "values": {
+          "made": "ساخته‌شده",
+          "by": "توسط؛ انجام‌دهندهٔ ساخت"
+        },
+        "example": "This pot was made by Ali.",
+        "translation": "این دیگ را علی ساخته است."
+      },
+      {
+        "phrase": "in an entire career",
+        "values": {
+          "in": "در طول؛ بازهٔ دوران کاری"
+        },
+        "example": "She achieved a lot in an entire career.",
+        "translation": "او در طول دوران کاری‌اش دستاوردهای زیادی داشت."
+      },
+      {
+        "phrase": "an online",
+        "values": {
+          "an": "حرف تعریف پیش از اسم؛ انتخابش با صدای آغازین online است"
+        },
+        "example": "She uses an online database.",
+        "translation": "او از یک پایگاه دادهٔ برخط استفاده می‌کند."
+      },
+      {
+        "phrase": "has shown",
+        "values": {
+          "has": "فعل کمکیِ حال کامل؛ همراه shown یعنی نشان داده است"
+        },
+        "example": "She has shown courage.",
+        "translation": "او شجاعت نشان داده است."
+      },
+      {
+        "phrase": "has become",
+        "values": {
+          "has": "فعل کمکیِ حال کامل؛ همراه become یعنی شده است"
+        },
+        "example": "Money has become digital.",
+        "translation": "پول دیجیتال شده است."
+      },
+      {
+        "phrase": "have",
+        "values": {
+          "have": "فعل کمکیِ حال کامل در ساخت مجهول"
+        },
+        "example": "New rules have been made.",
+        "translation": "قواعد جدیدی وضع شده‌اند.",
+        "numbers": [
+          42
+        ]
+      },
+      {
+        "phrase": "made",
+        "values": {
+          "made": "ارائه‌شده؛ شکل سوم make در make recommendations"
+        },
+        "example": "Recommendations have been made.",
+        "translation": "توصیه‌هایی ارائه شده‌اند.",
+        "numbers": [
+          42
+        ]
+      },
+      {
+        "phrase": "making",
+        "values": {
+          "making": "ارائه کردن؛ در make recommendations"
+        },
+        "example": "They have been making recommendations.",
+        "translation": "آن‌ها مشغول ارائهٔ توصیه‌ها بوده‌اند.",
+        "numbers": [
+          42
+        ]
+      },
+      {
+        "phrase": "make",
+        "values": {
+          "make": "ارائه کردن؛ در make recommendations"
+        },
+        "example": "They make recommendations.",
+        "translation": "آن‌ها توصیه‌هایی ارائه می‌کنند.",
+        "numbers": [
+          42
+        ]
+      },
+      {
+        "phrase": "do",
+        "values": {
+          "do": "نشان می‌دهند؛ جانشین فعل show در مقایسه"
+        },
+        "example": "She works harder than most people do.",
+        "translation": "او از بیشتر مردم سخت‌تر کار می‌کند.",
+        "numbers": [
+          41
+        ]
+      },
+      {
+        "phrase": "done",
+        "values": {
+          "done": "انجام داده‌اند؛ در مقایسه جانشین show می‌شود"
+        },
+        "example": "I have done more work than they have done.",
+        "translation": "من بیش از آنچه آن‌ها انجام داده‌اند کار کرده‌ام.",
+        "numbers": [
+          41
+        ]
+      },
+      {
+        "phrase": "did a lot",
+        "values": {
+          "did": "انجام داد؛ فعل اصلی در do experiments"
+        },
+        "example": "She did a lot of experiments.",
+        "translation": "او آزمایش‌های زیادی انجام داد."
+      },
+      {
+        "phrase": "did not have",
+        "values": {
+          "did": "فعل کمکیِ منفیِ گذشته؛ مستقل ترجمه نمی‌شود",
+          "have": "داشتن؛ فعل اصلی پس از did"
+        },
+        "example": "They did not have coins.",
+        "translation": "آن‌ها سکه نداشتند."
+      },
+      {
+        "phrase": "to paper money",
+        "values": {
+          "to": "به؛ در prefer ... to ... یعنی ترجیح دادن چیزی به چیز دیگر"
+        },
+        "example": "I prefer coins to paper money.",
+        "translation": "من سکه را به پول کاغذی ترجیح می‌دهم."
+      },
+      {
+        "phrase": "the time we had",
+        "values": {
+          "had": "داشتیم؛ اشاره به فرصت موجود در گذشته"
+        },
+        "example": "We used the time we had.",
+        "translation": "از زمانی که داشتیم استفاده کردیم."
+      },
+      {
+        "phrase": "had been able",
+        "values": {
+          "had": "فعل کمکی گذشتهٔ کامل؛ توانسته بودیم"
+        },
+        "example": "We had been able to meet.",
+        "translation": "توانسته بودیم ملاقات کنیم."
+      },
+      {
+        "phrase": "been able",
+        "values": {
+          "been": "شکل سوم be؛ در have been able یعنی توانسته‌اند"
+        },
+        "example": "They have been able to help.",
+        "translation": "آن‌ها توانسته‌اند کمک کنند."
+      }
+    ]
+  }
+}

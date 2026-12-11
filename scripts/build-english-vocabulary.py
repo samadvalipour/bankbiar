@@ -16,6 +16,23 @@ for line in (SOURCE/'glossary.txt').read_text().splitlines():
 examples=[]
 for line in (SOURCE/'examples.txt').read_text().splitlines():
  en,fa=line.split('|');examples.append({'en':en,'fa':fa,'words':{key(t[0]) for t in TOKEN.finditer(en)}})
+overrides_path=SOURCE/'context-overrides.json'
+CONTEXT_OVERRIDES=json.loads(overrides_path.read_text()) if overrides_path.exists() else {}
+
+def contextual_override(exam,question,scope,text,match,sense,en,fa):
+ config=CONTEXT_OVERRIDES.get(exam)
+ if not config:return sense,en,fa
+ word=key(match[0]);entry=config['entries'].get(word)
+ if entry:sense,en,fa=entry['meaning'],entry['example'],entry['translation']
+ low=text.lower().replace('’',"'")
+ for rule in config['rules']:
+  if word not in rule['values']:continue
+  if rule.get('numbers') and question['number'] not in rule['numbers']:continue
+  if rule.get('fields') and scope not in rule['fields']:continue
+  for phrase in re.finditer(r'\b'+re.escape(rule['phrase']).replace(r'\ ',r'\s+')+r'\b',low):
+   if phrase.start()<=match.start()<phrase.end():
+    sense,en,fa=rule['values'][word],rule['example'],rule['translation']
+ return sense,en,fa
 # Context-specific senses. Options remain labelled as options, not as completed sentences.
 specific={
 'build':'ساختن','built':'ساخته شد؛ شکل گذشته و سوم build','building':'ساختمان','complete':'کامل','completely':'به طور کامل','completes':'کامل می‌کند','cause':'علت','caused':'ایجادشده؛ باعث‌شده','causes':'علت‌ها','cover':'پوشش دادن؛ تأمین کردن','covering':'پوشش','develop':'شکل گرفتن؛ رشد کردن','developed':'پرورش داد','deposit':'سپرده‌گذاری کردن','depositing':'سپرده‌گذاری کردن','deposits':'سپرده‌ها','do':'فعل کمکی یا انجام دادن','does':'فعل کمکی حال ساده برای فاعل مفرد','doing':'انجام دادن','done':'انجام داده؛ شکل سوم do','falls':'افت می‌کند','form':'تشکیل دادن','forms':'فرم‌ها','frequent':'مکرر','frequents':'مرتب به جایی می‌رود','lives':'جان‌ها؛ زندگی‌ها','live':'زندگی کردن','living':'زنده؛ در حال زندگی','meaning':'معنی','meanings':'معنی‌ها','means':'یعنی؛ معنی می‌دهد','mine':'مال من','needed':'مورد نیاز','needs':'نیاز دارد','off':'جدا؛ خاموش در ترکیب مربوط','pay':'پرداخت کردن','paying':'پرداخت کردن','pays':'پرداخت می‌کند','running':'دویدن','runs':'اداره می‌کند','separate':'جدا کردن','separately':'به صورت جداگانه','separating':'جدا شدن','structure':'ساختار','structured':'ساختاربندی‌شده','study':'مطالعه','studying':'تحصیل کردن','subject':'اسم یا موضوع مورد بحث','subjects':'موضوع‌ها','the':'حرف تعریف معین؛ به اسم مشخص بعد از خود اشاره می‌کند','time':'زمان','times':'بار؛ مرتبه','visit':'بازدید کردن','visiting':'مراجعه کردن','visitors':'بازدیدکنندگان','week':'هفته','weeks':'هفته‌ها','weekend':'آخرهفته','weekends':'آخرهفته‌ها','woman':'زن','women':'زنان','work':'کار کردن','working':'شاغل','workers':'کارگران','works':'کار می‌کند','written':'نوشته‌شده','writing':'نوشتن','mean':'معنی دادن','charge':'هزینهٔ برداشت‌شده از حساب','charges':'هزینه‌های برداشت‌شده از حساب','account':'حساب بانکی','bank':'بانک','light':'نور','material':'مطالب آموزشی','cold':'سرد','support':'حمایت کردن','that':'که؛ ضمیر یا حرف ربط، بسته به ساخت','which':'کدام؛ یا ضمیر موصولی برای چیزها','who':'که؛ ضمیر موصولی برای اشخاص','by':'توسط','on':'روی؛ در ترکیب فعلی تابع آن ترکیب است','as':'به عنوان','to':'نشانهٔ مصدر یا حرف اضافه، متناسب با عبارت','for':'برای','of':'ـِ؛ رابطهٔ وابستگی میان اسم‌ها','in':'در','at':'در؛ اشاره به زمان یا مکان مشخص','over':'بالای؛ بیش از','up':'بخشی از فعل چندکلمه‌ای؛ معنی به کل ترکیب وابسته است','get':'گرفتن','got':'گرفت','good':'خوب','find':'متوجه شدن؛ یافتن','kind':'مهربان','play':'پخش شدن یا نواختن','playing':'پخش می‌شود؛ در حال پخش','plays':'پخش می‌شود','played':'پخش کرده است','travel':'سفر کردن','passed':'قبول شد','pass':'قبول شدن','shot':'در shot down: ردشده','functions':'کارکردها','object':'چیز یا پدیدهٔ مورد توصیف','state':'بیان کردن','they':'آن‌ها','it':'آن؛ ضمیر اشاره به موضوع جمله','there':'در ساخت there is/are: بیان وجود داشتن','those':'آن‌ها؛ آن موارد','this':'این','these':'این‌ها؛ این موارد','then':'سپس','such':'چنین؛ با درجهٔ شدت در ساخت such ... that','so':'بنابراین؛ یا آن‌قدر در ساخت so ... that','too':'بیش از حد','any':'هر؛ هرگونه','some':'مقداری؛ چند','anywhere':'هرجا','many':'بسیاری','more':'بیشتر','most':'بیشترِ؛ بیشترین','all':'همه','once':'یک بار','ever':'تاکنون','where':'کجا','when':'وقتی','what':'چه؛ آنچه','how':'چگونه','while':'درحالی‌که','into':'به داخل','from':'از','with':'با','through':'از میان؛ از طریق','under':'زیر','out':'بیرون','down':'پایین','only':'فقط','farhad':'فرهاد؛ نام گویندهٔ گفتگو','b':'نشانهٔ گویندهٔ دوم گفتگو','a':'یک؛ حرف تعریف نامعین','s':'پسوند صرفی یا ملکی در متن','percent':'درصد'
@@ -265,7 +282,11 @@ def build():
      words=[]
      for m in matches(text):
       word=m[0];w=key(word);assert w in gloss,(entry['id'],question['number'],w)
-      sense=meaning(word,scope,text,m,entry['id'],question);en,fa=choose_example(w,text,sense)
+      sense=meaning(word,scope,text,m,entry['id'],question)
+      authored=CONTEXT_OVERRIDES.get(entry['id'],{}).get('entries',{}).get(w)
+      if authored:en,fa=authored['example'],authored['translation']
+      else:en,fa=choose_example(w,text,sense)
+      sense,en,fa=contextual_override(entry['id'],question,scope,text,m,sense,en,fa)
       note=''
       if w in ['concerb','calture','aps','dose']:note='این شکل در منبع آمده است؛ خطای تایپی یا شکل نامعمول آن در معنی توضیح داده شده است.'
       if w=='meed':note='meed واژه‌ای کهن به معنی پاداش است؛ در عبارت meat and meed متن احتمالاً معیوب است و معنی بافتی قطعی ندارد.';sense='در عبارت معیوب meat and meed معنی قطعی قابل تعیین نیست؛ معنی لغوی meed «پاداش» است.'

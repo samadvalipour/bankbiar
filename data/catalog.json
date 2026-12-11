@@ -96,5 +96,14 @@
     "bookletType": "general",
     "file": "data/exams/refah-1404-general.json",
     "organizer": "ایران آزمون"
+  },
+  {
+    "id": "mehr-iran-1404-general",
+    "bank": "بانک قرض‌الحسنه مهر ایران",
+    "title": "آزمون استخدامی بانک مهر ایران",
+    "year": 1404,
+    "bookletType": "general",
+    "organizer": "ایران آزمون",
+    "file": "data/exams/mehr-iran-1404-general.json"
   }
 ]

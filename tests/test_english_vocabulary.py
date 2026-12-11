@@ -12,7 +12,9 @@ spec.loader.exec_module(vocabulary)
 class VocabularyTests(unittest.TestCase):
     def test_complete_occurrence_coverage_and_no_merging(self):
         manifest = json.loads((ROOT / 'data/english/manifest.json').read_text())
-        self.assertEqual(len(manifest['exams']), 9)
+        catalog=json.loads((ROOT / 'data/catalog.json').read_text())
+        expected={entry['id'] for entry in catalog if not entry['id'].startswith('demo-') and any(s['id']=='english' for s in json.loads((ROOT/entry['file']).read_text())['subjects'])}
+        self.assertEqual({e['examId'] for e in manifest['exams']}, expected)
         questions = words = 0
         for entry in manifest['exams']:
             data = json.loads((ROOT / entry['file']).read_text())
@@ -31,8 +33,19 @@ class VocabularyTests(unittest.TestCase):
                     count += len(matches)
             self.assertEqual(count, entry['words'])
             words += count
-        self.assertEqual(questions, 144)
-        self.assertEqual(words, 9583)
+        self.assertEqual(questions, sum(e['questions'] for e in manifest['exams']))
+        self.assertEqual(words, sum(e['words'] for e in manifest['exams']))
+
+    def test_mehr_context_is_occurrence_specific(self):
+        data=json.loads((ROOT/'data/english/mehr-iran-1404-general.json').read_text())
+        def word(number,field,token):
+            return next(w for w in data['questions'][f'mehr-iran-1404-q{number:03}']['fields'][field]['words'] if w['word'].lower()==token)
+        self.assertIn('سرماخوردگی',word(51,'text','cold')['meaning'])
+        self.assertIn('اظهارنامه',word(52,'options.0','return')['meaning'])
+        self.assertIn('ارائه',word(42,'options.0','made')['meaning'])
+        self.assertIn('ساخت',word(56,'text','made')['meaning'])
+        self.assertIn('کمکی',word(41,'options.1','has')['meaning'])
+        self.assertIn('ایفا',word(56,'text','played')['meaning'])
 
     def test_senses_are_attached_to_the_actual_occurrence(self):
         data = json.loads((ROOT / 'data/english/sina-1404-general.json').read_text())

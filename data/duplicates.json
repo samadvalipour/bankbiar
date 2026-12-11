@@ -201,6 +201,106 @@
           "text": "وظیفه اصلی بانک مرکزی جمهوری اسلامی ایران چیست؟"
         }
       ]
+    },
+    {
+      "id": "4827461dcb484c65",
+      "occurrences": [
+        {
+          "examId": "sina-1404-general",
+          "questionId": "sina-1404-english-092",
+          "bank": "بانک سینا",
+          "title": "آزمون استخدامی بانک سینا ـ بانکدار شعب",
+          "year": 1404,
+          "subjectTitle": "زبان انگلیسی عمومی",
+          "number": 92,
+          "text": "My throat hurts, and I have a fever. Can I have some cold .......... ?"
+        },
+        {
+          "examId": "mehr-iran-1404-general",
+          "questionId": "mehr-iran-1404-q051",
+          "bank": "بانک قرض‌الحسنه مهر ایران",
+          "title": "آزمون استخدامی بانک مهر ایران",
+          "year": 1404,
+          "subjectTitle": "زبان انگلیسی",
+          "number": 51,
+          "text": "My throat hurts, and I have a fever. Can I have some cold .........?"
+        }
+      ]
+    },
+    {
+      "id": "108951e0939d49ad",
+      "occurrences": [
+        {
+          "examId": "sina-1404-general",
+          "questionId": "sina-1404-english-093",
+          "bank": "بانک سینا",
+          "title": "آزمون استخدامی بانک سینا ـ بانکدار شعب",
+          "year": 1404,
+          "subjectTitle": "زبان انگلیسی عمومی",
+          "number": 93,
+          "text": "Edison did a lot experiments and at last .......... the first light bulb."
+        },
+        {
+          "examId": "mehr-iran-1404-general",
+          "questionId": "mehr-iran-1404-q053",
+          "bank": "بانک قرض‌الحسنه مهر ایران",
+          "title": "آزمون استخدامی بانک مهر ایران",
+          "year": 1404,
+          "subjectTitle": "زبان انگلیسی",
+          "number": 53,
+          "text": "Edison did a lot experiments and at last ............ the first light bulb."
+        }
+      ]
+    },
+    {
+      "id": "d27eddf23cd687e1",
+      "occurrences": [
+        {
+          "examId": "sina-1405-general",
+          "questionId": "sina-1405-icdl-064",
+          "bank": "بانک سینا",
+          "title": "آزمون استخدامی بانک سینا ـ بانکدار شعب",
+          "year": 1405,
+          "subjectTitle": "مهارت‌های هفتگانه کامپیوتر (ICDL)",
+          "number": 64,
+          "text": "کدام گزینه اندازه جدول را با اندازه متن تنظیم می‌کند؟"
+        },
+        {
+          "examId": "mehr-iran-1404-general",
+          "questionId": "mehr-iran-1404-q037",
+          "bank": "بانک قرض‌الحسنه مهر ایران",
+          "title": "آزمون استخدامی بانک مهر ایران",
+          "year": 1404,
+          "subjectTitle": "دانش عمومی کامپیوتر (ICDL)",
+          "number": 37,
+          "text": "کدام گزینه اندازهٔ جدول را با اندازهٔ متن تنظیم می‌کند؟"
+        }
+      ]
+    },
+    {
+      "id": "ca26fa4ad03eabbf",
+      "occurrences": [
+        {
+          "examId": "refah-1404-general",
+          "questionId": "refah-1404-q054",
+          "bank": "بانک رفاه کارگران",
+          "title": "آزمون استخدامی بانک رفاه ـ بانکدار شعب",
+          "year": 1404,
+          "subjectTitle": "کامپیوتر",
+          "number": 54,
+          "text": "در کدام حالت ماشین‌حساب ویندوز می‌توان محاسبات ریاضی پیشرفته مانند جذر، توان، لگاریتم و توابع نمایی را انجام داد؟"
+        },
+        {
+          "examId": "mehr-iran-1404-general",
+          "questionId": "mehr-iran-1404-q025",
+          "bank": "بانک قرض‌الحسنه مهر ایران",
+          "title": "آزمون استخدامی بانک مهر ایران",
+          "year": 1404,
+          "subjectTitle": "دانش عمومی کامپیوتر (ICDL)",
+          "number": 25,
+          "text": "در کدام حالت ماشین‌حساب ویندوز می‌توان محاسبات ریاضی پیشرفته مانند جذر، توان، لگاریتم و توابع نمایی را انجام داد؟"
+        }
+      ]
     }
   ]
 }

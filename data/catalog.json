@@ -105,5 +105,14 @@
     "bookletType": "general",
     "organizer": "ایران آزمون",
     "file": "data/exams/mehr-iran-1404-general.json"
+  },
+  {
+    "id": "mehr-iran-1403-general",
+    "bank": "بانک قرض‌الحسنه مهر ایران",
+    "title": "آزمون استخدامی بانک مهر ایران",
+    "year": 1403,
+    "bookletType": "general",
+    "organizer": "ایران آزمون",
+    "file": "data/exams/mehr-iran-1403-general.json"
   }
 ]

@@ -53,6 +53,13 @@ class WordBankTests(unittest.TestCase):
         for usage in cold['usages']:
             sense = cold['senses'][usage['sense']]
             self.assertEqual('health' in usage['topics'], 'سرماخوردگی' in sense)
+        air=self.words['air']
+        uses=[u for u in air['usages'] if u['examId']=='mehr-iran-1403-general' and u['field']=='text']
+        ordinary=[u for u in uses if u['questionId']=='mehr-iran-1403-q047']
+        military=[u for u in uses if u['questionId']=='mehr-iran-1403-q048']
+        self.assertTrue(ordinary and military)
+        self.assertTrue(all('nature' in u['topics'] for u in ordinary))
+        self.assertTrue(all('society' in u['topics'] for u in military))
 
 
 if __name__ == '__main__':

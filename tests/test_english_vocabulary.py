@@ -60,6 +60,16 @@ class VocabularyTests(unittest.TestCase):
     def test_resource_urls_are_not_dictionary_words(self):
         self.assertEqual([m[0] for m in vocabulary.matches('Use this link: https://example.com/a.pdf')], ['Use', 'this', 'link'])
 
+    def test_mehr1403_phrases_preserve_context(self):
+        data=json.loads((ROOT/'data/english/mehr-iran-1403-general.json').read_text())
+        def words(number,field,token):
+            return [w for w in data['questions'][f'mehr-iran-1403-q{number:03}']['fields'][field]['words'] if w['word'].lower()==token]
+        self.assertIn('تشکیل',words(48,'text','made')[0]['meaning'])
+        self.assertIn('انجام',words(50,'options.3','carry')[0]['meaning'])
+        self.assertIn('وقتی',words(44,'options.0','as')[0]['meaning'])
+        self.assertIn('هوایی',words(48,'text','air')[0]['meaning'])
+        self.assertIn('هوا',words(47,'text','air')[0]['meaning'])
+
 
 if __name__ == '__main__':
     unittest.main()

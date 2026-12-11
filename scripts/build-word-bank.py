@@ -56,6 +56,10 @@ def build():
                         word_topics = {'banking'} if 'loan' in word['context'].lower() else {'work'}
                     elif key == 'building':
                         word_topics = {'daily'}
+                    elif key == 'air' and 'هوایی' in word['meaning']:
+                        word_topics = {'society', 'technology'}
+                    elif key in ('carry', 'out') and 'انجام' in word['meaning']:
+                        word_topics = {'work'}
                     entry = grouped.setdefault(key, {'id': key, 'word': word['word'], 'common': word['common'], 'topics': set(), 'exams': set(), 'senses': [], 'usages': []})
                     if word['meaning'] not in entry['senses']:
                         entry['senses'].append(word['meaning'])

@@ -1362,5 +1362,626 @@
         "translation": "آن‌ها توانسته‌اند کمک کنند."
       }
     ]
+  },
+  "mehr-iran-1403-general": {
+    "entries": {
+      "army's": {
+        "meaning": "متعلق به ارتش؛ شکل ملکی army",
+        "example": "The army's main task is defense.",
+        "translation": "وظیفهٔ اصلی ارتش دفاع است.",
+        "topic": "society"
+      },
+      "attack": {
+        "meaning": "حمله",
+        "example": "They defended the town against an attack.",
+        "translation": "آن‌ها از شهر در برابر حمله دفاع کردند.",
+        "topic": "society"
+      },
+      "call": {
+        "meaning": "فراخواندن؛ صدا زدن",
+        "example": "They call for help.",
+        "translation": "آن‌ها درخواست کمک می‌کنند.",
+        "topic": "society"
+      },
+      "common": {
+        "meaning": "مشترک؛ رایج",
+        "example": "They have a common goal.",
+        "translation": "آن‌ها هدف مشترکی دارند.",
+        "topic": "society"
+      },
+      "depend": {
+        "meaning": "وابسته بودن؛ در depend on",
+        "example": "Children depend on their parents.",
+        "translation": "کودکان به والدینشان وابسته‌اند.",
+        "topic": "daily"
+      },
+      "emergency": {
+        "meaning": "اضطراری؛ وضعیت اضطراری",
+        "example": "We need emergency help.",
+        "translation": "به کمک اضطراری نیاز داریم.",
+        "topic": "health"
+      },
+      "enemies": {
+        "meaning": "دشمنان",
+        "example": "They defended their country against enemies.",
+        "translation": "آن‌ها از کشورشان در برابر دشمنان دفاع کردند.",
+        "topic": "society"
+      },
+      "fight": {
+        "meaning": "جنگیدن؛ نبرد کردن",
+        "example": "Soldiers fight to defend their country.",
+        "translation": "سربازان برای دفاع از کشورشان می‌جنگند.",
+        "topic": "society"
+      },
+      "force": {
+        "meaning": "نیرو؛ در military force: نیروی نظامی",
+        "example": "The military force defended the border.",
+        "translation": "نیروی نظامی از مرز دفاع کرد.",
+        "topic": "society"
+      },
+      "forces": {
+        "meaning": "نیروها؛ یگان‌ها",
+        "example": "Air forces use aircraft.",
+        "translation": "نیروهای هوایی از هواپیما استفاده می‌کنند.",
+        "topic": "society"
+      },
+      "forgot": {
+        "meaning": "فراموش کردم؛ گذشتهٔ forget",
+        "example": "I forgot to call her.",
+        "translation": "فراموش کردم به او زنگ بزنم.",
+        "topic": "daily"
+      },
+      "forward": {
+        "meaning": "ارسال کردن؛ فرستادن به مقصد بعدی",
+        "example": "Please forward this message.",
+        "translation": "لطفاً این پیام را بازبفرستید.",
+        "topic": "technology"
+      },
+      "i'ii": {
+        "meaning": "غلط حروف‌چینی I’ll در نسخهٔ تایپ‌شده؛ واژهٔ مستقلی در جمله نیست",
+        "example": "I'll tell him tomorrow.",
+        "translation": "فردا به او خواهم گفت.",
+        "topic": "grammar"
+      },
+      "i'll": {
+        "meaning": "من خواهم؛ صورت کوتاه I will",
+        "example": "I'll call you tomorrow.",
+        "translation": "فردا به تو زنگ می‌زنم.",
+        "topic": "grammar"
+      },
+      "inform": {
+        "meaning": "آگاه کردن؛ اطلاع دادن",
+        "example": "Please inform the manager.",
+        "translation": "لطفاً به مدیر اطلاع دهید.",
+        "topic": "work"
+      },
+      "jobs": {
+        "meaning": "کارها؛ وظایف",
+        "example": "We have other jobs to do.",
+        "translation": "کارهای دیگری برای انجام دادن داریم.",
+        "topic": "work"
+      },
+      "land": {
+        "meaning": "خشکی؛ زمین",
+        "example": "The soldiers travel on land.",
+        "translation": "سربازان از راه خشکی حرکت می‌کنند.",
+        "topic": "nature"
+      },
+      "military": {
+        "meaning": "نظامی",
+        "example": "Military training is difficult.",
+        "translation": "آموزش نظامی دشوار است.",
+        "topic": "society"
+      },
+      "naval": {
+        "meaning": "دریایی؛ مربوط به نیروی دریایی",
+        "example": "Naval forces protect the coast.",
+        "translation": "نیروهای دریایی از ساحل محافظت می‌کنند.",
+        "topic": "society"
+      },
+      "oh": {
+        "meaning": "اوه؛ بیان واکنش یا تعجب",
+        "example": "Oh no, I forgot!",
+        "translation": "اوه نه، فراموش کردم!",
+        "topic": "grammar"
+      },
+      "organizations": {
+        "meaning": "سازمان‌ها",
+        "example": "These organizations work separately.",
+        "translation": "این سازمان‌ها جداگانه کار می‌کنند.",
+        "topic": "society"
+      },
+      "peace": {
+        "meaning": "صلح",
+        "example": "We hope for peace.",
+        "translation": "امیدواریم صلح برقرار شود.",
+        "topic": "society"
+      },
+      "pick": {
+        "meaning": "برداشتن؛ در pick up",
+        "example": "Please pick up the book.",
+        "translation": "لطفاً کتاب را بردارید.",
+        "topic": "daily"
+      },
+      "pollute": {
+        "meaning": "آلوده کردن",
+        "example": "Do not pollute the river.",
+        "translation": "رودخانه را آلوده نکنید.",
+        "topic": "nature"
+      },
+      "polluting": {
+        "meaning": "در حال آلوده کردن؛ آلوده‌کننده",
+        "example": "Cars are polluting the air.",
+        "translation": "خودروها هوا را آلوده می‌کنند.",
+        "topic": "nature"
+      },
+      "realized": {
+        "meaning": "متوجه شدم؛ دریافتم",
+        "example": "I realized that he was right.",
+        "translation": "فهمیدم که او درست می‌گفت.",
+        "topic": "education"
+      },
+      "relief": {
+        "meaning": "امدادرسانی؛ در emergency relief",
+        "example": "They sent emergency relief after the flood.",
+        "translation": "آن‌ها پس از سیل کمک اضطراری فرستادند.",
+        "topic": "health"
+      },
+      "sea": {
+        "meaning": "دریا",
+        "example": "The sea is calm today.",
+        "translation": "امروز دریا آرام است.",
+        "topic": "nature"
+      },
+      "severe": {
+        "meaning": "شدید؛ سخت‌گیر",
+        "example": "The town faced severe weather.",
+        "translation": "شهر با شرایط جوی شدید روبه‌رو شد.",
+        "topic": "nature"
+      },
+      "soldiers": {
+        "meaning": "سربازان",
+        "example": "The soldiers helped after the earthquake.",
+        "translation": "سربازان پس از زلزله کمک کردند.",
+        "topic": "society"
+      },
+      "task": {
+        "meaning": "وظیفه؛ کار محول‌شده",
+        "example": "Our main task is to help.",
+        "translation": "وظیفهٔ اصلی ما کمک کردن است.",
+        "topic": "work"
+      },
+      "whit": {
+        "meaning": "در حروف‌چینی منبع، غلط تایپی with به معنی «با» است؛ معنی لغوی whit «ذره» است",
+        "example": "They work with other teams.",
+        "translation": "آن‌ها با تیم‌های دیگر کار می‌کنند.",
+        "topic": "grammar"
+      },
+      "whose": {
+        "meaning": "که ... آن‌ها؛ ضمیر موصولیِ ملکی",
+        "example": "I know a student whose father is a teacher.",
+        "translation": "دانش‌آموزی را می‌شناسم که پدرش معلم است.",
+        "topic": "grammar"
+      },
+      "achievement": {
+        "meaning": "موفقیت؛ دستاورد",
+        "example": "Finishing the course was an achievement.",
+        "translation": "تمام کردن دوره یک دستاورد بود.",
+        "topic": "education"
+      },
+      "enjoys": {
+        "meaning": "لذت می‌برد",
+        "example": "She enjoys reading.",
+        "translation": "او از مطالعه لذت می‌برد.",
+        "topic": "daily"
+      },
+      "gives": {
+        "meaning": "می‌دهد؛ ایجاد می‌کند",
+        "example": "Music gives me a sense of peace.",
+        "translation": "موسیقی به من حس آرامش می‌دهد.",
+        "topic": "daily"
+      },
+      "sense": {
+        "meaning": "احساس؛ حس",
+        "example": "I felt a sense of achievement.",
+        "translation": "احساس موفقیت کردم.",
+        "topic": "daily"
+      },
+      "climbing": {
+        "meaning": "بالا رفتن؛ کوهنوردی کردن",
+        "example": "She enjoys climbing mountains.",
+        "translation": "او از کوهنوردی لذت می‌برد.",
+        "topic": "nature"
+      },
+      "communication": {
+        "meaning": "ارتباط؛ گفت‌وگو",
+        "example": "Good communication helps families.",
+        "translation": "ارتباط خوب به خانواده‌ها کمک می‌کند.",
+        "topic": "society"
+      },
+      "little": {
+        "meaning": "کم؛ مقدار ناچیز",
+        "example": "There is little time left.",
+        "translation": "زمان کمی باقی مانده است.",
+        "topic": "grammar"
+      },
+      "rattled": {
+        "meaning": "لرزید و تق‌تق کرد",
+        "example": "The old window rattled in the wind.",
+        "translation": "پنجرهٔ قدیمی در باد لرزید و تق‌تق کرد.",
+        "topic": "daily"
+      },
+      "released": {
+        "meaning": "رها کرد؛ آزاد کرد",
+        "example": "They released the bird.",
+        "translation": "آن‌ها پرنده را آزاد کردند.",
+        "topic": "daily"
+      },
+      "destroyed": {
+        "meaning": "ویران کرد",
+        "example": "The storm destroyed the bridge.",
+        "translation": "توفان پل را ویران کرد.",
+        "topic": "daily"
+      },
+      "survived": {
+        "meaning": "جان سالم به در برد؛ باقی ماند",
+        "example": "The old tree survived the storm.",
+        "translation": "درخت قدیمی از توفان جان سالم به در برد.",
+        "topic": "nature"
+      },
+      "experiment": {
+        "meaning": "آزمایش",
+        "example": "We did an experiment in class.",
+        "translation": "در کلاس آزمایشی انجام دادیم.",
+        "topic": "education"
+      },
+      "experience": {
+        "meaning": "تجربه",
+        "example": "Travel gives us experience.",
+        "translation": "سفر به ما تجربه می‌دهد.",
+        "topic": "daily"
+      },
+      "tiredness": {
+        "meaning": "خستگی",
+        "example": "Sleep can reduce tiredness.",
+        "translation": "خواب می‌تواند خستگی را کم کند.",
+        "topic": "health"
+      },
+      "comparison": {
+        "meaning": "مقایسه",
+        "example": "This comparison is useful.",
+        "translation": "این مقایسه مفید است.",
+        "topic": "education"
+      },
+      "transfer": {
+        "meaning": "انتقال",
+        "example": "The transfer of information takes time.",
+        "translation": "انتقال اطلاعات زمان می‌برد.",
+        "topic": "technology"
+      },
+      "culture": {
+        "meaning": "فرهنگ",
+        "example": "They studied the local culture.",
+        "translation": "آن‌ها فرهنگ محلی را مطالعه کردند.",
+        "topic": "society"
+      },
+      "instruct": {
+        "meaning": "آموزش دادن؛ دستور دادن",
+        "example": "The teacher will instruct the group.",
+        "translation": "معلم به گروه آموزش خواهد داد.",
+        "topic": "education"
+      },
+      "include": {
+        "meaning": "شامل شدن؛ در بر گرفتن",
+        "example": "The plan may include training.",
+        "translation": "برنامه ممکن است آموزش را هم در بر بگیرد.",
+        "topic": "grammar"
+      },
+      "separate": {
+        "meaning": "جدا؛ جداگانه",
+        "example": "They work in separate organizations.",
+        "translation": "آن‌ها در سازمان‌های جداگانه کار می‌کنند.",
+        "topic": "society"
+      },
+      "regular": {
+        "meaning": "منظم؛ معمول",
+        "example": "We hold regular meetings.",
+        "translation": "جلسه‌های منظم برگزار می‌کنیم.",
+        "topic": "work"
+      },
+      "job": {
+        "meaning": "وظیفه؛ کاری که باید انجام شود",
+        "example": "My job is to help students.",
+        "translation": "وظیفهٔ من کمک به دانش‌آموزان است.",
+        "topic": "work"
+      },
+      "air": {
+        "meaning": "هوا",
+        "example": "Air pollution is dangerous.",
+        "translation": "آلودگی هوا خطرناک است.",
+        "topic": "nature"
+      },
+      "made": {
+        "meaning": "تشکیل شده؛ در is made up of",
+        "example": "The team is made up of five people.",
+        "translation": "تیم از پنج نفر تشکیل شده است.",
+        "topic": "grammar"
+      },
+      "working": {
+        "meaning": "همکاری کردن؛ در بافت همکاری نیروها",
+        "example": "They are working with other teams.",
+        "translation": "آن‌ها با تیم‌های دیگر همکاری می‌کنند.",
+        "topic": "work"
+      },
+      "called": {
+        "meaning": "فراخوانده شود؛ در be called on",
+        "example": "They may be called on to help.",
+        "translation": "ممکن است از آن‌ها خواسته شود کمک کنند.",
+        "topic": "society"
+      },
+      "as": {
+        "meaning": "وقتی که؛ در کاربرد زمانی این سؤال",
+        "example": "As I entered, I saw him.",
+        "translation": "وقتی وارد شدم او را دیدم.",
+        "topic": "grammar"
+      },
+      "when": {
+        "meaning": "وقتی که؛ پیوند زمانی",
+        "example": "When I arrived, she smiled.",
+        "translation": "وقتی رسیدم او لبخند زد.",
+        "topic": "grammar"
+      },
+      "whether": {
+        "meaning": "آیا؛ اینکه ... یا نه",
+        "example": "I do not know whether he will come.",
+        "translation": "نمی‌دانم آیا او می‌آید یا نه.",
+        "topic": "grammar"
+      },
+      "past": {
+        "meaning": "از کنار؛ در went past",
+        "example": "A bus went past the house.",
+        "translation": "اتوبوسی از کنار خانه گذشت.",
+        "topic": "daily"
+      },
+      "going": {
+        "meaning": "قرار است؛ در am going to برای برنامهٔ آینده",
+        "example": "I am going to study tomorrow.",
+        "translation": "قرار است فردا مطالعه کنم.",
+        "topic": "grammar"
+      },
+      "go": {
+        "meaning": "رفتن",
+        "example": "I will go to the office.",
+        "translation": "به دفتر خواهم رفت.",
+        "topic": "daily"
+      },
+      "know": {
+        "meaning": "دانستن",
+        "example": "I want to know the answer.",
+        "translation": "می‌خواهم پاسخ را بدانم.",
+        "topic": "education"
+      },
+      "remember": {
+        "meaning": "به یاد داشتن؛ به یاد آوردن",
+        "example": "Remember to call me.",
+        "translation": "یادت باشد به من زنگ بزنی.",
+        "topic": "education"
+      },
+      "army": {
+        "meaning": "ارتش",
+        "example": "The army helped after the earthquake.",
+        "translation": "ارتش پس از زلزله کمک کرد.",
+        "topic": "society"
+      },
+      "works": {
+        "meaning": "کار می‌کند",
+        "example": "He works in a bank.",
+        "translation": "او در بانک کار می‌کند.",
+        "topic": "work"
+      },
+      "work": {
+        "meaning": "کار کردن",
+        "example": "Where does he work?",
+        "translation": "او کجا کار می‌کند؟",
+        "topic": "work"
+      },
+      "give": {
+        "meaning": "دادن؛ ایجاد احساس",
+        "example": "These activities give me confidence.",
+        "translation": "این فعالیت‌ها به من اعتمادبه‌نفس می‌دهند.",
+        "topic": "daily"
+      }
+    },
+    "rules": [
+      {
+        "phrase": "made up of",
+        "values": {
+          "made": "تشکیل شده؛ بخشی از be made up of",
+          "up": "جزئی از made up of به معنی تشکیل شدن از",
+          "of": "از؛ معرفی اعضای تشکیل‌دهنده"
+        },
+        "example": "The team is made up of students.",
+        "translation": "تیم از دانش‌آموزان تشکیل شده است."
+      },
+      {
+        "phrase": "called on",
+        "values": {
+          "called": "از کسی خواسته شود کاری کند؛ در be called on",
+          "on": "جزئی از call on؛ اینجا فراخواندن برای انجام کار"
+        },
+        "example": "They were called on to help.",
+        "translation": "از آن‌ها خواسته شد کمک کنند."
+      },
+      {
+        "phrase": "call out",
+        "values": {
+          "call": "فراخواندن؛ با out",
+          "out": "جزئی از call out به معنی فراخواندن یا بلند صدا زدن"
+        },
+        "example": "Please call out my name.",
+        "translation": "لطفاً نام مرا بلند صدا بزنید."
+      },
+      {
+        "phrase": "carry out",
+        "values": {
+          "carry": "انجام دادن؛ نه حمل کردن در این ترکیب",
+          "out": "جزئی از carry out به معنی انجام دادن"
+        },
+        "example": "They carry out important tasks.",
+        "translation": "آن‌ها وظایف مهمی را انجام می‌دهند."
+      },
+      {
+        "phrase": "pick up",
+        "values": {
+          "pick": "برداشتن؛ جزئی از pick up",
+          "up": "جزئی از pick up به معنی برداشتن"
+        },
+        "example": "Please pick up the book.",
+        "translation": "لطفاً کتاب را بردارید."
+      },
+      {
+        "phrase": "depend on",
+        "values": {
+          "depend": "وابسته بودن",
+          "on": "به؛ حرف اضافهٔ depend on"
+        },
+        "example": "Children depend on adults.",
+        "translation": "کودکان به بزرگسالان وابسته‌اند."
+      },
+      {
+        "phrase": "going to",
+        "values": {
+          "going": "قرار است؛ بیان برنامهٔ آینده",
+          "to": "جزئی از going to برای بیان آینده"
+        },
+        "example": "I am going to travel.",
+        "translation": "قرار است سفر کنم."
+      },
+      {
+        "phrase": "to Tom",
+        "values": {
+          "to": "به؛ حرف اضافهٔ مقصد"
+        },
+        "example": "I will go to Tom tomorrow.",
+        "translation": "فردا نزد تام می‌روم."
+      },
+      {
+        "phrase": "all over",
+        "values": {
+          "all": "تمام؛ در all over یعنی سراسر",
+          "over": "سراسر؛ جزئی از all over"
+        },
+        "example": "People all over the world use money.",
+        "translation": "مردم سراسر جهان از پول استفاده می‌کنند."
+      },
+      {
+        "phrase": "on land",
+        "values": {
+          "on": "در؛ حرف اضافهٔ مکانِ خشکی",
+          "land": "خشکی؛ در برابر هوا و دریا"
+        },
+        "example": "They travel on land.",
+        "translation": "آن‌ها از راه خشکی سفر می‌کنند."
+      },
+      {
+        "phrase": "the land",
+        "values": {
+          "land": "زمین؛ خشکی در بحث آلودگی"
+        },
+        "example": "Do not pollute the land.",
+        "translation": "زمین را آلوده نکنید."
+      },
+      {
+        "phrase": "air and naval",
+        "values": {
+          "air": "هوایی؛ توصیف نیروها"
+        },
+        "example": "Air and naval forces work together.",
+        "translation": "نیروهای هوایی و دریایی با هم کار می‌کنند."
+      },
+      {
+        "phrase": "went past",
+        "values": {
+          "went": "عبور می‌کرد؛ همراه past"
+        },
+        "example": "A bus went past.",
+        "translation": "اتوبوسی رد شد."
+      },
+      {
+        "phrase": "every time",
+        "values": {
+          "every": "هر بار؛ در every time",
+          "time": "بار؛ دفعه، نه زمان کلی"
+        },
+        "example": "Every time I call, he answers.",
+        "translation": "هر بار تماس می‌گیرم او پاسخ می‌دهد."
+      },
+      {
+        "phrase": "did you",
+        "values": {
+          "did": "فعل کمکی پرسش در گذشته؛ معنی مستقل ندارد"
+        },
+        "example": "Did you call him?",
+        "translation": "آیا به او زنگ زدی؟"
+      },
+      {
+        "phrase": "remember to",
+        "values": {
+          "remember": "یادت باشد کاری را انجام بدهی",
+          "to": "نشانهٔ مصدرِ کاری که باید انجام شود"
+        },
+        "example": "Remember to call me.",
+        "translation": "یادت باشد به من زنگ بزنی."
+      },
+      {
+        "phrase": "remember doing",
+        "values": {
+          "remember": "به یاد آوردن انجام قبلیِ کار",
+          "doing": "انجام دادنِ کاری در گذشته"
+        },
+        "example": "I remember doing this task.",
+        "translation": "یادم می‌آید این کار را انجام داده‌ام."
+      },
+      {
+        "phrase": "there are",
+        "values": {
+          "there": "بیان وجود داشتن؛ ترجمهٔ مکانی «آنجا» ندارد"
+        },
+        "example": "There are people outside.",
+        "translation": "بیرون افرادی هستند."
+      },
+      {
+        "phrase": "there is",
+        "values": {
+          "there": "بیان وجود داشتن؛ جزئی از there is"
+        },
+        "example": "There is little time.",
+        "translation": "زمان کمی وجود دارد."
+      },
+      {
+        "phrase": "it gives",
+        "values": {
+          "it": "این کار؛ ضمیرِ اشاره به کوهنوردی"
+        },
+        "example": "Walking is useful; it gives me energy.",
+        "translation": "پیاده‌روی مفید است؛ به من انرژی می‌دهد."
+      },
+      {
+        "phrase": "where he works",
+        "values": {
+          "where": "کجا؛ بند پرسش غیرمستقیم"
+        },
+        "example": "I know where he works.",
+        "translation": "می‌دانم او کجا کار می‌کند."
+      },
+      {
+        "phrase": "to help",
+        "values": {
+          "to": "نشانهٔ مصدرِ هدف یا وظیفهٔ کمک کردن"
+        },
+        "example": "They came to help.",
+        "translation": "آن‌ها برای کمک آمدند."
+      }
+    ]
   }
 }
